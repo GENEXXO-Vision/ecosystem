@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'grinders', label: 'Grinders', icon: '⚙️' }, { key: 'kettles', label: 'Kettles', icon: '🫖' }, { key: 'drippers', label: 'Drippers', icon: '🔻' }, { key: 'scales', label: 'Scales', icon: '⚖️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Steam, stretch, pour: our milk jug is back in stock alongside the <b>Brew Scale</b>.', img: U('1757495152561-1f632725b271', 800, 440), eng: '♡ 6.8K · 💬 520', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a fifth off grinders', when: 'Dec 4 · All day', desc: 'A fifth off every grinder, for one day.', registered: 3860, capacity: 9000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a fifth off grinders', when: 'Dec 26 · All day', desc: 'A fifth off every grinder, for one day.', registered: 3860, capacity: 9000 } ],
     about: { founded: 'Sheffield · 2017', story: 'Two engineers who wanted their home coffee to taste the same every day. Our grinders are machined in Sheffield.', milestones: [['2017', 'The first hand grinder'], ['2023', 'The gooseneck kettle'], ['2026', 'Brand Zone on CoffeeXX']], values: ['Made to repeat', 'Spare parts for everything', 'Machined in Britain'] } }),
 
   'crema-club': brand({ key: 'crema-club', name: 'Crema Club', color: '#A8916C', gradient: OAT, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boxes', label: 'Boxes', icon: '📬' }, { key: 'gifts', label: 'Gifts', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'December’s roaster is a two-person outfit in the Peak District, roasting on a ten-kilo machine.', img: U('1757949921983-ab4c911cc3fe', 800, 440), eng: '♡ 5.6K · 💬 430', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December box reveal', when: 'Dec 1 · 08:00', desc: 'Meet December’s roaster in a live Q&A as the boxes land.', registered: 2240, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December box reveal', when: 'Dec 22 · 08:00', desc: 'Meet December’s roaster in a live Q&A as the boxes land.', registered: 2240, capacity: 5000 } ],
     about: { founded: 'Leeds · 2018', story: 'Two coffee lovers who wanted to try every small roaster in Britain. Now we do it for 30,000 members.', milestones: [['2018', 'The first box'], ['2023', '100 roasters featured'], ['2026', 'Brand Zone on CoffeeXX']], values: ['Small roasters first', 'Fair prices for roasters', 'Plastic-free boxes'] } }),
 
   'kettle-kiln': brand({ key: 'kettle-kiln', name: 'Kettle & Kiln', color: '#C08A5E', gradient: ROAST, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'cups', label: 'Cups', icon: '☕' }, { key: 'brewing', label: 'Brewing', icon: '🔻' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Shaped for a pour: the <b>Flat White Cup</b>, thrown in St Ives.', img: U('1532713107108-dfb5d8d2fc42', 800, 440), eng: '♡ 2.8K · 💬 190', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 16 · 23:59', desc: 'Order by midnight on 16 December for delivery before Christmas.', registered: 720, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 23 · 23:59', desc: 'Order by midnight on 23 December for delivery before Christmas.', registered: 720, capacity: 2000 } ],
     about: { founded: 'St Ives · 2015', story: 'A potter who made cups for the café next door, and then for cafés all over the country.', milestones: [['2015', 'Cups for one café'], ['2022', 'In 80 cafés'], ['2026', 'Brand Zone on CoffeeXX']], values: ['Thrown by hand', 'Made to be used', 'Seconds, never wasted'] } }),
 
   'green-bean-traders': { key: 'green-bean-traders', kind: 'business', gw: 'coffee', name: 'Green Bean Traders', color: '#D4A373', gradient: CREMA, img: U('1776176623814-a570759b5190', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('coffee', [
   { gw: 'coffee', zone: 'ember-bean', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Ember & Bean Live · Cupping the 2026 Ethiopians', desc: 'Six new Ethiopian lots cupped live, and which ones to buy.' },
-  { gw: 'coffee', type: 'Event', icon: '☕', time: 'Dec 1', title: 'Live home cupping', desc: 'Brew Club: four coffees, one kitchen table, everyone tasting together.' },
-  { gw: 'coffee', zone: 'pourwell', type: 'Sale', icon: '⚙️', time: 'Dec 4', title: 'Pourwell Christmas sale', desc: 'A fifth off every grinder, for one day.' },
-  { gw: 'coffee', zone: 'crema-club', type: 'Event', icon: '📬', time: 'Dec 1', title: 'Crema Club: December box reveal', desc: 'Meet December’s roaster live as the boxes land.' },
-  { gw: 'coffee', type: 'Event', icon: '🔄', time: 'Dec 3', title: 'Home brewers’ bean swap, Brighton', desc: 'Brighton Coffee Crawl: bring a bag, take a bag.' },
-  { gw: 'coffee', type: 'Event', icon: '🥛', time: 'Dec 4', title: 'Latte art class, Bristol', desc: 'Maya Brooks: silky milk, a heart, then a tulip.' },
-  { gw: 'coffee', type: 'Event', icon: '🚶', time: 'Dec 5', title: 'December coffee crawl, Brighton', desc: 'Five independent cafés in the North Laine, on foot.' },
-  { gw: 'coffee', zone: 'kettle-kiln', type: 'Deadline', icon: '🎁', time: 'Dec 16', title: 'Last order for Christmas cups', desc: 'Kettle & Kiln: order by midnight for delivery before Christmas.' }
+  { gw: 'coffee', type: 'Event', icon: '☕', time: 'Dec 22', title: 'Live home cupping', desc: 'Brew Club: four coffees, one kitchen table, everyone tasting together.' },
+  { gw: 'coffee', zone: 'pourwell', type: 'Sale', icon: '⚙️', time: 'Dec 26', title: 'Pourwell Boxing Day sale', desc: 'A fifth off every grinder, for one day.' },
+  { gw: 'coffee', zone: 'crema-club', type: 'Event', icon: '📬', time: 'Dec 22', title: 'Crema Club: December box reveal', desc: 'Meet December’s roaster live as the boxes land.' },
+  { gw: 'coffee', type: 'Event', icon: '🔄', time: 'Jan 7', title: 'Home brewers’ bean swap, Brighton', desc: 'Brighton Coffee Crawl: bring a bag, take a bag.' },
+  { gw: 'coffee', type: 'Event', icon: '🥛', time: 'Jan 8', title: 'Latte art class, Bristol', desc: 'Maya Brooks: silky milk, a heart, then a tulip.' },
+  { gw: 'coffee', type: 'Event', icon: '🚶', time: 'Jan 2', title: 'December coffee crawl, Brighton', desc: 'Five independent cafés in the North Laine, on foot.' },
+  { gw: 'coffee', zone: 'kettle-kiln', type: 'Deadline', icon: '🎁', time: 'Dec 23', title: 'Last order for Christmas cups', desc: 'Kettle & Kiln: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /COFFEEXX ═════════ */

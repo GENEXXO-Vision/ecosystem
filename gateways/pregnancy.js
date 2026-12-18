@@ -165,7 +165,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'clothes', label: 'Clothes', icon: '👶' }, { key: 'nursery', label: 'Nursery', icon: '🐑' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'One white vest, two tiny socks and a little star. The <b>First Wardrobe</b> starts here.', img: U('1622290319146-7b63df48a635', 800, 440), eng: '♡ 7.6K · 💬 540', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter sleepsuits 20% off', when: 'Dec 4 · All week', desc: 'Sleepsuit three-packs, 20% off.', registered: 2240, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter sleepsuits 20% off', when: 'Jan 8 · All week', desc: 'Sleepsuit three-packs, 20% off.', registered: 2240, capacity: 6000 } ],
     about: { founded: 'Bristol · 2014', story: 'Two new parents who were overwhelmed by baby shops and wanted to keep it simple.', milestones: [['2014', 'The first vest'], ['2021', 'Nursery range'], ['2026', 'Brand Zone on PregnancyXX']], values: ['Organic cotton', 'Only what you need', 'Made to be handed down'] } }),
 
   'strollwell': brand({ key: 'strollwell', name: 'Strollwell', color: '#EA580C', gradient: PEACH, tier: 'Brand Zone',
@@ -179,7 +179,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'prams', label: 'Prams', icon: '🛒' }, { key: 'seats', label: 'Car seats', icon: '🚗' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Sunset, a little one up in the air and the pushchair parked for five minutes. The <b>City Pushchair</b> goes where you go.', img: U('1542948843-bf19f4f535cf', 800, 440), eng: '♡ 5.8K · 💬 380', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Car seat fitting day: free checks', when: 'Dec 5 · All day', desc: 'Bring your car and seat for a free check.', registered: 1480, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Car seat fitting day: free checks', when: 'Jan 2 · All day', desc: 'Bring your car and seat for a free check.', registered: 1480, capacity: 3000 } ],
     about: { founded: 'Manchester · 2010', story: 'Engineers and parents who test every pram on real pavements and every seat with real fitters.', milestones: [['2010', 'The first pushchair'], ['2018', 'Free fitting service'], ['2026', 'Brand Zone on PregnancyXX']], values: ['Safety tested', 'Free fitting', 'Repair, don’t replace'] } }),
 
   'bloom-maternity': brand({ key: 'bloom-maternity', name: 'Bloom Maternity', color: '#BE185D', gradient: ROSE, tier: 'Brand Zone',
@@ -193,7 +193,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'maternity', label: 'Maternity', icon: '👗' }, { key: 'nursing', label: 'Nursing', icon: '👚' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A quiet morning by the window, just the two of you. The <b>Nursing Top Pair</b>: soft, simple and easy.', img: U('1773243086577-5a98bc868a2f', 800, 440), eng: '♡ 5.4K · 💬 360', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Try-on evening: maternity and nursing', when: 'Dec 10 · 18:00', desc: 'Try everything on, with tea and cake.', registered: 680, capacity: 1600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Try-on evening: maternity and nursing', when: 'Jan 7 · 18:00', desc: 'Try everything on, with tea and cake.', registered: 680, capacity: 1600 } ],
     about: { founded: 'London · 2016', story: 'A designer who couldn’t find maternity clothes she wanted to wear.', milestones: [['2016', 'The first dress'], ['2022', 'Nursing range'], ['2026', 'Brand Zone on PregnancyXX']], values: ['Comfort first', 'Wear it after too', 'Ethically made'] } }),
 
   'safe-seat-fitting': { key: 'safe-seat-fitting', kind: 'business', gw: 'pregnancy', name: 'Safe Seat Fitting', color: '#EA580C', gradient: PEACH, img: U('1546015720-b8b30df5aa27', 900, 500),
@@ -222,13 +222,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('pregnancy', [
   { gw: 'pregnancy', zone: 'bumpclass', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Bumpclass Live · a midwife-led birth preparation class', desc: 'Labour, partners and your questions, live.' },
-  { gw: 'pregnancy', type: 'Event', icon: '🎒', time: 'Nov 30', title: 'Live: packing the hospital bag together', desc: 'Due Together packs along, online.' },
-  { gw: 'pregnancy', zone: 'littlenest', type: 'Sale', icon: '🧸', time: 'Dec 4', title: 'Winter sleepsuits 20% off', desc: 'Sleepsuit three-packs, 20% off.' },
-  { gw: 'pregnancy', zone: 'strollwell', type: 'Event', icon: '🚗', time: 'Dec 5', title: 'Car seat fitting day: free checks', desc: 'Bring your car and seat.' },
-  { gw: 'pregnancy', type: 'Event', icon: '🌳', time: 'Dec 6', title: 'Leeds Bump Buddies: Roundhay Park walk', desc: 'A gentle walk and hot chocolate.' },
-  { gw: 'pregnancy', type: 'Event', icon: '🧔', time: 'Dec 9', title: 'Partners’ evening: what to expect', desc: 'Due Together, online.' },
-  { gw: 'pregnancy', zone: 'bloom-maternity', type: 'Event', icon: '👗', time: 'Dec 10', title: 'Try-on evening: maternity and nursing', desc: 'Tea, cake and comfy clothes.' },
-  { gw: 'pregnancy', type: 'Event', icon: '🍼', time: 'Dec 12', title: 'Feeding workshop with Rosa Delgado', desc: 'Breast, bottle and everything between.' }
+  { gw: 'pregnancy', type: 'Event', icon: '🎒', time: 'Dec 21', title: 'Live: packing the hospital bag together', desc: 'Due Together packs along, online.' },
+  { gw: 'pregnancy', zone: 'littlenest', type: 'Sale', icon: '🧸', time: 'Jan 8', title: 'Winter sleepsuits 20% off', desc: 'Sleepsuit three-packs, 20% off.' },
+  { gw: 'pregnancy', zone: 'strollwell', type: 'Event', icon: '🚗', time: 'Jan 2', title: 'Car seat fitting day: free checks', desc: 'Bring your car and seat.' },
+  { gw: 'pregnancy', type: 'Event', icon: '🌳', time: 'Dec 27', title: 'Leeds Bump Buddies: Roundhay Park walk', desc: 'A gentle walk and hot chocolate.' },
+  { gw: 'pregnancy', type: 'Event', icon: '🧔', time: 'Dec 30', title: 'Partners’ evening: what to expect', desc: 'Due Together, online.' },
+  { gw: 'pregnancy', zone: 'bloom-maternity', type: 'Event', icon: '👗', time: 'Jan 7', title: 'Try-on evening: maternity and nursing', desc: 'Tea, cake and comfy clothes.' },
+  { gw: 'pregnancy', type: 'Event', icon: '🍼', time: 'Jan 2', title: 'Feeding workshop with Rosa Delgado', desc: 'Breast, bottle and everything between.' }
 ]);
 })();
 /* ═════════ /PREGNANCYXX ═════════ */

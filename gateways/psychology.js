@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'books', label: 'A-level', icon: '📘' }, { key: 'degree', label: 'Degree & practice', icon: '📕' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Notebook, highlighter and one page per study. <b>Research Methods Made Simple</b> for the evenings before the exam.', img: U('1758874573188-5d7380fa647a', 800, 440), eng: '♡ 5.2K · 💬 320', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Examiner Q&A: writing top-band essays', when: 'Dec 2 · 18:30', desc: 'An examiner answers your questions, live.', registered: 1860, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Examiner Q&A: writing top-band essays', when: 'Dec 23 · 18:30', desc: 'An examiner answers your questions, live.', registered: 1860, capacity: 5000 } ],
     about: { founded: 'Oxford · 2009', story: 'Teachers and examiners writing the books they wanted their students to have.', milestones: [['2009', 'The first guide'], ['2018', 'Degree textbooks'], ['2026', 'Brand Zone on PsychologyXX']], values: ['Written by examiners', 'Clear and kind', 'Updated every year'] } }),
 
   'recall-cards': brand({ key: 'recall-cards', name: 'Recall Cards', color: '#B45309', gradient: AMBER, tier: 'Brand Zone',
@@ -178,7 +178,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'decks', label: 'Decks', icon: '🗂️' }, { key: 'extras', label: 'Extras', icon: '📇' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Ten minutes, twenty cards, no peeking. That’s how the <b>Key Studies Deck</b> works.', img: U('1536925155833-43e9c2b2f499', 800, 440), eng: '♡ 4.4K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Revision bundles 30% off', when: 'Dec 4 · All week', desc: 'Both decks and a planner, 30% off.', registered: 1420, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Revision bundles 30% off', when: 'Jan 8 · All week', desc: 'Both decks and a planner, 30% off.', registered: 1420, capacity: 4000 } ],
     about: { founded: 'Sheffield · 2016', story: 'Two psychology teachers who used the research on memory to design better flashcards.', milestones: [['2016', 'The first deck'], ['2022', 'Study Cards app'], ['2026', 'Brand Zone on PsychologyXX']], values: ['Built on evidence', 'Small and handy', 'Fair prices'] } }),
 
   'open-lab': brand({ key: 'open-lab', name: 'Open Lab', color: '#BE123C', gradient: ROSE, tier: 'Brand Zone',
@@ -192,7 +192,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'join', label: 'Volunteers', icon: '🧪' }, { key: 'research', label: 'Researchers', icon: '📋' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A big lecture hall, but every result started with one volunteer. Join <b>Open Lab</b>.', img: U('1606761568499-6d2451b23c66', 800, 440), eng: '♡ 3.8K · 💬 210', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'How research ethics work: a live explainer', when: 'Dec 9 · 18:00', desc: 'Consent, debriefs and your right to stop.', registered: 960, capacity: 2400 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'How research ethics work: a live explainer', when: 'Dec 30 · 18:00', desc: 'Consent, debriefs and your right to stop.', registered: 960, capacity: 2400 } ],
     about: { founded: 'Cambridge · 2019', story: 'Researchers who wanted studies to reach everyone, not just students on campus.', milestones: [['2019', 'Founded'], ['2023', '100,000 volunteers'], ['2026', 'Brand Zone on PsychologyXX']], values: ['Ethics first', 'Open results', 'You can always stop'] } }),
 
   'clearmind-tutoring': { key: 'clearmind-tutoring', kind: 'business', gw: 'psychology', name: 'Clearmind Tutoring', color: '#3730A3', gradient: INDIGO, img: U('1561089489-f13d5e730d72', 900, 500),
@@ -221,13 +221,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('psychology', [
   { gw: 'psychology', zone: 'mindspring', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Mindspring Live · memory and sleep, a lecture', desc: 'Why all-nighters fail, and what the studies show.' },
-  { gw: 'psychology', zone: 'cortex-press', type: 'Event', icon: '📘', time: 'Dec 2', title: 'Examiner Q&A: writing top-band essays', desc: 'An examiner answers your questions, live.' },
-  { gw: 'psychology', type: 'Event', icon: '📊', time: 'Dec 1', title: 'Live revision: research methods in an hour', desc: 'Psychology Students revise together.' },
-  { gw: 'psychology', zone: 'recall-cards', type: 'Sale', icon: '🗂️', time: 'Dec 4', title: 'Revision bundles 30% off', desc: 'Both decks and a planner.' },
-  { gw: 'psychology', type: 'Event', icon: '🧠', time: 'Dec 4', title: 'Manchester Psych Society: why we forget', desc: 'A talk and coffee, everyone welcome.' },
-  { gw: 'psychology', zone: 'open-lab', type: 'Event', icon: '🧪', time: 'Dec 9', title: 'How research ethics work: a live explainer', desc: 'Consent, debriefs and your right to stop.' },
-  { gw: 'psychology', type: 'Event', icon: '🙋', time: 'Dec 8', title: 'Ask a psychology lecturer anything', desc: 'Study questions only. No personal advice.' },
-  { gw: 'psychology', type: 'Event', icon: '💼', time: 'Dec 11', title: 'Psychology careers evening with Zara Bello', desc: 'Training routes, placements and jobs.' }
+  { gw: 'psychology', zone: 'cortex-press', type: 'Event', icon: '📘', time: 'Dec 23', title: 'Examiner Q&A: writing top-band essays', desc: 'An examiner answers your questions, live.' },
+  { gw: 'psychology', type: 'Event', icon: '📊', time: 'Dec 22', title: 'Live revision: research methods in an hour', desc: 'Psychology Students revise together.' },
+  { gw: 'psychology', zone: 'recall-cards', type: 'Sale', icon: '🗂️', time: 'Jan 8', title: 'Revision bundles 30% off', desc: 'Both decks and a planner.' },
+  { gw: 'psychology', type: 'Event', icon: '🧠', time: 'Jan 8', title: 'Manchester Psych Society: why we forget', desc: 'A talk and coffee, everyone welcome.' },
+  { gw: 'psychology', zone: 'open-lab', type: 'Event', icon: '🧪', time: 'Dec 30', title: 'How research ethics work: a live explainer', desc: 'Consent, debriefs and your right to stop.' },
+  { gw: 'psychology', type: 'Event', icon: '🙋', time: 'Dec 29', title: 'Ask a psychology lecturer anything', desc: 'Study questions only. No personal advice.' },
+  { gw: 'psychology', type: 'Event', icon: '💼', time: 'Jan 8', title: 'Psychology careers evening with Zara Bello', desc: 'Training routes, placements and jobs.' }
 ]);
 })();
 /* ═════════ /PSYCHOLOGYXX ═════════ */

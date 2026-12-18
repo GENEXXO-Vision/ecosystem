@@ -125,7 +125,7 @@ GATEWAYS.christmas = {
       text: 'Meet <b>Fireside & Clementine</b>, this winter’s scent: hand-poured in small batches in Bath, with a wooden wick that crackles like a log fire.',
       img: U('1765541268140-c40997e7a61b', 800, 600), eng: '♡ 2.7K · 💬 193 · ↗ 240' },
     { av: 'TC', avBg: 'linear-gradient(135deg,#E9C46A,#8A5A12)', author: 'The Chamber Carollers', sub: 'Carols & Music · 5h ago', badge: 'COMMUNITY',
-      text: 'Carols by candlelight at St Cuthbert’s on Saturday 12 December. No tickets, no auditions: just bring your voice and a warm coat.',
+      text: 'Carols by candlelight at St Cuthbert’s on Saturday 19 December. No tickets, no auditions: just bring your voice and a warm coat.',
       img: U('1543978571-a065f649f95c', 800, 600), eng: '♡ 1.8K · 💬 142 · ↗ 205' }
   ],
   prompts: ['Best Christmas markets within 2 hours of London?', 'Plan my Christmas dinner so everything is ready at 3pm', 'Gift ideas for my dad who loves walking, under £50', 'Where can I hear carols by candlelight near me?'],
@@ -142,7 +142,7 @@ Object.assign(ZONES, {
       { name: 'Heritage Bauble, Crimson', price: '£24', tag: 'HERITAGE', emoji: '🔴', rating: 4.9, reviews: 1820, cat: 'baubles', special: true, desc: 'Our signature hand-blown bauble in deep crimson glass, gold-leaf crown, numbered.', features: ['Mouth-blown glass', 'Hand-painted gold leaf', 'Numbered gift box'], review: { who: 'Fran B.', text: 'The colour in the tree lights is something else. Bought one for each of the grandchildren.' } },
       { name: 'Heritage Bauble, Forest Green', price: '£24', emoji: '🟢', rating: 4.8, reviews: 940, cat: 'baubles', desc: 'Deep forest-green glass with a frosted pine motif.', features: ['Mouth-blown glass', 'Frosted hand-etched pine', 'Numbered gift box'], review: { who: 'Tom K.', text: 'Heavy, beautiful, clearly made by hand.' } },
       { name: 'Midnight Gold set of 6', price: '£58', tag: 'BESTSELLER', emoji: '✨', rating: 4.8, reviews: 2210, cat: 'baubles', special: true, desc: 'Six smaller baubles in midnight blue and antique gold.', features: ['Six 6cm baubles', 'Mixed matte and gloss', 'Reusable keepsake box'], review: { who: 'Priya S.', text: 'Elegant without being fussy. Perfect on a slim tree.' } },
-      { name: 'Personalised First Christmas', price: '£28', tag: 'PERSONALISED', emoji: '👶', rating: 4.9, reviews: 1305, cat: 'personal', desc: 'A hand-lettered bauble for a baby’s first Christmas, with name and year.', features: ['Hand-lettered name and year', 'Order by 10 December', 'Gift wrapped'], review: { who: 'Hannah (parent)', text: 'Will be on the tree every year. Lettering is beautiful.' } },
+      { name: 'Personalised First Christmas', price: '£28', tag: 'PERSONALISED', emoji: '👶', rating: 4.9, reviews: 1305, cat: 'personal', desc: 'A hand-lettered bauble for a baby’s first Christmas, with name and year.', features: ['Hand-lettered name and year', 'Order by 24 December', 'Gift wrapped'], review: { who: 'Hannah (parent)', text: 'Will be on the tree every year. Lettering is beautiful.' } },
       { name: 'Hand-painted Robin', price: '£19', emoji: '🐦', rating: 4.7, reviews: 688, cat: 'figures', desc: 'A plump glass robin with a clip-on tail, to perch on any branch.', features: ['Clip-on glass robin', 'Hand-painted breast', '8cm'], review: { who: 'Ellie M.', text: 'Sits on the branch like the real thing.' } },
       { name: 'Glass Tree Topper Star', price: '£45', tag: 'TOPPER', emoji: '⭐', rating: 4.8, reviews: 412, cat: 'figures', desc: 'A gold-leaf glass star that catches every light in the room.', features: ['Fits most tree tips', 'Gold-leaf finish', '20cm'], review: { who: 'Marco D.', text: 'Finally a topper that looks expensive and actually is good.' } },
       { name: 'Paper-chain Garland Kit', price: '£12', tag: 'FAMILY', emoji: '🎀', rating: 4.6, reviews: 530, cat: 'garlands', desc: 'Recycled-paper chains in our heritage colours, for an afternoon at the kitchen table.', features: ['200 strips', 'Recycled card', 'Makes 6 metres'], review: { who: 'Dan W.', text: 'Kept the kids busy for a whole wet Sunday.' } },
@@ -154,7 +154,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Workshop · Yesterday', text: 'Inside the Cumbrian workshop: each bauble takes four people and three days.', img: U('1480618757544-81c31930008e', 800, 440), eng: '♡ 5.1K · 💬 320' },
       { type: 'community', who: 'June R.', whoBg: RED, sub: 'Community · 1d', text: 'Can you really fix a bauble from the 1960s? The cap has gone and the paint is fading.', eng: '♡ 188 · 💬 41', reply: 'We can, June. Our Repair & Restore service replaces the cap and retouches the paint by hand, back in 14 days. 🔧' }
     ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Workshop open evening', when: 'Dec 4 · Kendal, Cumbria + livestream', desc: 'Watch a bauble blown and painted live, then paint your own to take home.', registered: 412, capacity: 600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Workshop open evening', when: 'Dec 22 · Kendal, Cumbria + livestream', desc: 'Watch a bauble blown and painted live, then paint your own to take home.', registered: 412, capacity: 600 } ],
     about: { founded: 'Kendal, Cumbria · 1952', story: 'A family glass workshop in the Lake District that has made Christmas ornaments by hand for three generations. We joined GENEXXO as ChristmasXX’s Founding Partner because this is where people who keep their decorations for a lifetime gather.', milestones: [['1952', 'The first bauble blown in a Kendal garage'], ['1988', 'The Heritage Crimson becomes our signature'], ['2026', 'Founding Partner on ChristmasXX']], values: ['Made by hand', 'Repair, never replace', 'Plastic-free packaging'] } }),
 
   'hollyhock-hampers': brand({ key: 'hollyhock-hampers', name: 'Hollyhock Hampers', color: '#1F5A3A', gradient: GREEN, tier: 'Brand Zone',
@@ -173,7 +173,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Brand post · 1h', text: '<b>The Big Christmas Hamper</b> is back: 31 treats from 18 British makers.', img: U('1545608444-f045a6db6133', 800, 440), eng: '♡ 4.2K · 💬 388 · ↗ 506', product: 0 },
       { type: 'post', sub: 'Makers · 2d', text: 'Meet our makers: the Christmas cake in every hamper is baked by Sugarplum Bakehouse in Somerset.', img: U('1576665503489-065390b2f490', 800, 440), eng: '♡ 1.9K · 💬 110' }
     ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order date for Christmas delivery', when: 'Dec 17 · 23:59', desc: 'Order by midnight on 17 December for guaranteed delivery by 20 December.', registered: 2210, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order date for Christmas delivery', when: 'Dec 24 · 23:59', desc: 'Order by midnight on 24 December for guaranteed delivery by 27 December.', registered: 2210, capacity: 5000 } ],
     about: { founded: 'Frome, Somerset · 2009', story: 'We started with one basket and three local makers. Today every Hollyhock hamper is a showcase of small British food and drink producers, and every maker is named on the card inside.', milestones: [['2009', 'The first hamper, packed on a kitchen table'], ['2019', '100 British makers on board'], ['2026', 'Brand Zone on ChristmasXX']], values: ['Small British makers', 'Named on every card', 'Recyclable packing'] } }),
 
   'kindle-co': brand({ key: 'kindle-co', name: 'Kindle & Co', color: '#B7791F', gradient: GOLD, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     shopCats: [ { key: 'candles', label: 'Candles', icon: '🕯️' }, { key: 'advent', label: 'Advent', icon: '🗓️' }, { key: 'home', label: 'Home & refills', icon: '🌿' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Meet <b>Fireside & Clementine</b>, this winter’s scent.', img: U('1765541268140-c40997e7a61b', 800, 440), eng: '♡ 2.7K · 💬 193', product: 0 },
             { type: 'post', sub: 'Pouring day · 3d', text: 'Pouring day in Bath: 600 Frosted Pines, one ladle at a time.', img: U('1607838660853-a2cf34eec5b9', 800, 440), eng: '♡ 1.4K · 💬 86' } ],
-    events: [ { zoneEvent: true, tag: 'WORKSHOP', title: 'Pour your own candle', when: 'Dec 6 · Bath studio', desc: 'Choose your scent, pour your candle and take it home the same afternoon.', registered: 64, capacity: 80 } ],
+    events: [ { zoneEvent: true, tag: 'WORKSHOP', title: 'Pour your own candle', when: 'Dec 27 · Bath studio', desc: 'Choose your scent, pour your candle and take it home the same afternoon.', registered: 64, capacity: 80 } ],
     about: { founded: 'Bath · 2017', story: 'Two friends, one kitchen and a lot of failed batches. Kindle & Co pours every candle by hand in a small studio behind Walcot Street.', milestones: [['2017', 'The first candle poured in a kitchen'], ['2022', 'Refill & Return launches'], ['2026', 'Brand Zone on ChristmasXX']], values: ['Hand-poured', 'Plant-based wax', 'Refill, do not replace'] } }),
 
   'fairisle-frost': brand({ key: 'fairisle-frost', name: 'Fairisle & Frost', color: '#2B4C7E', gradient: 'linear-gradient(135deg,#2B4C7E,#132544)', tier: 'Brand Zone',
@@ -206,7 +206,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'jumpers', label: 'Jumpers', icon: '🧶' }, { key: 'accessories', label: 'Scarves & mittens', icon: '🧣' }, { key: 'care', label: 'Mend & care', icon: '🪡' } ],
     feed: [ { type: 'post', sub: 'Brand post · 6h', text: 'The <b>Family Fair Isle</b> is back in four sizes of human and one size of dog.', img: U('1766957358780-dc2545702009', 800, 440), eng: '♡ 3.6K · 💬 290', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas Jumper Day', when: 'Dec 11 · everywhere', desc: 'Wear your jumper, share a photo in ChristmasXX, and we give £1 per photo to Save the Children.', registered: 8400, capacity: 20000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas Jumper Day', when: 'Dec 22 · everywhere', desc: 'Wear your jumper, share a photo in ChristmasXX, and we give £1 per photo to Save the Children.', registered: 8400, capacity: 20000 } ],
     about: { founded: 'Lerwick, Shetland · 1994', story: 'Fair Isle knitting is our home tradition. We design in Shetland and knit in the Scottish Borders, and we would rather you kept one jumper for twenty years than bought a new one every December.', milestones: [['1994', 'First jumpers sold at the Lerwick market'], ['2015', 'Mend & Darn service launches'], ['2026', 'Brand Zone on ChristmasXX']], values: ['Knitted in Scotland', 'Made to last', 'Mend before you replace'] } }),
 
   'evergreen-hill-farm': { key: 'evergreen-hill-farm', kind: 'business', gw: 'christmas', name: 'Evergreen Hill Tree Farm', color: '#1F5A3A', gradient: GREEN, img: U('1638324781201-ef28ac131886', 900, 500),
@@ -235,13 +235,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('christmas', [
   { gw: 'christmas', zone: 'northpine-ornaments', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Northpine Live · Bauble Blowing, Kendal', desc: 'The Cumbrian workshop is blowing this year’s Heritage Crimson baubles live. Pull up a chair.' },
-  { gw: 'christmas', type: 'Event', icon: '🎄', time: 'Dec 3', title: 'Bath Christmas Market: late-night shopping', desc: 'The chalets around the Abbey stay open late. Bath Christmas Market Friends meet by the Abbey at six.' },
-  { gw: 'christmas', type: 'Event', icon: '✨', time: 'Nov 28', title: 'Fairy Light Street, the Nutcracker', desc: 'Twenty-three houses, one theme. Lights on at 6pm, everyone welcome. Posted by @fairylight_fran.' },
-  { gw: 'christmas', zone: 'northpine-ornaments', type: 'Event', icon: '📅', time: 'Dec 4', title: 'Northpine workshop open evening', desc: 'Watch a bauble blown and painted live, then paint your own. RSVP inside the Northpine Ornaments zone.' },
-  { gw: 'christmas', zone: 'kindle-co', type: 'Event', icon: '🕯️', time: 'Dec 6', title: 'Pour your own candle, Bath', desc: 'Choose your scent and pour your own candle in the Kindle & Co studio.' },
-  { gw: 'christmas', zone: 'fairisle-frost', type: 'Event', icon: '🧶', time: 'Dec 11', title: 'Christmas Jumper Day', desc: 'Share a photo of your jumper in ChristmasXX and Fairisle & Frost gives £1 per photo to charity.' },
-  { gw: 'christmas', type: 'Event', icon: '🎶', time: 'Dec 12', title: 'Carols by candlelight, St Cuthbert’s', desc: 'The Chamber Carollers sing by candlelight in Edinburgh. No tickets, everyone sings.' },
-  { gw: 'christmas', zone: 'hollyhock-hampers', type: 'Deadline', icon: '🧺', time: 'Dec 17', title: 'Last order date for Christmas hampers', desc: 'Order Hollyhock hampers by midnight for guaranteed delivery by 20 December.' }
+  { gw: 'christmas', type: 'Event', icon: '🎄', time: 'Dec 24', title: 'Bath Christmas Market: late-night shopping', desc: 'The chalets around the Abbey stay open late. Bath Christmas Market Friends meet by the Abbey at six.' },
+  { gw: 'christmas', type: 'Event', icon: '✨', time: 'Dec 19', title: 'Fairy Light Street, the Nutcracker', desc: 'Twenty-three houses, one theme. Lights on at 6pm, everyone welcome. Posted by @fairylight_fran.' },
+  { gw: 'christmas', zone: 'northpine-ornaments', type: 'Event', icon: '📅', time: 'Dec 22', title: 'Northpine workshop open evening', desc: 'Watch a bauble blown and painted live, then paint your own. RSVP inside the Northpine Ornaments zone.' },
+  { gw: 'christmas', zone: 'kindle-co', type: 'Event', icon: '🕯️', time: 'Dec 20', title: 'Pour your own candle, Bath', desc: 'Choose your scent and pour your own candle in the Kindle & Co studio.' },
+  { gw: 'christmas', zone: 'fairisle-frost', type: 'Event', icon: '🧶', time: 'Dec 22', title: 'Christmas Jumper Day', desc: 'Share a photo of your jumper in ChristmasXX and Fairisle & Frost gives £1 per photo to charity.' },
+  { gw: 'christmas', type: 'Event', icon: '🎶', time: 'Dec 19', title: 'Carols by candlelight, St Cuthbert’s', desc: 'The Chamber Carollers sing by candlelight in Edinburgh. No tickets, everyone sings.' },
+  { gw: 'christmas', zone: 'hollyhock-hampers', type: 'Deadline', icon: '🧺', time: 'Dec 24', title: 'Last order date for Christmas hampers', desc: 'Order Hollyhock hampers by midnight for guaranteed delivery by 27 December.' }
 ]);
 })();
 /* ═════════ /CHRISTMASXX ═════════ */

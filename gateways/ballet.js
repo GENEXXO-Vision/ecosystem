@@ -146,7 +146,7 @@ Object.assign(ZONES, {
     feed: [
       { type: 'post', sub: 'Brand post · 2h', text: 'Rehearsals for <b>The Nutcracker</b>: the Waltz of the Flowers, day nine.', img: U('1766170449376-f68bba7a46fd', 800, 440), eng: '♡ 14.8K · 💬 1.2K · ↗ 2.1K', product: 0 },
       { type: 'post', sub: 'In the studio · Yesterday', text: 'Our dancers get through about 1,200 pairs of pointe shoes in a Nutcracker season.', img: U('1555656220-46e30749d330', 800, 440), eng: '♡ 5.4K · 💬 380' },
-      { type: 'community', who: 'Bea L.', whoBg: BLUSH, sub: 'Community · 1d', text: 'Is there a relaxed performance for my nephew? He finds loud theatres hard.', eng: '♡ 410 · 💬 86', reply: 'Hi Bea! Yes: 6 December in Bristol is a relaxed performance, with the house lights partly up, softer sound effects, a chill-out space and nobody minding a bit of noise. Book through the Nutcracker: Bristol page and choose the 6th. 🎄' }
+      { type: 'community', who: 'Bea L.', whoBg: BLUSH, sub: 'Community · 1d', text: 'Is there a relaxed performance for my nephew? He finds loud theatres hard.', eng: '♡ 410 · 💬 86', reply: 'Hi Bea! Yes: 20 December in Bristol is a relaxed performance, with the house lights partly up, softer sound effects, a chill-out space and nobody minding a bit of noise. Book through the Nutcracker: Bristol page and choose the 6th. 🎄' }
     ],
     events: [ { zoneEvent: true, tag: 'LIVE', title: 'Riverside Ballet Live · Nutcracker rehearsal', when: 'Live now', desc: 'Watch the company rehearse the snow scene live, with the ballet mistress explaining every correction.', registered: 3860, capacity: 9000 } ],
     about: { founded: 'Bristol · 1987', story: 'A small company that has toured classical ballet to towns big companies don’t reach for almost forty years. We joined BalletXX as Founding Partner because our audiences are here.', milestones: [['1987', 'The first tour'], ['2005', 'Our own Nutcracker'], ['2026', 'Founding Partner on BalletXX']], values: ['Ballet for everyone', 'Live music, always', 'Relaxed performances every run'] } }),
@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'pointe', label: 'Pointe', icon: '🩰' }, { key: 'flats', label: 'Flats', icon: '👟' }, { key: 'care', label: 'Care', icon: '🎀' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Sewn, darned and broken in: a <b>Studio Pointe</b> ready for its first class.', img: U('1555656220-46e30749d330', 800, 440), eng: '♡ 6.2K · 💬 480', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Pointe fitting day, Northampton', when: 'Dec 5 · 10:00', desc: 'Free fittings with our makers (teacher’s note needed for a first pair).', registered: 120, capacity: 160 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Pointe fitting day, Northampton', when: 'Jan 2 · 10:00', desc: 'Free fittings with our makers (teacher’s note needed for a first pair).', registered: 120, capacity: 160 } ],
     about: { founded: 'Northampton · 1998', story: 'Shoemakers in England’s shoe town who started making pointe shoes for a local school.', milestones: [['1998', 'The first pointe shoes'], ['2015', 'Three shank strengths'], ['2026', 'Brand Zone on BalletXX']], values: ['Made by hand', 'Fitted, never guessed', 'Skin-tone shades'] } }),
 
   'arabesque-wear': brand({ key: 'arabesque-wear', name: 'Arabesque', color: '#2B3A67', gradient: NAVY, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'leotards', label: 'Leotards', icon: '🩱' }, { key: 'warmups', label: 'Warm-ups', icon: '🧶' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Fourteen sizes, recycled fabric: the <b>Camisole Leotard</b>.', img: U('1675806528444-75a88ed9c014', 800, 440), eng: '♡ 4.6K · 💬 360', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a quarter off warm-ups', when: 'Dec 4 · All day', desc: 'A quarter off every warm-up, for one day.', registered: 2140, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a quarter off warm-ups', when: 'Dec 26 · All day', desc: 'A quarter off every warm-up, for one day.', registered: 2140, capacity: 6000 } ],
     about: { founded: 'Leicester · 2017', story: 'Two dancers who couldn’t find leotards for bodies like theirs. Every style comes in 14 sizes.', milestones: [['2017', 'The first leotard'], ['2023', 'Recycled fabrics'], ['2026', 'Brand Zone on BalletXX']], values: ['Every body', 'Recycled fabric', 'Made in Leicester'] } }),
 
   'barre-at-home': brand({ key: 'barre-at-home', name: 'Barre at Home', color: '#D99AAA', gradient: BLUSH, tier: 'Brand Zone',
@@ -219,12 +219,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('ballet', [
   { gw: 'ballet', zone: 'riverside-ballet', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Riverside Ballet Live · Nutcracker rehearsal', desc: 'The snow scene, rehearsed live, with the ballet mistress explaining every correction.' },
-  { gw: 'ballet', type: 'Event', icon: '🩰', time: 'Dec 1', title: 'Online adult beginners class', desc: 'Adult Ballet Club: a gentle first class from your kitchen.' },
-  { gw: 'ballet', zone: 'arabesque-wear', type: 'Sale', icon: '🧶', time: 'Dec 4', title: 'Arabesque Christmas sale', desc: 'A quarter off every warm-up, for one day.' },
-  { gw: 'ballet', type: 'Event', icon: '🎄', time: 'Dec 4', title: 'The Nutcracker opens, Bristol', desc: 'Riverside Ballet’s opening night, with a live orchestra.' },
-  { gw: 'ballet', zone: 'pointe-ribbon', type: 'Event', icon: '👣', time: 'Dec 5', title: 'Pointe fitting day, Northampton', desc: 'Free fittings with the makers. Teacher’s note needed for a first pair.' },
-  { gw: 'ballet', type: 'Event', icon: '🎟️', time: 'Dec 3', title: 'Group trip to the Nutcracker, Manchester', desc: 'Manchester Adult Ballet goes to the ballet together.' },
-  { gw: 'ballet', type: 'Event', icon: '✨', time: 'Dec 10', title: 'Christmas showcase, Manchester', desc: 'Manchester Adult Ballet’s end-of-year showcase. Everyone dances.' },
+  { gw: 'ballet', type: 'Event', icon: '🩰', time: 'Dec 22', title: 'Online adult beginners class', desc: 'Adult Ballet Club: a gentle first class from your kitchen.' },
+  { gw: 'ballet', zone: 'arabesque-wear', type: 'Sale', icon: '🧶', time: 'Dec 26', title: 'Arabesque Boxing Day sale', desc: 'A quarter off every warm-up, for one day.' },
+  { gw: 'ballet', type: 'Event', icon: '🎄', time: 'Dec 22', title: 'The Nutcracker on tour, Leeds', desc: 'Riverside Ballet’s Christmas week in Leeds, with a live orchestra.' },
+  { gw: 'ballet', zone: 'pointe-ribbon', type: 'Event', icon: '👣', time: 'Jan 2', title: 'Pointe fitting day, Northampton', desc: 'Free fittings with the makers. Teacher’s note needed for a first pair.' },
+  { gw: 'ballet', type: 'Event', icon: '🎟️', time: 'Dec 24', title: 'Group trip to the Nutcracker, Manchester', desc: 'Manchester Adult Ballet goes to the ballet together.' },
+  { gw: 'ballet', type: 'Event', icon: '✨', time: 'Dec 24', title: 'Christmas showcase, Manchester', desc: 'Manchester Adult Ballet’s end-of-year showcase. Everyone dances.' },
   { gw: 'ballet', zone: 'barre-at-home', type: 'Deadline', icon: '🎁', time: 'Dec 23', title: 'Last day for gift memberships', desc: 'Barre at Home: buy by midnight, emailed on Christmas morning.' }
 ]);
 })();

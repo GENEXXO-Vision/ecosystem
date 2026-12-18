@@ -165,7 +165,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'pots', label: 'Pots', icon: '🏺' }, { key: 'extras', label: 'Extras', icon: '🫖' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Seconds Sale this Friday: every slightly wonky pot at half price.', img: U('1632900931939-9a1028f7cef6', 800, 440), eng: '♡ 5.8K · 💬 420', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas seconds sale', when: 'Dec 4 · All day', desc: 'Every second at half price, while they last.', registered: 2240, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day seconds sale', when: 'Dec 26 · All day', desc: 'Every second at half price, while they last.', registered: 2240, capacity: 5000 } ],
     about: { founded: 'Stoke-on-Trent · 2016', story: 'Three potters in an old pottery bank in Burslem who only make one thing: pots that plants can live in.', milestones: [['2016', 'The first kiln firing'], ['2022', '100,000 pots thrown'], ['2026', 'Brand Zone on PlantXX']], values: ['Always a drainage hole', 'Made in the Potteries', 'Seconds, never skipped'] } }),
 
   'rootwell': brand({ key: 'rootwell', name: 'Rootwell', color: '#5E7431', gradient: MOSS, tier: 'Brand Zone',
@@ -179,7 +179,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'compost', label: 'Compost', icon: '🟫' }, { key: 'feed', label: 'Feed', icon: '🐑' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Our <b>Houseplant Mix</b>: chunky, airy, and not a gram of peat.', img: U('1615671524827-c1fe3973b648', 800, 440), eng: '♡ 4.2K · 💬 360', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Going peat-free: free webinar', when: 'Dec 2 · 19:00', desc: 'Why it matters and how to get the best from peat-free compost.', registered: 1460, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Going peat-free: free webinar', when: 'Dec 23 · 19:00', desc: 'Why it matters and how to get the best from peat-free compost.', registered: 1460, capacity: 3000 } ],
     about: { founded: 'Cumbria · 2011', story: 'A sheep farm that started composting its wool. Now we make peat-free compost for gardeners across Britain.', milestones: [['2011', 'The first wool compost'], ['2021', 'Soil Association approval'], ['2026', 'Brand Zone on PlantXX']], values: ['Never peat', 'British wool', 'Results first'] } }),
 
   'greenhand': brand({ key: 'greenhand', name: 'Greenhand Tools', color: '#36748A', gradient: SKY, tier: 'Brand Zone',
@@ -193,7 +193,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'digging', label: 'Digging', icon: '🪏' }, { key: 'cutting', label: 'Cutting', icon: '✂️' }, { key: 'gifts', label: 'Gift sets', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'The <b>Border Spade</b>: for people who find a full-size spade too much.', img: U('1533792344354-ed5e8fc12494', 800, 440), eng: '♡ 2.4K · 💬 180', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 17 · 23:59', desc: 'Order gift sets by midnight on 17 December for delivery before Christmas.', registered: 680, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 24 · 23:59', desc: 'Order gift sets by midnight on 24 December for delivery before Christmas.', registered: 680, capacity: 2000 } ],
     about: { founded: 'Sheffield · 1908', story: 'A forge in the Don Valley that made agricultural tools for a century, and now makes them for gardeners.', milestones: [['1908', 'The forge opens'], ['2018', 'Selling direct to gardeners'], ['2026', 'Brand Zone on PlantXX']], values: ['Forged, not stamped', 'Every part replaceable', 'Guaranteed for life'] } }),
 
   'lea-valley-growers': { key: 'lea-valley-growers', kind: 'business', gw: 'plant', name: 'Lea Valley Growers', color: '#2F7D4A', gradient: LEAF, img: U('1774446931753-5c28039f1a41', 900, 500),
@@ -222,13 +222,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('plant', [
   { gw: 'plant', zone: 'fernway', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Fernway Live · Winter houseplant clinic', desc: 'Growers answer your winter plant questions live from the glasshouse.' },
-  { gw: 'plant', type: 'Event', icon: '🧄', time: 'Nov 28', title: 'Garlic planting morning, Sheffield', desc: 'Sheffield Allotment Network: bring a fork, leave with garlic in the ground.' },
-  { gw: 'plant', zone: 'potters-field', type: 'Sale', icon: '🏺', time: 'Dec 4', title: 'Potter’s Field seconds sale', desc: 'Every slightly wonky pot at half price, for one day.' },
-  { gw: 'plant', zone: 'rootwell', type: 'Event', icon: '🟫', time: 'Dec 2', title: 'Going peat-free: free webinar', desc: 'Rootwell on why peat matters and how to get the best from peat-free compost.' },
-  { gw: 'plant', type: 'Event', icon: '🩺', time: 'Dec 3', title: 'Winter houseplant clinic, live', desc: 'Houseplant Hospital with Owen Price: bring your saddest leaf.' },
-  { gw: 'plant', type: 'Event', icon: '🌱', time: 'Dec 5', title: 'Cuttings swap', desc: 'Houseplant Hospital: sign up online and swap cuttings at local meet-ups.' },
-  { gw: 'plant', type: 'Event', icon: '🏡', time: 'Dec 10', title: 'Small gardens that flower all year', desc: 'A free talk by Ruth Akande on planting for every month.' },
-  { gw: 'plant', zone: 'greenhand', type: 'Deadline', icon: '🎁', time: 'Dec 17', title: 'Last order for Christmas tool gifts', desc: 'Greenhand Tools: order gift sets by midnight for delivery before Christmas.' }
+  { gw: 'plant', type: 'Event', icon: '🧄', time: 'Dec 19', title: 'Garlic planting morning, Sheffield', desc: 'Sheffield Allotment Network: bring a fork, leave with garlic in the ground.' },
+  { gw: 'plant', zone: 'potters-field', type: 'Sale', icon: '🏺', time: 'Jan 8', title: 'Potter’s Field seconds sale', desc: 'Every slightly wonky pot at half price, for one day.' },
+  { gw: 'plant', zone: 'rootwell', type: 'Event', icon: '🟫', time: 'Dec 23', title: 'Going peat-free: free webinar', desc: 'Rootwell on why peat matters and how to get the best from peat-free compost.' },
+  { gw: 'plant', type: 'Event', icon: '🩺', time: 'Jan 7', title: 'Winter houseplant clinic, live', desc: 'Houseplant Hospital with Owen Price: bring your saddest leaf.' },
+  { gw: 'plant', type: 'Event', icon: '🌱', time: 'Jan 2', title: 'Cuttings swap', desc: 'Houseplant Hospital: sign up online and swap cuttings at local meet-ups.' },
+  { gw: 'plant', type: 'Event', icon: '🏡', time: 'Jan 7', title: 'Small gardens that flower all year', desc: 'A free talk by Ruth Akande on planting for every month.' },
+  { gw: 'plant', zone: 'greenhand', type: 'Deadline', icon: '🎁', time: 'Dec 24', title: 'Last order for Christmas tool gifts', desc: 'Greenhand Tools: order gift sets by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /PLANTXX ═════════ */

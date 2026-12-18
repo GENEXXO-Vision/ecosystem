@@ -96,7 +96,7 @@ GATEWAYS.buddhism = {
       rules: ['Respect every tradition', 'No health claims', 'Questions always welcome'],
       mods: ['@tenzin_wright_teaching', '@morning_sitter_ana'],
       threads: [ { t: 'Bodhi Day: how does your sangha mark it?', by: '@morning_sitter_ana', tag: 'FESTIVALS', replies: 1240, ago: 0, votes: 2680 }, { t: 'Sitting with a busy mind', by: '@tenzin_wright_teaching', tag: 'PRACTICE', replies: 980, ago: 1, votes: 2140 }, { t: 'Theravada and Mahayana: a gentle intro', by: '@dr_june_study', tag: 'STUDY', replies: 720, ago: 2, votes: 1760 }, { t: 'Visiting a temple for the first time', by: '@morning_sitter_ana', tag: 'TEMPLES', replies: 640, ago: 3, votes: 1480 } ],
-      events: [ { title: 'Live: Bodhi Day sitting', day: 10, time: '19:00', where: 'Online' }, { title: 'Study evening: the Dhammapada', day: 4, time: '19:30', where: 'Online' } ] },
+      events: [ { title: 'Live: year-end sitting', day: 10, time: '19:00', where: 'Online' }, { title: 'Study evening: the Dhammapada', day: 4, time: '19:30', where: 'Online' } ] },
     { key: 'manchester-evening-sitting', name: 'Manchester Evening Sitting', domain: 'manchester.buddhismxx.com', color: '#7F1D1D', img: U('1643682661044-f0c34205dd65', 900, 500),
       scope: 'Local', where: 'Manchester', members: 380, online: 11, tagline: 'Thirty minutes of silence, then tea.',
       about: 'A weekly evening sitting in central Manchester, open to everyone. Thirty minutes of silent meditation, a short reading, then tea and conversation. Cushions and chairs provided.',
@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'cushions', label: 'Cushions', icon: '🟠' }, { key: 'bells', label: 'Bells & travel', icon: '🔔' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Flags along the forest bridge, cushions in the workshop. The <b>Zabuton Mat</b> is back in stock.', img: U('1761498084106-6b4e47de3beb', 800, 440), eng: '♡ 4.2K · 💬 260', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter cushions: 15% off', when: 'Dec 3 · All week', desc: 'Zafus and mats, 15% off.', registered: 860, capacity: 2400 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter cushions: 15% off', when: 'Jan 7 · All week', desc: 'Zafus and mats, 15% off.', registered: 860, capacity: 2400 } ],
     about: { founded: 'Totnes · 2011', story: 'A couple who couldn’t find a cushion they liked, so they learned to make one.', milestones: [['2011', 'The first zafu'], ['2019', 'Bells'], ['2026', 'Brand Zone on BuddhismXX']], values: ['Made by hand', 'Natural materials', 'Fair prices'] } }),
 
   'sandal-lane-incense': brand({ key: 'sandal-lane-incense', name: 'Sandal Lane Incense', color: '#BE185D', gradient: LOTUS, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'sticks', label: 'Sticks', icon: '🪵' }, { key: 'cones', label: 'Cones & holders', icon: '🔺' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Two cones, two thin trails of smoke. Our <b>Incense Cones</b>, sandalwood and rose.', img: U('1762541115443-d83816da748c', 800, 440), eng: '♡ 3.8K · 💬 210', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Workshop: rolling incense by hand', when: 'Dec 6 · 14:00', desc: 'Live online, materials posted to you.', registered: 340, capacity: 900 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Workshop: rolling incense by hand', when: 'Dec 27 · 14:00', desc: 'Live online, materials posted to you.', registered: 340, capacity: 900 } ],
     about: { founded: 'Brighton · 2014', story: 'A small workshop making natural incense the slow way, with sustainably sourced wood.', milestones: [['2014', 'First batch'], ['2021', 'Sustainable sandalwood'], ['2026', 'Brand Zone on BuddhismXX']], values: ['Natural ingredients', 'Sustainable sourcing', 'Small batches'] } }),
 
   'bodhi-leaf-books': brand({ key: 'bodhi-leaf-books', name: 'Bodhi Leaf Books', color: '#3F6212', gradient: MOSS, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'texts', label: 'Texts', icon: '📗' }, { key: 'guides', label: 'Guides', icon: '📘' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Monks walking to morning alms, a scene from <b>Many Paths</b>, our guide to the traditions.', img: U('1575129694595-28364f2bcdc0', 800, 440), eng: '♡ 3.4K · 💬 190', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Book talk: Many Paths', when: 'Dec 9 · 19:00', desc: 'The author on Buddhism’s traditions, live.', registered: 420, capacity: 1200 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Book talk: Many Paths', when: 'Dec 30 · 19:00', desc: 'The author on Buddhism’s traditions, live.', registered: 420, capacity: 1200 } ],
     about: { founded: 'Oxford · 2009', story: 'A small press publishing careful translations and plain-English guides, edited with practitioners from each tradition.', milestones: [['2009', 'First translation'], ['2020', 'Study packs'], ['2026', 'Brand Zone on BuddhismXX']], values: ['Faithful translation', 'Every tradition', 'Plain English'] } }),
 
   'stillpoint-retreat-house': { key: 'stillpoint-retreat-house', kind: 'business', gw: 'buddhism', name: 'Stillpoint Retreat House', color: '#C2410C', gradient: SAFFRON, img: U('1474557157379-8aa74a6ef541', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('buddhism', [
   { gw: 'buddhism', zone: 'clearwater-meditation', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Clearwater Live · an evening sitting with a teacher', desc: 'Guided and silent meditation, then questions.' },
-  { gw: 'buddhism', type: 'Event', icon: '📖', time: 'Dec 2', title: 'Study evening: the Dhammapada', desc: 'Sitting Together reads a chapter, slowly.' },
-  { gw: 'buddhism', zone: 'zafu-and-bell', type: 'Sale', icon: '🟠', time: 'Dec 3', title: 'Winter cushions: 15% off', desc: 'Zafus and mats, 15% off.' },
-  { gw: 'buddhism', type: 'Event', icon: '🍵', time: 'Dec 3', title: 'Manchester Evening Sitting', desc: 'Thirty minutes of silence, then tea.' },
-  { gw: 'buddhism', zone: 'sandal-lane-incense', type: 'Event', icon: '🪵', time: 'Dec 6', title: 'Workshop: rolling incense by hand', desc: 'Live online, materials posted to you.' },
-  { gw: 'buddhism', type: 'Event', icon: '🌳', time: 'Dec 8', title: 'Live: Bodhi Day sitting', desc: 'Remembering the Buddha’s awakening.' },
-  { gw: 'buddhism', zone: 'bodhi-leaf-books', type: 'Event', icon: '📘', time: 'Dec 9', title: 'Book talk: Many Paths', desc: 'The author on Buddhism’s traditions, live.' },
-  { gw: 'buddhism', type: 'Event', icon: '🙏', time: 'Dec 10', title: 'Care at the end of life, with Margaret Hollis', desc: 'A gentle talk for carers and sanghas.' }
+  { gw: 'buddhism', type: 'Event', icon: '📖', time: 'Dec 23', title: 'Study evening: the Dhammapada', desc: 'Sitting Together reads a chapter, slowly.' },
+  { gw: 'buddhism', zone: 'zafu-and-bell', type: 'Sale', icon: '🟠', time: 'Jan 7', title: 'Winter cushions: 15% off', desc: 'Zafus and mats, 15% off.' },
+  { gw: 'buddhism', type: 'Event', icon: '🍵', time: 'Jan 7', title: 'Manchester Evening Sitting', desc: 'Thirty minutes of silence, then tea.' },
+  { gw: 'buddhism', zone: 'sandal-lane-incense', type: 'Event', icon: '🪵', time: 'Dec 27', title: 'Workshop: rolling incense by hand', desc: 'Live online, materials posted to you.' },
+  { gw: 'buddhism', type: 'Event', icon: '🌳', time: 'Dec 31', title: 'Live: year-end sitting', desc: 'Ending the year in quiet, together.' },
+  { gw: 'buddhism', zone: 'bodhi-leaf-books', type: 'Event', icon: '📘', time: 'Dec 30', title: 'Book talk: Many Paths', desc: 'The author on Buddhism’s traditions, live.' },
+  { gw: 'buddhism', type: 'Event', icon: '🙏', time: 'Jan 7', title: 'Care at the end of life, with Margaret Hollis', desc: 'A gentle talk for carers and sanghas.' }
 ]);
 })();
 /* ═════════ /BUDDHISMXX ═════════ */

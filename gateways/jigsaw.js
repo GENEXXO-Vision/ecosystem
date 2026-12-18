@@ -161,7 +161,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'membership', label: 'Membership', icon: '📦' }, { key: 'donate', label: 'Donate', icon: '💚' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Counted, bagged and ready to post: this week’s 1,200 library puzzles.', img: U('1777261904975-0c12df7bdcdb', 800, 440), eng: '♡ 3.4K · 💬 240', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Order by 16 Dec for Christmas puzzles', when: 'Dec 16 · 23:59', desc: 'Your Christmas puzzles arrive before the 24th.', registered: 820, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Order by 23 Dec for Christmas puzzles', when: 'Dec 23 · 23:59', desc: 'Your Christmas puzzles arrive before the 24th.', registered: 820, capacity: 3000 } ],
     about: { founded: 'Norwich · 2020', story: 'Started during lockdown with 200 puzzles on a spare-room shelf. Now 4,000 puzzles and 9,000 members.', milestones: [['2020', 'The first 200 puzzles'], ['2023', '4,000 puzzles'], ['2026', 'Brand Zone on JigsawXX']], values: ['Every piece counted', 'Reuse over buying new', 'Free postage both ways'] } }),
 
   'board-sort': brand({ key: 'board-sort', name: 'Board & Sort', color: '#B9472B', gradient: CORAL, tier: 'Brand Zone',
@@ -175,7 +175,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boards', label: 'Boards', icon: '🗄️' }, { key: 'mats', label: 'Mats', icon: '🌀' }, { key: 'trays', label: 'Trays', icon: '🟦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Edges in one tray, sky in another: the <b>Sorting Trays</b>, stacked.', img: U('1684773585761-fde68b4ece42', 800, 440), eng: '♡ 5.6K · 💬 420', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a quarter off boards', when: 'Dec 4 · All day', desc: 'A quarter off every board and desk, for one day.', registered: 1240, capacity: 3500 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a quarter off boards', when: 'Dec 26 · All day', desc: 'A quarter off every board and desk, for one day.', registered: 1240, capacity: 3500 } ],
     about: { founded: 'Sheffield · 2018', story: 'A carpenter who built a puzzle board for his mum and got 400 orders from her friends.', milestones: [['2018', 'The first board'], ['2022', 'The Puzzle Desk'], ['2026', 'Brand Zone on JigsawXX']], values: ['Made in Sheffield', 'FSC timber', 'Repairs for life'] } }),
 
   'puzzle-post': brand({ key: 'puzzle-post', name: 'Puzzle Post', color: '#7A52AE', gradient: PLUM, tier: 'Brand Zone',
@@ -189,7 +189,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'subscription', label: 'Subscribe', icon: '❓' }, { key: 'back-issues', label: 'Back issues', icon: '🗼' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'December’s riddle: “I’m quiet, I’m cold, and I’m full of light.”', img: U('1730804518415-75297e8d2a41', 800, 440), eng: '♡ 2.8K · 💬 410', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December mystery puzzle ships', when: 'Dec 1 · 09:00', desc: 'December’s mystery puzzle goes out to every subscriber.', registered: 4200, capacity: 9000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December mystery puzzle ships', when: 'Dec 22 · 09:00', desc: 'December’s mystery puzzle goes out to every subscriber.', registered: 4200, capacity: 9000 } ],
     about: { founded: 'Cardiff · 2021', story: 'A puzzler and an illustrator who wanted independent artists on more puzzle boxes, and no pictures on any of them.', milestones: [['2021', 'The first mystery'], ['2024', '50 artists'], ['2026', 'Brand Zone on JigsawXX']], values: ['Artists paid royalties', 'Recycled board', 'No spoilers'] } }),
 
   'fernleigh-board-mill': { key: 'fernleigh-board-mill', kind: 'business', gw: 'jigsaw', name: 'Fernleigh Board Mill', color: '#138A80', gradient: TEAL, img: U('1612385763901-68857dd4c43c', 900, 500),
@@ -218,12 +218,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('jigsaw', [
   { gw: 'jigsaw', zone: 'haverly-puzzles', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Haverly Live · Speed puzzling, 500 pieces against the clock', desc: 'Four of Britain’s fastest puzzlers race the same puzzle live, with commentary.' },
-  { gw: 'jigsaw', zone: 'board-sort', type: 'Sale', icon: '🗄️', time: 'Dec 4', title: 'Board & Sort Christmas sale', desc: 'A quarter off every board and desk, for one day.' },
-  { gw: 'jigsaw', type: 'Event', icon: '⏱️', time: 'Nov 28', title: 'Online speed puzzling heat', desc: 'The Thousand Piece Club: same puzzle, same start, 90 minutes.' },
-  { gw: 'jigsaw', type: 'Event', icon: '🔄', time: 'Nov 28', title: 'Monthly puzzle swap, Bath', desc: 'Bath Puzzle Swap: bring one, take one, have cake.' },
-  { gw: 'jigsaw', zone: 'puzzle-post', type: 'Event', icon: '❓', time: 'Dec 1', title: 'December mystery puzzle ships', desc: 'Puzzle Post’s December mystery goes out.' },
-  { gw: 'jigsaw', type: 'Event', icon: '🏁', time: 'Dec 10', title: 'Speed puzzling night, Bath', desc: 'Bath Puzzle Swap: pairs race a 500 in a church hall.' },
-  { gw: 'jigsaw', zone: 'piece-together', type: 'Deadline', icon: '📦', time: 'Dec 16', title: 'Order by 16 Dec for Christmas puzzles', desc: 'Piece Together: your Christmas puzzles arrive before the 24th.' },
+  { gw: 'jigsaw', zone: 'board-sort', type: 'Sale', icon: '🗄️', time: 'Dec 26', title: 'Board & Sort Boxing Day sale', desc: 'A quarter off every board and desk, for one day.' },
+  { gw: 'jigsaw', type: 'Event', icon: '⏱️', time: 'Dec 19', title: 'Online speed puzzling heat', desc: 'The Thousand Piece Club: same puzzle, same start, 90 minutes.' },
+  { gw: 'jigsaw', type: 'Event', icon: '🔄', time: 'Dec 19', title: 'Monthly puzzle swap, Bath', desc: 'Bath Puzzle Swap: bring one, take one, have cake.' },
+  { gw: 'jigsaw', zone: 'puzzle-post', type: 'Event', icon: '❓', time: 'Dec 22', title: 'December mystery puzzle ships', desc: 'Puzzle Post’s December mystery goes out.' },
+  { gw: 'jigsaw', type: 'Event', icon: '🏁', time: 'Jan 7', title: 'Speed puzzling night, Bath', desc: 'Bath Puzzle Swap: pairs race a 500 in a church hall.' },
+  { gw: 'jigsaw', zone: 'piece-together', type: 'Deadline', icon: '📦', time: 'Dec 23', title: 'Order by 23 Dec for Christmas puzzles', desc: 'Piece Together: your Christmas puzzles arrive before the 24th.' },
   { gw: 'jigsaw', type: 'Event', icon: '🎄', time: 'Dec 24', title: 'Christmas puzzle-along', desc: 'The Thousand Piece Club: everyone starts the same puzzle on Christmas Eve.' }
 ]);
 })();

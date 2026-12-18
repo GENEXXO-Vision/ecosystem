@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'needles', label: 'Needles', icon: '🪡' }, { key: 'bags', label: 'Bags', icon: '👜' }, { key: 'notions', label: 'Notions', icon: '📎' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Everything for the project in one place: the <b>Project Bag</b>, with a yarn hole and a pocket for the pattern.', img: U('1762955911310-f068a0622703', 800, 440), eng: '♡ 5.8K · 💬 420', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a fifth off needles', when: 'Dec 4 · All day', desc: 'A fifth off every needle and set, for one day.', registered: 2860, capacity: 7000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a fifth off needles', when: 'Dec 26 · All day', desc: 'A fifth off every needle and set, for one day.', registered: 2860, capacity: 7000 } ],
     about: { founded: 'Sheffield · 2014', story: 'A woodturner and a knitter who wanted needles that felt nice to hold. Every tip is turned from FSC birch.', milestones: [['2014', 'The first straight needles'], ['2021', 'The interchangeable set'], ['2026', 'Brand Zone on KnitXX']], values: ['Made to last', 'FSC birch', 'Spare parts for everything'] } }),
 
   'pattern-post': brand({ key: 'pattern-post', name: 'Pattern Post', color: '#56704A', gradient: MOSS, tier: 'Brand Zone',
@@ -178,7 +178,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'club', label: 'Pattern Club', icon: '📬' }, { key: 'patterns', label: 'Patterns', icon: '📄' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'A sneak peek at December’s <b>Fair Isle yoke</b>.', img: U('1643015862949-5c8d15a4242e', 800, 440), eng: '♡ 6.2K · 💬 510', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December pattern release', when: 'Dec 1 · 09:00', desc: 'The Fair Isle yoke lands in every inbox, with a live Q&A at lunchtime.', registered: 3420, capacity: 8000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December pattern release', when: 'Dec 22 · 09:00', desc: 'The Fair Isle yoke lands in every inbox, with a live Q&A at lunchtime.', registered: 3420, capacity: 8000 } ],
     about: { founded: 'Glasgow · 2019', story: 'Two technical editors who wanted new designers to get paid fairly. Designers keep 70% of every pattern.', milestones: [['2019', 'The first monthly pattern'], ['2024', '40,000 members'], ['2026', 'Brand Zone on KnitXX']], values: ['Designers paid fairly', 'Every pattern tech-edited', 'Sizes for every body'] } }),
 
   'cast-on-kits': brand({ key: 'cast-on-kits', name: 'Cast On Kits', color: '#A88B62', gradient: OAT, tier: 'Brand Zone',
@@ -192,7 +192,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'kits', label: 'Kits', icon: '🧣' }, { key: 'kids', label: 'For kids', icon: '🧒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'The <b>Learn to Knit Kit</b> is our top Christmas gift for the third year running.', img: U('1773499129478-933a7a421f84', 800, 440), eng: '♡ 3.4K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for delivery before Christmas.', registered: 1240, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 1240, capacity: 4000 } ],
     about: { founded: 'Bristol · 2017', story: 'A knitting teacher whose beginners kept asking what to buy. So she put it all in a box.', milestones: [['2017', 'The first scarf kit'], ['2023', '200,000 kits sent'], ['2026', 'Brand Zone on KnitXX']], values: ['Beginners first', 'British wool', 'Plastic-free boxes'] } }),
 
   'borders-spinning': { key: 'borders-spinning', kind: 'business', gw: 'knit', name: 'Borders Spinning Mill', color: '#9333EA', gradient: HEATHER, img: U('1584992236310-6edddc08acff', 900, 500),
@@ -221,13 +221,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('knit', [
   { gw: 'knit', zone: 'heather-hank', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Heather & Hank Live · Christmas jumper knit-along', desc: 'Cast on with the dyehouse team live: clue 1 of the Christmas jumper.' },
-  { gw: 'knit', type: 'Event', icon: '🧶', time: 'Nov 29', title: 'Knit Night online', desc: 'Knit Night: bring what’s on your needles and say hello.' },
-  { gw: 'knit', zone: 'needle-nook', type: 'Sale', icon: '🪡', time: 'Dec 4', title: 'Needle & Nook Christmas sale', desc: 'A fifth off every needle and set, for one day.' },
-  { gw: 'knit', zone: 'pattern-post', type: 'Event', icon: '📬', time: 'Dec 1', title: 'December pattern release: Fair Isle yoke', desc: 'Pattern Post: out at 9am, live Q&A at lunchtime.' },
-  { gw: 'knit', type: 'Event', icon: '🧵', time: 'Dec 5', title: 'Mending workshop, Bristol', desc: 'Tom Hughes: learn to darn, and take home a darning mushroom.' },
-  { gw: 'knit', type: 'Event', icon: '🎄', time: 'Dec 6', title: 'Christmas craft fair, Leeds', desc: 'Leeds Knit & Natter has a stall at the Corn Exchange. Come and say hello.' },
-  { gw: 'knit', type: 'Event', icon: '🧥', time: 'Dec 10', title: 'Fair Isle workshop, Edinburgh', desc: 'Morag Flett: two colours, one hat, a full day.' },
-  { gw: 'knit', zone: 'cast-on-kits', type: 'Deadline', icon: '🎁', time: 'Dec 18', title: 'Last order for Christmas kits', desc: 'Cast On Kits: order by midnight for delivery before Christmas.' }
+  { gw: 'knit', type: 'Event', icon: '🧶', time: 'Dec 20', title: 'Knit Night online', desc: 'Knit Night: bring what’s on your needles and say hello.' },
+  { gw: 'knit', zone: 'needle-nook', type: 'Sale', icon: '🪡', time: 'Dec 26', title: 'Needle & Nook Boxing Day sale', desc: 'A fifth off every needle and set, for one day.' },
+  { gw: 'knit', zone: 'pattern-post', type: 'Event', icon: '📬', time: 'Dec 22', title: 'December pattern release: Fair Isle yoke', desc: 'Pattern Post: out at 9am, live Q&A at lunchtime.' },
+  { gw: 'knit', type: 'Event', icon: '🧵', time: 'Jan 2', title: 'Mending workshop, Bristol', desc: 'Tom Hughes: learn to darn, and take home a darning mushroom.' },
+  { gw: 'knit', type: 'Event', icon: '🎄', time: 'Dec 20', title: 'Christmas craft fair, Leeds', desc: 'Leeds Knit & Natter has a stall at the Corn Exchange. Come and say hello.' },
+  { gw: 'knit', type: 'Event', icon: '🧥', time: 'Jan 7', title: 'Fair Isle workshop, Edinburgh', desc: 'Morag Flett: two colours, one hat, a full day.' },
+  { gw: 'knit', zone: 'cast-on-kits', type: 'Deadline', icon: '🎁', time: 'Dec 21', title: 'Last order for Christmas kits', desc: 'Cast On Kits: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /KNITXX ═════════ */

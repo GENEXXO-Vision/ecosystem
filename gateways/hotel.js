@@ -149,7 +149,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Behind the desk · Yesterday', text: 'Every new guest gets a handwritten note with three things to do within ten minutes’ walk.', img: U('1573052905904-34ad8c27f0cc', 800, 440), eng: '♡ 4.8K · 💬 320' },
       { type: 'community', who: 'Nat P.', whoBg: ROSE, sub: 'Community · 1d', text: 'Proposing in Edinburgh in December. Can you help make the room special?', eng: '♡ 412 · 💬 88', reply: 'Congratulations, Nat! Book the Turret Room Upgrade and add a note when you book. Our Edinburgh team will have flowers, a bottle on ice and the curtains open on the castle at sunset. We will keep it secret. 🏰' }
     ],
-    events: [ { zoneEvent: true, tag: 'OFFER', title: 'Winter Weekend early booking', when: 'Nov 30 · 23:59', desc: 'Book a January or February Winter Weekend by 30 November for a free dinner upgrade.', registered: 2840, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'OFFER', title: 'Winter Weekend early booking', when: 'Dec 21 · 23:59', desc: 'Book a January or February Winter Weekend by 21 December for a free dinner upgrade.', registered: 2840, capacity: 6000 } ],
     about: { founded: 'Edinburgh · 2012', story: 'One townhouse hotel in Edinburgh that became nine small hotels in places we love. We joined GENEXXO as HotelXX’s Founding Partner because our guests already talk about us here.', milestones: [['2012', 'The first hotel opens in Edinburgh'], ['2020', 'Bath and Grasmere join'], ['2026', 'Founding Partner on HotelXX']], values: ['Small on purpose', 'Local staff, local food', 'No hidden charges'] } }),
 
   'pillowry': brand({ key: 'pillowry', name: 'Pillowry', color: '#A78BFA', gradient: PLUM, tier: 'Brand Zone',
@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'pillows', label: 'Pillows', icon: '🛏️' }, { key: 'linen', label: 'Bed linen', icon: '🧺' }, { key: 'duvets', label: 'Duvets', icon: '☁️' }, { key: 'toppers', label: 'Toppers', icon: '🛌' }, { key: 'extras', label: 'Extras', icon: '🌿' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'The <b>Hotel Pillow</b>, now in two firmnesses.', img: U('1631049307264-da0ec9d70304', 800, 440), eng: '♡ 6.2K · 💬 480', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas bedding sale', when: 'Dec 4 · All day', desc: 'A quarter off sheets, duvets and toppers for one day.', registered: 4120, capacity: 10000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day bedding sale', when: 'Dec 26 · All day', desc: 'A quarter off sheets, duvets and toppers for one day.', registered: 4120, capacity: 10000 } ],
     about: { founded: 'Manchester · 2015', story: 'We made pillows for hotels for ten years before guests started asking where to buy them. Now we sell to both.', milestones: [['2015', 'The first hotel order'], ['2022', 'Selling to guests at home'], ['2026', 'Brand Zone on HotelXX']], values: ['Made to be washed', 'Recycled fills', '100-night trial'] } }),
 
   'bramble-bath': brand({ key: 'bramble-bath', name: 'Bramble & Bath', color: '#7FA88E', gradient: SAGE, tier: 'Brand Zone',
@@ -179,7 +179,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'sets', label: 'Sets', icon: '🧴' }, { key: 'refills', label: 'Refills', icon: '♻️' }, { key: 'bath', label: 'Bath', icon: '🛁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'In 340 hotels and counting. Our <b>Hotel Bathroom Set</b> brings it home.', img: U('1648042497232-25de1ed8aaf2', 800, 440), eng: '♡ 3.8K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for delivery before Christmas.', registered: 920, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 920, capacity: 3000 } ],
     about: { founded: 'Frome · 2018', story: 'Two former hotel housekeepers who hated throwing away half-used tiny bottles. Everything we make is refillable.', milestones: [['2018', 'The first refill pouch'], ['2024', 'In 300 hotels'], ['2026', 'Brand Zone on HotelXX']], values: ['Refill, never landfill', 'Made in Somerset', 'Kind to skin'] } }),
 
   'concierge-club': brand({ key: 'concierge-club', name: 'The Concierge Club', color: '#D98BA5', gradient: ROSE, tier: 'Brand Zone',
@@ -222,13 +222,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('hotel', [
   { gw: 'hotel', zone: 'concierge-club', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Concierge Club Live · Winter hotel deals', desc: 'Two concierges pick the best winter stays and answer your questions in the chat.' },
-  { gw: 'hotel', type: 'Event', icon: '🍳', time: 'Nov 28', title: 'Hotel Hunters breakfast awards: vote closes', desc: 'The community’s vote for the best hotel breakfast in the UK closes at 8pm.' },
-  { gw: 'hotel', zone: 'pillowry', type: 'Sale', icon: '🛏️', time: 'Dec 4', title: 'Pillowry Christmas bedding sale', desc: 'A quarter off sheets, duvets and toppers for one day.' },
-  { gw: 'hotel', zone: 'linen-lantern', type: 'Deadline', icon: '🏨', time: 'Nov 30', title: 'Winter Weekend early booking ends', desc: 'Linen & Lantern: book January or February by midnight for a free dinner upgrade.' },
-  { gw: 'hotel', type: 'Event', icon: '🛎️', time: 'Dec 2', title: 'Front-desk skills evening, London', desc: 'London Hospitality Network with James Okafor: arrivals, complaints and the first five minutes.' },
-  { gw: 'hotel', type: 'Event', icon: '🥂', time: 'Dec 6', title: 'Hotel Hunters winter meet-up', desc: 'Drinks in Covent Garden and the breakfast awards results.' },
-  { gw: 'hotel', type: 'Event', icon: '📷', time: 'Dec 11', title: 'Photograph your rooms: online masterclass', desc: 'Sofia Reyes on light, styling and phone settings for small hotels and B&Bs. Free.' },
-  { gw: 'hotel', zone: 'bramble-bath', type: 'Deadline', icon: '🧴', time: 'Dec 18', title: 'Last order for Christmas delivery', desc: 'Bramble & Bath: order by midnight for delivery before Christmas.' }
+  { gw: 'hotel', type: 'Event', icon: '🍳', time: 'Dec 19', title: 'Hotel Hunters breakfast awards: vote closes', desc: 'The community’s vote for the best hotel breakfast in the UK closes at 8pm.' },
+  { gw: 'hotel', zone: 'pillowry', type: 'Sale', icon: '🛏️', time: 'Dec 26', title: 'Pillowry Boxing Day bedding sale', desc: 'A quarter off sheets, duvets and toppers for one day.' },
+  { gw: 'hotel', zone: 'linen-lantern', type: 'Deadline', icon: '🏨', time: 'Dec 21', title: 'Winter Weekend early booking ends', desc: 'Linen & Lantern: book January or February by midnight for a free dinner upgrade.' },
+  { gw: 'hotel', type: 'Event', icon: '🛎️', time: 'Dec 23', title: 'Front-desk skills evening, London', desc: 'London Hospitality Network with James Okafor: arrivals, complaints and the first five minutes.' },
+  { gw: 'hotel', type: 'Event', icon: '🥂', time: 'Dec 27', title: 'Hotel Hunters winter meet-up', desc: 'Drinks in Covent Garden and the breakfast awards results.' },
+  { gw: 'hotel', type: 'Event', icon: '📷', time: 'Jan 8', title: 'Photograph your rooms: online masterclass', desc: 'Sofia Reyes on light, styling and phone settings for small hotels and B&Bs. Free.' },
+  { gw: 'hotel', zone: 'bramble-bath', type: 'Deadline', icon: '🧴', time: 'Dec 21', title: 'Last order for Christmas delivery', desc: 'Bramble & Bath: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /HOTELXX ═════════ */

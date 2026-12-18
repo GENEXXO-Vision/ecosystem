@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'parking', label: 'Parking', icon: '🅿️' }, { key: 'food', label: 'Food', icon: '🍳' }, { key: 'fleet', label: 'Fleet', icon: '💳' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Snow at our A1 stop tonight: bays filling up, showers hot, kitchen open.', img: U('1763895934500-37caf15f1f97', 800, 440), eng: '♡ 8.4K · 💬 640', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas dinner for drivers', when: 'Dec 13 · 12:00', desc: 'Free Christmas dinner at every Lantern for drivers on the road.', registered: 1860, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas dinner for drivers', when: 'Dec 20 · 12:00', desc: 'Free Christmas dinner at every Lantern for drivers on the road.', registered: 1860, capacity: 4000 } ],
     about: { founded: 'Doncaster · 2012', story: 'A former driver who was fed up with unlit laybys, and built the truck stop he wanted to sleep in.', milestones: [['2012', 'The first Lantern'], ['2023', 'Twenty stops'], ['2026', 'Brand Zone on TruckXX']], values: ['Lit, fenced and watched', 'Clean showers, always', 'Drivers first'] } }),
 
   'nightroute-cab': brand({ key: 'nightroute-cab', name: 'Nightroute Cab Gear', color: '#94A3B8', gradient: STEEL, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'sleep', label: 'Sleep', icon: '🛏️' }, { key: 'kitchen', label: 'Kitchen', icon: '☕' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Tail lights, tea in the <b>Cab Kettle</b>, last mile to the stop.', img: U('1795370518758-93bc97f645a5', 800, 440), eng: '♡ 3.2K · 💬 210', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 25% off cab kit', when: 'Dec 4 · All day', desc: 'A quarter off everything, one day only.', registered: 1240, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 25% off cab kit', when: 'Dec 26 · All day', desc: 'A quarter off everything, one day only.', registered: 1240, capacity: 5000 } ],
     about: { founded: 'Preston · 2015', story: 'A driver couple who kitted out their own cab, then started making the bits they couldn’t buy.', milestones: [['2015', 'The first topper'], ['2022', 'Cab fridges'], ['2026', 'Brand Zone on TruckXX']], values: ['Tested by drivers', 'Fits most cabs', 'Two-year guarantee'] } }),
 
   'gritline-workwear': brand({ key: 'gritline-workwear', name: 'Gritline Workwear', color: '#84CC16', gradient: HIVIS, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'jackets', label: 'Jackets', icon: '🧥' }, { key: 'boots', label: 'Boots', icon: '🥾' }, { key: 'hivis', label: 'Hi-vis', icon: '🦺' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Bright enough to be seen across a dark yard: the <b>Nightshift Parka</b> in orange.', img: U('1718227695329-9e781364c448', 800, 440), eng: '♡ 4.6K · 💬 280', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter kit live', when: 'Dec 1 · 19:00', desc: 'What to wear for winter driving, live, with questions answered.', registered: 640, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter kit live', when: 'Dec 22 · 19:00', desc: 'What to wear for winter driving, live, with questions answered.', registered: 640, capacity: 2000 } ],
     about: { founded: 'Wakefield · 2009', story: 'Workwear made with drivers and yard staff, tested through Yorkshire winters.', milestones: [['2009', 'The first parka'], ['2020', 'Recycled hi-vis'], ['2026', 'Brand Zone on TruckXX']], values: ['Tested on shift', 'Hi-vis that lasts', 'Free returns'] } }),
 
   'corridor-telematics': { key: 'corridor-telematics', kind: 'business', gw: 'truck', name: 'Corridor Fleet Telematics', color: '#3B82F6', gradient: CAB, img: U('1565891741441-64926e441838', 900, 500),
@@ -220,12 +220,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('truck', [
   { gw: 'truck', zone: 'haulmark-trucks', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Haulmark Live · The E-Haul 44 night run', desc: 'Glasgow to London on one charge, live from the cab.' },
-  { gw: 'truck', type: 'Event', icon: '🔋', time: 'Dec 3', title: 'Live Q&A: switching to electric', desc: 'Knights of the Road ask drivers who’ve switched.' },
-  { gw: 'truck', zone: 'nightroute-cab', type: 'Sale', icon: '🛏️', time: 'Dec 4', title: 'Nightroute Christmas sale', desc: '25% off cab kit, one day only.' },
-  { gw: 'truck', zone: 'gritline-workwear', type: 'Event', icon: '🧥', time: 'Dec 1', title: 'Gritline winter kit live', desc: 'What to wear for winter driving, with questions answered.' },
-  { gw: 'truck', type: 'Event', icon: '🍳', time: 'Dec 5', title: 'Midlands Truckers’ breakfast', desc: 'The monthly breakfast in Birmingham. New drivers welcome.' },
-  { gw: 'truck', type: 'Event', icon: '🎄', time: 'Dec 5', title: 'Christmas convoy for charity', desc: 'Knights of the Road drive together for a children’s charity.' },
-  { gw: 'truck', zone: 'lantern-truckstops', type: 'Event', icon: '🍽️', time: 'Dec 13', title: 'Christmas dinner for drivers', desc: 'Free Christmas dinner at every Lantern truck stop.' },
+  { gw: 'truck', type: 'Event', icon: '🔋', time: 'Jan 7', title: 'Live Q&A: switching to electric', desc: 'Knights of the Road ask drivers who’ve switched.' },
+  { gw: 'truck', zone: 'nightroute-cab', type: 'Sale', icon: '🛏️', time: 'Dec 26', title: 'Nightroute Boxing Day sale', desc: '25% off cab kit, one day only.' },
+  { gw: 'truck', zone: 'gritline-workwear', type: 'Event', icon: '🧥', time: 'Dec 22', title: 'Gritline winter kit live', desc: 'What to wear for winter driving, with questions answered.' },
+  { gw: 'truck', type: 'Event', icon: '🍳', time: 'Jan 2', title: 'Midlands Truckers’ breakfast', desc: 'The monthly breakfast in Birmingham. New drivers welcome.' },
+  { gw: 'truck', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Christmas convoy for charity', desc: 'Knights of the Road drive together for a children’s charity.' },
+  { gw: 'truck', zone: 'lantern-truckstops', type: 'Event', icon: '🍽️', time: 'Dec 20', title: 'Christmas dinner for drivers', desc: 'Free Christmas dinner at every Lantern truck stop.' },
   { gw: 'truck', type: 'Event', icon: '🧸', time: 'Dec 19', title: 'Christmas breakfast and toy run, Birmingham', desc: 'Midlands Truckers bring toys for a children’s hospital.' }
 ]);
 })();

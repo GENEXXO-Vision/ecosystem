@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'gloss', label: 'Gloss & liquid', icon: '✨' }, { key: 'care', label: 'Lip care', icon: '🌙' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Velvet matte that feels like nothing: <b>Liquid Lip</b> in twelve shades.', img: U('1760860992755-c432351d47e9', 800, 440), eng: '♡ 6.4K · 💬 480', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a third off lip care', when: 'Dec 4 · All day', desc: 'A third off every balm and mask, for one day.', registered: 3240, capacity: 8000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a third off lip care', when: 'Dec 26 · All day', desc: 'A third off every balm and mask, for one day.', registered: 3240, capacity: 8000 } ],
     about: { founded: 'Brighton · 2016', story: 'Started at a market stall with one lip balm. Now we make glosses and lip care that feel lovely to wear.', milestones: [['2016', 'The first balm'], ['2022', 'The Frost Gloss'], ['2026', 'Brand Zone on LipstickXX']], values: ['Comfort first', 'Vegan', 'Kind to sensitive lips'] } }),
 
   'shade-lab': brand({ key: 'shade-lab', name: 'Shade Lab', color: '#A0674B', gradient: NUDE, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'custom', label: 'Custom', icon: '🧪' }, { key: 'workshops', label: 'Workshops', icon: '👩‍🔬' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'From a photo to a lipstick: a custom coral, mixed in our studio this morning.', img: U('1773372238316-5f080152bcf1', 800, 440), eng: '♡ 5.2K · 💬 410', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Mix your own: Christmas workshop', when: 'Dec 6 · 14:00', desc: 'Two hours in the Leeds studio mixing a party shade.', registered: 64, capacity: 80 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Mix your own: Christmas workshop', when: 'Dec 20 · 14:00', desc: 'Two hours in the Leeds studio mixing a party shade.', registered: 64, capacity: 80 } ],
     about: { founded: 'Leeds · 2020', story: 'A cosmetic chemist who kept being asked to remake people’s favourite discontinued shades. So she made it a business.', milestones: [['2020', 'The first custom shade'], ['2024', '20,000 shades mixed'], ['2026', 'Brand Zone on LipstickXX']], values: ['Every shade possible', 'Small batches', 'Made in Leeds'] } }),
 
   'refill-rose': brand({ key: 'refill-rose', name: 'Refill & Rose', color: '#D9798A', gradient: BLUSH, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'cases', label: 'Cases', icon: '🌹' }, { key: 'refills', label: 'Refills', icon: '📦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Our <b>empties envelope</b> takes any brand. 120,000 lipsticks recycled so far.', img: U('1596462502278-27bfdc403348', 800, 440), eng: '♡ 3.2K · 💬 240', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for engraved gifts', when: 'Dec 15 · 23:59', desc: 'Order engraved cases by 15 December for delivery before Christmas.', registered: 640, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for engraved gifts', when: 'Dec 22 · 23:59', desc: 'Order engraved cases by 22 December for delivery before Christmas.', registered: 640, capacity: 2000 } ],
     about: { founded: 'Cardiff · 2021', story: 'Two friends who added up how many lipstick cases they had thrown away. We make one case to keep.', milestones: [['2021', 'The first case'], ['2024', 'Any-brand recycling'], ['2026', 'Brand Zone on LipstickXX']], values: ['Refill, never landfill', 'Any brand recycled', 'Beautiful to keep'] } }),
 
   'pigment-north': { key: 'pigment-north', kind: 'business', gw: 'lipstick', name: 'Pigment North', color: '#E11D48', gradient: CRIMSON, img: U('1761864293811-d6e937225df4', 900, 500),
@@ -202,7 +202,7 @@ Object.assign(ZONES, {
     specs: { moq: '1kg', lead: '3 to 5 days', regions: 'UK & Europe', certs: ['Cosmetic GMP', 'ISO 9001', 'Vegan-certified range'] },
     supplies: [ { kind: 'brand', key: 'rouge-atelier', what: 'Pigments for every Rouge Atelier red' }, { kind: 'brand', key: 'shade-lab', what: 'The custom-mix pigment library' } ],
     cases: [ { title: 'A vegan lipstick launch', text: 'Replaced beeswax and carmine across a 24-shade range.' } ],
-    feed: [ { sub: 'Product · 3d', text: 'New: a plant-based red lake for vegan reds.' }, { sub: 'Notice · 1w', text: 'Christmas: last orders 17 December.' } ],
+    feed: [ { sub: 'Product · 3d', text: 'New: a plant-based red lake for vegan reds.' }, { sub: 'Notice · 1w', text: 'Christmas: last orders 24 December.' } ],
     contact: { person: 'Rachel Moss, Technical sales', response: 'Replies within 24 hours' } },
 
   'bloom-packaging': { key: 'bloom-packaging', kind: 'business', gw: 'lipstick', name: 'Bloom Packaging', color: '#D9798A', gradient: BLUSH, img: U('1758188753373-5b01a0fc6d9d', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('lipstick', [
   { gw: 'lipstick', zone: 'rouge-atelier', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Rouge Atelier Live · Party shades', desc: 'Six party reds on six skin tones, live, with your questions answered.' },
-  { gw: 'lipstick', type: 'Event', icon: '💄', time: 'Nov 29', title: 'Swatch Sunday live', desc: 'Swatch Club swatches this week’s launches on every skin tone.' },
-  { gw: 'lipstick', zone: 'velvet-pout', type: 'Sale', icon: '🌙', time: 'Dec 4', title: 'Velvet Pout Christmas sale', desc: 'A third off every balm and mask, for one day.' },
-  { gw: 'lipstick', type: 'Event', icon: '🗳️', time: 'Nov 29', title: 'Party reds: the community vote', desc: 'Swatch Club picks the red of the season.' },
-  { gw: 'lipstick', zone: 'shade-lab', type: 'Event', icon: '🧪', time: 'Dec 6', title: 'Mix your own: Christmas workshop, Leeds', desc: 'Shade Lab: two hours mixing your own party shade.' },
-  { gw: 'lipstick', type: 'Event', icon: '✨', time: 'Dec 11', title: 'Christmas makeover night, Glasgow', desc: 'Glasgow Beauty Collective: makeovers for a local charity.' },
-  { gw: 'lipstick', type: 'Event', icon: '👰', time: 'Dec 3', title: 'Wedding makeup Q&A', desc: 'Sophie Ward on long-wear lips, trials and the morning of.' },
-  { gw: 'lipstick', zone: 'refill-rose', type: 'Deadline', icon: '🎁', time: 'Dec 15', title: 'Last order for engraved gifts', desc: 'Refill & Rose: engraved cases by midnight for Christmas.' }
+  { gw: 'lipstick', type: 'Event', icon: '💄', time: 'Dec 20', title: 'Swatch Sunday live', desc: 'Swatch Club swatches this week’s launches on every skin tone.' },
+  { gw: 'lipstick', zone: 'velvet-pout', type: 'Sale', icon: '🌙', time: 'Dec 26', title: 'Velvet Pout Boxing Day sale', desc: 'A third off every balm and mask, for one day.' },
+  { gw: 'lipstick', type: 'Event', icon: '🗳️', time: 'Dec 20', title: 'Party reds: the community vote', desc: 'Swatch Club picks the red of the season.' },
+  { gw: 'lipstick', zone: 'shade-lab', type: 'Event', icon: '🧪', time: 'Dec 20', title: 'Mix your own: Christmas workshop, Leeds', desc: 'Shade Lab: two hours mixing your own party shade.' },
+  { gw: 'lipstick', type: 'Event', icon: '✨', time: 'Dec 22', title: 'Christmas makeover night, Glasgow', desc: 'Glasgow Beauty Collective: makeovers for a local charity.' },
+  { gw: 'lipstick', type: 'Event', icon: '👰', time: 'Jan 7', title: 'Wedding makeup Q&A', desc: 'Sophie Ward on long-wear lips, trials and the morning of.' },
+  { gw: 'lipstick', zone: 'refill-rose', type: 'Deadline', icon: '🎁', time: 'Dec 22', title: 'Last order for engraved gifts', desc: 'Refill & Rose: engraved cases by midnight for Christmas.' }
 ]);
 })();
 /* ═════════ /LIPSTICKXX ═════════ */

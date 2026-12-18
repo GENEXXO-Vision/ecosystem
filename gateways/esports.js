@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'audio', label: 'Audio', icon: '🎧' }, { key: 'mice', label: 'Mice', icon: '🖱️' }, { key: 'keyboards', label: 'Keyboards', icon: '⌨️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'The <b>Pulse Pro</b>, tested for 48 hours straight by our engineers (not by players).', img: U('1636036824578-d0d300a4effb', 800, 440), eng: '♡ 8.4K · 💬 640', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a quarter off headsets', when: 'Dec 4 · All day', desc: 'A quarter off every headset, for one day.', registered: 4860, capacity: 12000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a quarter off headsets', when: 'Dec 26 · All day', desc: 'A quarter off every headset, for one day.', registered: 4860, capacity: 12000 } ],
     about: { founded: 'Cambridge · 2015', story: 'Engineers who played competitively and wanted kit that lasts.', milestones: [['2015', 'The first mouse'], ['2022', 'Official kit of the Northern Circuit'], ['2026', 'Brand Zone on EsportsXX']], values: ['Repairable', 'Two-year guarantee', 'Recycled packaging'] } }),
 
   'ready-up': brand({ key: 'ready-up', name: 'Ready Up', color: '#A3E635', gradient: LIME, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'chairs', label: 'Chairs', icon: '🪑' }, { key: 'desks', label: 'Desks', icon: '🗄️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Set up right: screen at eye level, elbows at 90, feet flat. Our <b>Sit-Stand Desk</b> helps.', img: U('1636489953081-c4ebbd50fa3a', 800, 440), eng: '♡ 5.6K · 💬 380', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free posture check day', when: 'Dec 5 · 10:00', desc: 'Dr Elena Voss checks your set-up by video, free, all day.', registered: 620, capacity: 800 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free posture check day', when: 'Jan 2 · 10:00', desc: 'Dr Elena Voss checks your set-up by video, free, all day.', registered: 620, capacity: 800 } ],
     about: { founded: 'Nottingham · 2017', story: 'An office-chair maker whose son got back pain from a gaming chair that looked good and fitted no one.', milestones: [['2017', 'The first chair'], ['2023', 'The sit-stand desk'], ['2026', 'Brand Zone on EsportsXX']], values: ['Every part replaceable', 'Physio-designed', 'Made in Nottingham'] } }),
 
   'level-up-academy': brand({ key: 'level-up-academy', name: 'Level Up Academy', color: '#F472B6', gradient: VIOLET, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'clubs', label: 'Clubs', icon: '🎓' }, { key: 'camps', label: 'Camps', icon: '🏕️' }, { key: 'schools', label: 'Schools', icon: '🏫' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Club night in Salford: two teams, one coach, and a twenty-minute break for pizza and stretches.', img: U('1558008258-7ff8888b42b0', 800, 440), eng: '♡ 3.2K · 💬 240', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'January clubs: last day to sign up', when: 'Dec 14 · 23:59', desc: 'Sign up by 14 December for January clubs.', registered: 340, capacity: 600 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'January clubs: last day to sign up', when: 'Jan 4 · 23:59', desc: 'Sign up by 4 January for January clubs.', registered: 340, capacity: 600 } ],
     about: { founded: 'Salford · 2020', story: 'A youth worker and a pro coach who wanted young gamers to get the same coaching, care and teamwork as any sports club.', milestones: [['2020', 'The first club'], ['2024', '60 clubs'], ['2026', 'Brand Zone on EsportsXX']], values: ['Safeguarding first', 'Rest days built in', 'School comes first'] } }),
 
   'pixelstream-broadcast': { key: 'pixelstream-broadcast', kind: 'business', gw: 'esports', name: 'Pixelstream Broadcast', color: '#22D3EE', gradient: NIGHT, img: U('1783979384797-7a5d2ad23fc8', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('esports', [
   { gw: 'esports', zone: 'volt-arena', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Volt Arena Live · Northern Circuit Grand Final', desc: 'Mersey Wolves vs Clyde Kestrels, best of five, live from Manchester.' },
-  { gw: 'esports', type: 'Event', icon: '👋', time: 'Dec 2', title: 'New players’ night, Manchester', desc: 'Manchester LAN Club: bring your rig, meet a team.' },
-  { gw: 'esports', zone: 'kinetic-gear', type: 'Sale', icon: '🎧', time: 'Dec 4', title: 'Kinetic Gear Christmas sale', desc: 'A quarter off every headset, for one day.' },
-  { gw: 'esports', type: 'Event', icon: '🏆', time: 'Nov 28', title: 'Community cup qualifiers', desc: 'Ready Check: open qualifiers, online.' },
-  { gw: 'esports', zone: 'ready-up', type: 'Event', icon: '🪑', time: 'Dec 5', title: 'Free posture check day', desc: 'Ready Up and Dr Elena Voss check your set-up by video.' },
-  { gw: 'esports', type: 'Event', icon: '🖥️', time: 'Dec 5', title: 'December LAN, Manchester', desc: 'Manchester LAN Club’s monthly bracket in the Northern Quarter.' },
-  { gw: 'esports', zone: 'level-up-academy', type: 'Deadline', icon: '🎓', time: 'Dec 14', title: 'January clubs: last day to sign up', desc: 'Level Up Academy: coached clubs for 13 to 18-year-olds.' },
-  { gw: 'esports', type: 'Event', icon: '🥇', time: 'Dec 12', title: 'Community cup final', desc: 'Ready Check: the final, cast live.' }
+  { gw: 'esports', type: 'Event', icon: '👋', time: 'Dec 23', title: 'New players’ night, Manchester', desc: 'Manchester LAN Club: bring your rig, meet a team.' },
+  { gw: 'esports', zone: 'kinetic-gear', type: 'Sale', icon: '🎧', time: 'Dec 26', title: 'Kinetic Gear Boxing Day sale', desc: 'A quarter off every headset, for one day.' },
+  { gw: 'esports', type: 'Event', icon: '🏆', time: 'Dec 19', title: 'Community cup qualifiers', desc: 'Ready Check: open qualifiers, online.' },
+  { gw: 'esports', zone: 'ready-up', type: 'Event', icon: '🪑', time: 'Jan 2', title: 'Free posture check day', desc: 'Ready Up and Dr Elena Voss check your set-up by video.' },
+  { gw: 'esports', type: 'Event', icon: '🖥️', time: 'Jan 2', title: 'December LAN, Manchester', desc: 'Manchester LAN Club’s monthly bracket in the Northern Quarter.' },
+  { gw: 'esports', zone: 'level-up-academy', type: 'Deadline', icon: '🎓', time: 'Jan 4', title: 'January clubs: last day to sign up', desc: 'Level Up Academy: coached clubs for 13 to 18-year-olds.' },
+  { gw: 'esports', type: 'Event', icon: '🥇', time: 'Jan 2', title: 'Community cup final', desc: 'Ready Check: the final, cast live.' }
 ]);
 })();
 /* ═════════ /ESPORTSXX ═════════ */

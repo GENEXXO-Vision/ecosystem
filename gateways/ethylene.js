@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'home', label: 'Home', icon: '🍌' }, { key: 'trade', label: 'Trade', icon: '🛒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Green today, yellow by Friday. Speed them up with a <b>Ripening Bag</b>, or slow them down with a sachet.', img: U('1760696473646-ca046232002b', 800, 440), eng: '♡ 8.4K · 💬 620', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: buy two, get one free', when: 'Dec 4 · All day', desc: 'Three packs of sachets for the price of two.', registered: 1460, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: buy two, get one free', when: 'Dec 26 · All day', desc: 'Three packs of sachets for the price of two.', registered: 1460, capacity: 4000 } ],
     about: { founded: 'Norwich · 2015', story: 'Food scientists who were tired of throwing away fruit.', milestones: [['2015', 'The first sachet'], ['2022', 'Shops and markets'], ['2026', 'Brand Zone on EthyleneXX']], values: ['Less food waste', 'Plastic-free sachets', 'Science you can taste'] } }),
 
   'polyloop': brand({ key: 'polyloop', name: 'Polyloop', color: '#A78BFA', gradient: LOOP, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'garden', label: 'Garden', icon: '🪑' }, { key: 'kitchen', label: 'Kitchen', icon: '🔪' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Baled, washed, melted, moulded. Milk bottles on their way to becoming a <b>Raised Bed Kit</b>.', img: U('1591193686104-fddba4d0e4d8', 800, 440), eng: '♡ 4.6K · 💬 300', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 20% off benches', when: 'Dec 4 · All day', desc: 'A fifth off every bench, one day only.', registered: 980, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 20% off benches', when: 'Dec 26 · All day', desc: 'A fifth off every bench, one day only.', registered: 980, capacity: 3000 } ],
     about: { founded: 'Hull · 2018', story: 'Engineers who wanted plastic that’s already been made to stay useful for decades.', milestones: [['2018', 'The first bench'], ['2023', 'Cap collection boxes'], ['2026', 'Brand Zone on EthyleneXX']], values: ['Made from waste', 'Built to last fifty years', 'Recyclable again'] } }),
 
   'molekit': brand({ key: 'molekit', name: 'Molekit', color: '#94A3B8', gradient: NIGHT, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'kits', label: 'Kits', icon: '🧪' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Glassware, notebooks and a box of atoms. Build it before you draw it, with the <b>Organic Set</b>.', img: U('1783454975251-8baeadeb91f7', 800, 440), eng: '♡ 3.6K · 💬 220', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Teachers’ webinar: teaching polymers', when: 'Dec 2 · 16:30', desc: 'Lesson ideas with the Polymer Chain Kit, with live Q&A.', registered: 520, capacity: 1500 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Teachers’ webinar: teaching polymers', when: 'Dec 23 · 16:30', desc: 'Lesson ideas with the Polymer Chain Kit, with live Q&A.', registered: 520, capacity: 1500 } ],
     about: { founded: 'Oxford · 2009', story: 'A chemistry teacher who wanted kits that didn’t break in a school bag.', milestones: [['2009', 'The first kit'], ['2019', 'Polymer Chain Kit'], ['2026', 'Brand Zone on EthyleneXX']], values: ['Built for classrooms', 'Lifetime replacement parts', 'Teachers first'] } }),
 
   'tees-tank-storage': { key: 'tees-tank-storage', kind: 'business', gw: 'ethylene', name: 'Tees Tank Storage', color: '#2DD4BF', gradient: TEAL, img: U('1589725971211-7e86a631e2c2', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('ethylene', [
   { gw: 'ethylene', zone: 'teesmere-chemicals', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Teesmere Live · the electric furnace trial', desc: 'Follow the control room as an electrically heated furnace starts up.' },
-  { gw: 'ethylene', zone: 'ripewell', type: 'Sale', icon: '🍌', time: 'Dec 4', title: 'Ripewell Christmas sale', desc: 'Three packs of sachets for the price of two.' },
-  { gw: 'ethylene', zone: 'polyloop', type: 'Sale', icon: '🪑', time: 'Dec 4', title: 'Polyloop Christmas sale', desc: '20% off every recycled bench.' },
-  { gw: 'ethylene', zone: 'molekit', type: 'Event', icon: '🧪', time: 'Dec 2', title: 'Teachers’ webinar: teaching polymers', desc: 'Lesson ideas with Molekit, with live Q&A.' },
-  { gw: 'ethylene', type: 'Event', icon: '💬', time: 'Dec 3', title: 'Ask a chemist: live chat', desc: 'The Fume Cupboard puts your questions to a chemist.' },
-  { gw: 'ethylene', type: 'Event', icon: '🎓', time: 'Dec 9', title: 'Careers night: chemicals on Teesside', desc: 'Teesside Chemistry Network meets apprentices and employers.' },
-  { gw: 'ethylene', type: 'Event', icon: '🎄', time: 'Dec 17', title: 'Christmas kitchen chemistry', desc: 'The Fume Cupboard’s festive experiments, safe for kids.' },
-  { gw: 'ethylene', type: 'Event', icon: '🍻', time: 'Dec 18', title: 'Christmas social, Middlesbrough', desc: 'Teesside Chemistry Network ends the year together.' }
+  { gw: 'ethylene', zone: 'ripewell', type: 'Sale', icon: '🍌', time: 'Dec 26', title: 'Ripewell Boxing Day sale', desc: 'Three packs of sachets for the price of two.' },
+  { gw: 'ethylene', zone: 'polyloop', type: 'Sale', icon: '🪑', time: 'Dec 26', title: 'Polyloop Boxing Day sale', desc: '20% off every recycled bench.' },
+  { gw: 'ethylene', zone: 'molekit', type: 'Event', icon: '🧪', time: 'Dec 23', title: 'Teachers’ webinar: teaching polymers', desc: 'Lesson ideas with Molekit, with live Q&A.' },
+  { gw: 'ethylene', type: 'Event', icon: '💬', time: 'Jan 7', title: 'Ask a chemist: live chat', desc: 'The Fume Cupboard puts your questions to a chemist.' },
+  { gw: 'ethylene', type: 'Event', icon: '🎓', time: 'Dec 30', title: 'Careers night: chemicals on Teesside', desc: 'Teesside Chemistry Network meets apprentices and employers.' },
+  { gw: 'ethylene', type: 'Event', icon: '🎄', time: 'Dec 24', title: 'Christmas kitchen chemistry', desc: 'The Fume Cupboard’s festive experiments, safe for kids.' },
+  { gw: 'ethylene', type: 'Event', icon: '🍻', time: 'Dec 22', title: 'Christmas social, Middlesbrough', desc: 'Teesside Chemistry Network ends the year together.' }
 ]);
 })();
 /* ═════════ /ETHYLENEXX ═════════ */

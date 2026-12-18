@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boots', label: 'Boots', icon: '🥾' }, { key: 'packs', label: 'Packs & socks', icon: '🎒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Up and over the wall. Train in the <b>Ridgeline Trail Boots</b>.', img: U('1776938023428-60ddf175a2d1', 800, 440), eng: '♡ 4.6K · 💬 300', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter boots: 20% off', when: 'Dec 3 · All week', desc: 'Trail Boots, 20% off.', registered: 1240, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter boots: 20% off', when: 'Jan 7 · All week', desc: 'Trail Boots, 20% off.', registered: 1240, capacity: 3000 } ],
     about: { founded: 'Northampton · 2012', story: 'Bootmakers who started out resoling boots for recruits, and decided to make their own.', milestones: [['2012', 'The first boot'], ['2020', 'Packs'], ['2026', 'Brand Zone on ArmyXX']], values: ['Made to last', 'Comfort first', 'Repair, don’t replace'] } }),
 
   'second-watch-coffee': brand({ key: 'second-watch-coffee', name: 'Second Watch Coffee', color: '#9A3412', gradient: BRICK, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'coffee', label: 'Coffee', icon: '☕' }, { key: 'gifts', label: 'Gifts', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'A scoop of fresh beans, straight from the roaster. Try <b>Night Shift</b>, our dark roast.', img: U('1755498208443-5d2b6180d934', 800, 440), eng: '♡ 3.8K · 💬 220', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Roastery open morning', when: 'Dec 6 · 10:00', desc: 'Plymouth: coffee, cake and a tour.', registered: 380, capacity: 800 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Roastery open morning', when: 'Dec 27 · 10:00', desc: 'Plymouth: coffee, cake and a tour.', registered: 380, capacity: 800 } ],
     about: { founded: 'Plymouth · 2018', story: 'Three veterans who found purpose, and each other, in roasting coffee.', milestones: [['2018', 'First roast'], ['2022', 'Breakfast club fund'], ['2026', 'Brand Zone on ArmyXX']], values: ['Purpose', 'Quality', 'Looking out for each other'] } }),
 
   'pathfinder-careers': brand({ key: 'pathfinder-careers', name: 'Pathfinder Careers', color: '#334155', gradient: SLATE, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'guides', label: 'Guides', icon: '🧭' }, { key: 'workshops', label: 'Workshops', icon: '📝' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Dog tags in a drawer and a new chapter ahead. The <b>Leaving Well Guide</b>.', img: U('1453683685760-b8db0bbb8dc2', 800, 440), eng: '♡ 3.2K · 💬 190', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'CV workshop for service leavers', when: 'Dec 8 · 18:30', desc: 'Online, two hours.', registered: 460, capacity: 1200 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'CV workshop for service leavers', when: 'Dec 29 · 18:30', desc: 'Online, two hours.', registered: 460, capacity: 1200 } ],
     about: { founded: 'Birmingham · 2016', story: 'Written by people who joined, served and left, and wished someone had explained it all.', milestones: [['2016', 'Joining Up Guide'], ['2021', 'Leaving Well'], ['2026', 'Brand Zone on ArmyXX']], values: ['Straight answers', 'Families included', 'Life after service'] } }),
 
   'forward-march-fitness': { key: 'forward-march-fitness', kind: 'business', gw: 'army', name: 'Forward March Fitness', color: '#4D6B1F', gradient: OLIVE, img: U('1645238426817-8c3e7d1396cf', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('army', [
   { gw: 'army', zone: 'homefront-families', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Homefront Live · a day at basic training', desc: 'Recruits and instructors answer families’ questions.' },
-  { gw: 'army', type: 'Event', icon: '🎄', time: 'Dec 2', title: 'Live: Christmas apart, together', desc: 'Forces Families Together shares traditions.' },
-  { gw: 'army', zone: 'ridgeline-kit', type: 'Sale', icon: '🥾', time: 'Dec 3', title: 'Winter boots: 20% off', desc: 'Trail Boots, 20% off.' },
-  { gw: 'army', type: 'Event', icon: '🍳', time: 'Dec 5', title: 'Plymouth Veterans’ Breakfast', desc: 'A full breakfast and good company.' },
-  { gw: 'army', zone: 'second-watch-coffee', type: 'Event', icon: '☕', time: 'Dec 6', title: 'Roastery open morning', desc: 'Plymouth: coffee, cake and a tour.' },
-  { gw: 'army', zone: 'pathfinder-careers', type: 'Event', icon: '📝', time: 'Dec 8', title: 'CV workshop for service leavers', desc: 'Online, two hours.' },
-  { gw: 'army', type: 'Event', icon: '💬', time: 'Dec 9', title: 'Ask a family counsellor', desc: 'Maya Singh on time apart and homecomings.' },
-  { gw: 'army', type: 'Event', icon: '🏃', time: 'Dec 12', title: 'Saturday park session with Ben Carter', desc: 'All levels, Aldershot.' }
+  { gw: 'army', type: 'Event', icon: '🎄', time: 'Dec 23', title: 'Live: Christmas apart, together', desc: 'Forces Families Together shares traditions.' },
+  { gw: 'army', zone: 'ridgeline-kit', type: 'Sale', icon: '🥾', time: 'Jan 7', title: 'Winter boots: 20% off', desc: 'Trail Boots, 20% off.' },
+  { gw: 'army', type: 'Event', icon: '🍳', time: 'Jan 2', title: 'Plymouth Veterans’ Breakfast', desc: 'A full breakfast and good company.' },
+  { gw: 'army', zone: 'second-watch-coffee', type: 'Event', icon: '☕', time: 'Dec 27', title: 'Roastery open morning', desc: 'Plymouth: coffee, cake and a tour.' },
+  { gw: 'army', zone: 'pathfinder-careers', type: 'Event', icon: '📝', time: 'Dec 29', title: 'CV workshop for service leavers', desc: 'Online, two hours.' },
+  { gw: 'army', type: 'Event', icon: '💬', time: 'Dec 30', title: 'Ask a family counsellor', desc: 'Maya Singh on time apart and homecomings.' },
+  { gw: 'army', type: 'Event', icon: '🏃', time: 'Jan 2', title: 'Saturday park session with Ben Carter', desc: 'All levels, Aldershot.' }
 ]);
 })();
 /* ═════════ /ARMYXX ═════════ */

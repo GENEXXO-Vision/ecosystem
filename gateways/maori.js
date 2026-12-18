@@ -165,7 +165,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'books', label: 'Books', icon: '📗' }, { key: 'cards', label: 'Cards', icon: '🗂️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'A koru unfolding: a new beginning. <b>First Words in Te Reo</b>, for yours.', img: U('1641958062931-073e41e15ee8', 800, 440), eng: '♡ 4.2K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Story time in te reo Māori', when: 'Dec 5 · 10:30', desc: 'A bilingual picture book, read live.', registered: 520, capacity: 1400 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Story time in te reo Māori', when: 'Jan 2 · 10:30', desc: 'A bilingual picture book, read live.', registered: 520, capacity: 1400 } ],
     about: { founded: 'Wellington and London · 2015', story: 'A small Māori-led publisher making te reo learning books for people far from home.', milestones: [['2015', 'First Words'], ['2021', 'Picture books'], ['2026', 'Brand Zone on MaoriXX']], values: ['Te reo first', 'Macrons always', 'Made by Māori'] } }),
 
   'rau-weaving-studio': brand({ key: 'rau-weaving-studio', name: 'Rau Weaving Studio', color: '#F59E0B', gradient: OCHRE, tier: 'Brand Zone',
@@ -179,7 +179,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'workshops', label: 'Workshops', icon: '🌿' }, { key: 'online', label: 'Online & groups', icon: '💻' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Dune grass at dusk on a long west-coast beach, back home. Our weavers begin every <b>Kete Weekend</b> with stories of the land and the plant.', img: U('1496614932623-0a3a9743552e', 800, 440), eng: '♡ 3.4K · 💬 200', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Weave a woven flower, live', when: 'Dec 6 · 14:00', desc: 'Online taster, harakeke posted to you.', registered: 280, capacity: 600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Weave a woven flower, live', when: 'Jan 3 · 14:00', desc: 'Online taster, harakeke posted to you.', registered: 280, capacity: 600 } ],
     about: { founded: 'Bristol · 2019', story: 'Māori weavers in the UK sharing raranga, the art of weaving, with care for the plant and its tikanga.', milestones: [['2019', 'First workshop'], ['2023', 'UK-grown harakeke'], ['2026', 'Brand Zone on MaoriXX']], values: ['Respect for the plant', 'Taught by Māori', 'Small groups'] } }),
 
   'pohutukawa-kitchen': brand({ key: 'pohutukawa-kitchen', name: 'Pōhutukawa Kitchen', color: '#22D3EE', gradient: SEA, tier: 'Brand Zone',
@@ -193,7 +193,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'cafe', label: 'Café', icon: '☕' }, { key: 'menu', label: 'Special menus', icon: '🎄' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'An old tree by the sea, back home. That’s where our <b>Flat White & Slice</b> recipes come from.', img: U('1687857724569-b95e29e00fbb', 800, 440), eng: '♡ 3.2K · 💬 180', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Kiwi Christmas lunch', when: 'Dec 12 · 12:30', desc: 'A summer Christmas in December, in Bristol.', registered: 180, capacity: 400 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Kiwi Christmas lunch', when: 'Dec 19 · 12:30', desc: 'A summer Christmas in December, in Bristol.', registered: 180, capacity: 400 } ],
     about: { founded: 'Bristol · 2017', story: 'Two New Zealanders, one Māori and one Pākehā, who missed home cooking and opened a café.', milestones: [['2017', 'Opened'], ['2022', 'Matariki dinners'], ['2026', 'Brand Zone on MaoriXX']], values: ['Manaakitanga', 'Good coffee', 'Home cooking'] } }),
 
   'aotearoa-travel-desk': { key: 'aotearoa-travel-desk', kind: 'business', gw: 'maori', name: 'Aotearoa Travel Desk', color: '#22D3EE', gradient: SEA, img: U('1778640405667-bed7caf6f381', 900, 500),
@@ -222,13 +222,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('maori', [
   { gw: 'maori', zone: 'kotuku-cultural-group', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Kōtuku Live · kapa haka rehearsal, London', desc: 'Waiata, poi and the meaning behind each item.' },
-  { gw: 'maori', type: 'Event', icon: '💬', time: 'Dec 2', title: 'Live: kōrero hour for beginners', desc: 'Te Reo Learners practise together.' },
-  { gw: 'maori', zone: 'korero-books', type: 'Event', icon: '📘', time: 'Dec 5', title: 'Story time in te reo Māori', desc: 'A bilingual picture book, read live.' },
-  { gw: 'maori', type: 'Event', icon: '🍲', time: 'Dec 5', title: 'Edinburgh Māori Whānau: December kai', desc: 'Bring a plate. Everyone welcome.' },
-  { gw: 'maori', zone: 'rau-weaving-studio', type: 'Event', icon: '🌿', time: 'Dec 6', title: 'Weave a woven flower, live', desc: 'Online taster, harakeke posted to you.' },
-  { gw: 'maori', type: 'Event', icon: '🎶', time: 'Dec 9', title: 'Waiata evening', desc: 'Learn a waiata together, online.' },
-  { gw: 'maori', type: 'Event', icon: '🏛️', time: 'Dec 10', title: 'Museums and taonga, with Dr Hannah Ellis', desc: 'How communities guide care and display.' },
-  { gw: 'maori', zone: 'pohutukawa-kitchen', type: 'Event', icon: '🎄', time: 'Dec 12', title: 'Kiwi Christmas lunch', desc: 'A summer Christmas in December, in Bristol.' }
+  { gw: 'maori', type: 'Event', icon: '💬', time: 'Dec 30', title: 'Live: kōrero hour for beginners', desc: 'Te Reo Learners practise together.' },
+  { gw: 'maori', zone: 'korero-books', type: 'Event', icon: '📘', time: 'Jan 2', title: 'Story time in te reo Māori', desc: 'A bilingual picture book, read live.' },
+  { gw: 'maori', type: 'Event', icon: '🍲', time: 'Jan 2', title: 'Edinburgh Māori Whānau: December kai', desc: 'Bring a plate. Everyone welcome.' },
+  { gw: 'maori', zone: 'rau-weaving-studio', type: 'Event', icon: '🌿', time: 'Jan 3', title: 'Weave a woven flower, live', desc: 'Online taster, harakeke posted to you.' },
+  { gw: 'maori', type: 'Event', icon: '🎶', time: 'Jan 6', title: 'Waiata evening', desc: 'Learn a waiata together, online.' },
+  { gw: 'maori', type: 'Event', icon: '🏛️', time: 'Jan 7', title: 'Museums and taonga, with Dr Hannah Ellis', desc: 'How communities guide care and display.' },
+  { gw: 'maori', zone: 'pohutukawa-kitchen', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Kiwi Christmas lunch', desc: 'A summer Christmas in December, in Bristol.' }
 ]);
 })();
 /* ═════════ /MAORIXX ═════════ */

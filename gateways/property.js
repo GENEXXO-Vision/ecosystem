@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'moves', label: 'Moves', icon: '🚚' }, { key: 'boxes', label: 'Boxes', icon: '📦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'The best bit of every move: keys in hand. Then the kettle, from the <b>First-Night Box</b>.', img: U('1722487631997-cf1e0f92c2c4', 800, 440), eng: '♡ 8.6K · 💬 640', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: free boxes with every move', when: 'Dec 4 · All day', desc: 'A free Box Bundle with any move booked today.', registered: 1860, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: free boxes with every move', when: 'Dec 26 · All day', desc: 'A free Box Bundle with any move booked today.', registered: 1860, capacity: 5000 } ],
     about: { founded: 'Bristol · 2008', story: 'One van, two brothers and a promise to treat every home like their mum’s.', milestones: [['2008', 'The first van'], ['2018', 'Twelve crews'], ['2026', 'Brand Zone on PropertyXX']], values: ['Fixed quotes', 'Careful hands', 'Living wage crews'] } }),
 
   'brightlet': brand({ key: 'brightlet', name: 'Brightlet', color: '#B45309', gradient: SAND, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'landlords', label: 'For landlords', icon: '🔑' }, { key: 'renters', label: 'For renters', icon: '🛠️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Fresh paint, a fire that works and plenty of light. Every room photographed on day one in our <b>Move-In Check</b>.', img: U('1774199496664-a9690967be5a', 800, 440), eng: '♡ 6.2K · 💬 480', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Live: your renting questions answered', when: 'Dec 2 · 19:00', desc: 'Renters and landlords ask Brightlet anything.', registered: 1240, capacity: 3500 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Live: your renting questions answered', when: 'Dec 23 · 19:00', desc: 'Renters and landlords ask Brightlet anything.', registered: 1240, capacity: 3500 } ],
     about: { founded: 'Leeds · 2015', story: 'Former renters who wanted lettings to be fair to everyone.', milestones: [['2015', 'The first flat'], ['2022', 'Repairs within a week'], ['2026', 'Brand Zone on PropertyXX']], values: ['Fair fees', 'Fast repairs', 'Warm, dry homes'] } }),
 
   'truesurvey': brand({ key: 'truesurvey', name: 'Truesurvey', color: '#334155', gradient: SLATE, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'surveys', label: 'Surveys', icon: '📋' }, { key: 'checks', label: 'Checks', icon: '💧' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A thousand roofs, every one different. That’s why each <b>Full Building Survey</b> starts at the top.', img: U('1532000215025-af6f2b8075f9', 800, 440), eng: '♡ 3.4K · 💬 220', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'How to read a survey report', when: 'Dec 10 · 19:00', desc: 'A chartered surveyor explains the traffic lights, live.', registered: 860, capacity: 2500 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'How to read a survey report', when: 'Jan 7 · 19:00', desc: 'A chartered surveyor explains the traffic lights, live.', registered: 860, capacity: 2500 } ],
     about: { founded: 'York · 2009', story: 'Surveyors who wanted buyers to understand their reports.', milestones: [['2009', 'The first survey'], ['2021', 'Traffic-light reports'], ['2026', 'Brand Zone on PropertyXX']], values: ['Plain English', 'Independent', 'Chartered surveyors only'] } }),
 
   'oakfield-conveyancing': { key: 'oakfield-conveyancing', kind: 'business', gw: 'property', name: 'Oakfield Conveyancing', color: '#0D9488', gradient: TEAL, img: U('1758227365187-016878604d94', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('property', [
   { gw: 'property', zone: 'keystone-homes', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Keystone Live · open house in Sheffield', desc: 'A family home, room by room, with your questions answered on camera.' },
-  { gw: 'property', zone: 'movewell', type: 'Sale', icon: '📦', time: 'Dec 4', title: 'Movewell Christmas sale', desc: 'Free boxes with every move booked today.' },
-  { gw: 'property', zone: 'brightlet', type: 'Event', icon: '🔑', time: 'Dec 2', title: 'Live: your renting questions answered', desc: 'Renters and landlords ask Brightlet anything.' },
-  { gw: 'property', type: 'Event', icon: '⚖️', time: 'Dec 3', title: 'Ask a conveyancer: live Q&A', desc: 'First Home Club asks about offer to keys.' },
-  { gw: 'property', type: 'Event', icon: '🏘️', time: 'Dec 5', title: 'Leeds Renters’ drop-in', desc: 'Tenancy questions answered in Leeds.' },
-  { gw: 'property', zone: 'truesurvey', type: 'Event', icon: '📋', time: 'Dec 10', title: 'How to read a survey report', desc: 'A chartered surveyor explains, live.' },
-  { gw: 'property', type: 'Event', icon: '✅', time: 'Dec 11', title: 'Viewing checklist workshop', desc: 'First Home Club on what to look for.' },
-  { gw: 'property', type: 'Event', icon: '💧', time: 'Dec 17', title: 'Winter damp and heating clinic', desc: 'Leeds Renters with practical help.' }
+  { gw: 'property', zone: 'movewell', type: 'Sale', icon: '📦', time: 'Dec 26', title: 'Movewell Boxing Day sale', desc: 'Free boxes with every move booked today.' },
+  { gw: 'property', zone: 'brightlet', type: 'Event', icon: '🔑', time: 'Dec 23', title: 'Live: your renting questions answered', desc: 'Renters and landlords ask Brightlet anything.' },
+  { gw: 'property', type: 'Event', icon: '⚖️', time: 'Jan 7', title: 'Ask a conveyancer: live Q&A', desc: 'First Home Club asks about offer to keys.' },
+  { gw: 'property', type: 'Event', icon: '🏘️', time: 'Jan 2', title: 'Leeds Renters’ drop-in', desc: 'Tenancy questions answered in Leeds.' },
+  { gw: 'property', zone: 'truesurvey', type: 'Event', icon: '📋', time: 'Jan 7', title: 'How to read a survey report', desc: 'A chartered surveyor explains, live.' },
+  { gw: 'property', type: 'Event', icon: '✅', time: 'Jan 8', title: 'Viewing checklist workshop', desc: 'First Home Club on what to look for.' },
+  { gw: 'property', type: 'Event', icon: '💧', time: 'Jan 7', title: 'Winter damp and heating clinic', desc: 'Leeds Renters with practical help.' }
 ]);
 })();
 /* ═════════ /PROPERTYXX ═════════ */

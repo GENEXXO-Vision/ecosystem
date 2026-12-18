@@ -299,7 +299,7 @@ Object.assign(ZONES, {
    "zoneEvent": true,
    "tag": "ATELIER DAY",
    "title": "Marbury Atelier Day — Somerset",
-   "when": "Dec 14 · Somerset workshop",
+   "when": "Dec 21 · Somerset workshop",
    "desc": "A day inside the Somerset workshop — watch the Belgravia handcrafted through its 78 construction steps, meet our artisans, and bring any Marbury bag to the Lifetime Service Centre for a refresh.",
    "registered": 420,
    "capacity": 600

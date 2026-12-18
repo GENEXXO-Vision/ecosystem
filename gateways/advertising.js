@@ -161,7 +161,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'studios', label: 'Studios', icon: '☀️' }, { key: 'kit', label: 'Kit & classes', icon: '💡' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'One frame, one light, one confident pose. Shot this morning in the <b>Daylight Studio</b>.', img: U('1758613653735-9d7e87996110', 800, 440), eng: '♡ 7.8K · 💬 560', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Open studio: shoot your product free', when: 'Dec 3 · 10:00', desc: 'Bring one product, leave with three photos.', registered: 920, capacity: 2400 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Open studio: shoot your product free', when: 'Jan 7 · 10:00', desc: 'Bring one product, leave with three photos.', registered: 920, capacity: 2400 } ],
     about: { founded: 'Glasgow · 2016', story: 'Two photographers who turned an old print works into studios anyone can hire.', milestones: [['2016', 'The first studio'], ['2022', 'The Film Stage'], ['2026', 'Brand Zone on AdvertisingXX']], values: ['Fair hourly rates', 'Kit that works', 'Help when you need it'] } }),
 
   'inkwell-print': brand({ key: 'inkwell-print', name: 'Inkwell Print', color: '#F472B6', gradient: PINK, tier: 'Brand Zone',
@@ -175,7 +175,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'posters', label: 'Posters', icon: '🖼️' }, { key: 'leaflets', label: 'Leaflets', icon: '📄' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Brick, gold frame, your message. A3 or bigger, our <b>A3 Poster Pack</b> starts small.', img: U('1727488962226-e271159f7a93', 800, 440), eng: '♡ 5.4K · 💬 380', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: free delivery on posters', when: 'Dec 4 · All day', desc: 'Free next-day delivery on every poster order.', registered: 1340, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: free delivery on posters', when: 'Dec 26 · All day', desc: 'Free next-day delivery on every poster order.', registered: 1340, capacity: 4000 } ],
     about: { founded: 'Nottingham · 1994', story: 'A family print shop that went from wedding invitations to bus shelters.', milestones: [['1994', 'The first press'], ['2019', 'All recycled paper'], ['2026', 'Brand Zone on AdvertisingXX']], values: ['Recycled paper', 'Proofs you can trust', 'Friendly people'] } }),
 
   'clearcopy': brand({ key: 'clearcopy', name: 'Clearcopy', color: '#94A3B8', gradient: INK, tier: 'Brand Zone',
@@ -189,7 +189,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'tools', label: 'Tools', icon: '✍️' }, { key: 'learn', label: 'Learn', icon: '📓' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Every idea on the wall, then cut it in half. That’s what <b>Clearcopy Writer</b> does to a draft.', img: U('1758873272414-c0bf30332738', 800, 440), eng: '♡ 3.2K · 💬 210', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Live: cut a real ad in half', when: 'Dec 8 · 12:30', desc: 'Send your ad copy; we edit it live.', registered: 760, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Live: cut a real ad in half', when: 'Dec 29 · 12:30', desc: 'Send your ad copy; we edit it live.', registered: 760, capacity: 2000 } ],
     about: { founded: 'Edinburgh · 2019', story: 'Copywriters and a linguist who built the editor they wanted.', milestones: [['2019', 'The first version'], ['2024', 'Teams'], ['2026', 'Brand Zone on AdvertisingXX']], values: ['Plain English', 'Claims you can prove', 'Your words stay yours'] } }),
 
   'fieldwork-research': { key: 'fieldwork-research', kind: 'business', gw: 'advertising', name: 'Fieldwork Research', color: '#A78BFA', gradient: VIOLET, img: U('1758691736433-4078b93abd72', 900, 500),
@@ -218,13 +218,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('advertising', [
   { gw: 'advertising', zone: 'bigboard-media', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Bigboard Live · a bakery’s first poster goes up', desc: 'Watch the paste-up in Leeds, then see who stops to look.' },
-  { gw: 'advertising', zone: 'inkwell-print', type: 'Sale', icon: '🖼️', time: 'Dec 4', title: 'Inkwell Christmas sale', desc: 'Free next-day delivery on every poster order.' },
-  { gw: 'advertising', type: 'Event', icon: '🗳️', time: 'Dec 2', title: 'Live crit: your posters', desc: 'Ad Crit gives kind, honest feedback.' },
-  { gw: 'advertising', zone: 'lumen-studios', type: 'Event', icon: '📸', time: 'Dec 3', title: 'Open studio: shoot your product free', desc: 'Bring one product, leave with three photos.' },
-  { gw: 'advertising', type: 'Event', icon: '📻', time: 'Dec 4', title: 'Manchester Creatives: making radio ads', desc: 'A talk and pints in Manchester.' },
-  { gw: 'advertising', zone: 'clearcopy', type: 'Event', icon: '✂️', time: 'Dec 8', title: 'Live: cut a real ad in half', desc: 'Send your copy; Clearcopy edits it live.' },
-  { gw: 'advertising', type: 'Event', icon: '💼', time: 'Dec 10', title: 'Portfolio night for juniors', desc: 'Ad Crit reviews student and junior books.' },
-  { gw: 'advertising', type: 'Event', icon: '🌆', time: 'Dec 13', title: 'Photo walk: Ancoats at dusk', desc: 'Manchester Creatives with cameras.' }
+  { gw: 'advertising', zone: 'inkwell-print', type: 'Sale', icon: '🖼️', time: 'Dec 26', title: 'Inkwell Boxing Day sale', desc: 'Free next-day delivery on every poster order.' },
+  { gw: 'advertising', type: 'Event', icon: '🗳️', time: 'Dec 23', title: 'Live crit: your posters', desc: 'Ad Crit gives kind, honest feedback.' },
+  { gw: 'advertising', zone: 'lumen-studios', type: 'Event', icon: '📸', time: 'Jan 7', title: 'Open studio: shoot your product free', desc: 'Bring one product, leave with three photos.' },
+  { gw: 'advertising', type: 'Event', icon: '📻', time: 'Jan 8', title: 'Manchester Creatives: making radio ads', desc: 'A talk and pints in Manchester.' },
+  { gw: 'advertising', zone: 'clearcopy', type: 'Event', icon: '✂️', time: 'Dec 29', title: 'Live: cut a real ad in half', desc: 'Send your copy; Clearcopy edits it live.' },
+  { gw: 'advertising', type: 'Event', icon: '💼', time: 'Jan 7', title: 'Portfolio night for juniors', desc: 'Ad Crit reviews student and junior books.' },
+  { gw: 'advertising', type: 'Event', icon: '🌆', time: 'Jan 3', title: 'Photo walk: Ancoats at dusk', desc: 'Manchester Creatives with cameras.' }
 ]);
 })();
 /* ═════════ /ADVERTISINGXX ═════════ */

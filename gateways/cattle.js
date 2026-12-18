@@ -139,7 +139,7 @@ Object.assign(ZONES, {
     ad: { badge: 'Featured', img: U('1763139235459-6db1c9cff3c5', 760, 760), hl: 'Raised on the hill. Grass all the way.', sub: 'Beef boxes from our Highland herd.', meta: 'From £49' },
     products: [
       { name: 'Hillhead Family Box', price: '£89', tag: 'FLAGSHIP', emoji: '🥩', rating: 4.9, reviews: 4260, cat: 'boxes', special: true, desc: 'Steaks, mince, a roasting joint and stewing beef, 8 kg in all.', features: ['Grass-fed, hung 28 days', 'Delivered chilled'], review: { who: 'Hettie M.', text: 'Tastes like beef used to.' } },
-      { name: 'Christmas Rib', price: '£69', tag: 'BESTSELLER', emoji: '🎄', rating: 4.9, reviews: 1860, cat: 'boxes', desc: 'A three-bone rib for Christmas dinner.', features: ['Order by 14 December'], review: { who: 'Gwyn E.', text: 'The star of our table.' } },
+      { name: 'Christmas Rib', price: '£69', tag: 'BESTSELLER', emoji: '🎄', rating: 4.9, reviews: 1860, cat: 'boxes', desc: 'A three-bone rib for Christmas dinner.', features: ['Order by 21 December'], review: { who: 'Gwyn E.', text: 'The star of our table.' } },
       { name: 'Mince and Stew Box', price: '£49', emoji: '🍲', rating: 4.8, reviews: 2140, cat: 'boxes', desc: '5 kg of everyday cuts.', features: ['Freezer-friendly'], review: { who: 'Imran S.', text: 'Brilliant value.' } },
       { name: 'Visit the Herd', price: '£15', tag: 'SPECIAL', emoji: '🚜', rating: 4.9, reviews: 960, cat: 'visits', special: true, desc: 'A guided farm walk to meet the Highland herd.', features: ['Spring and summer'], review: { who: 'Rhiannon P.', text: 'Happy cattle, honest farm.' } }
     ],
@@ -157,13 +157,13 @@ Object.assign(ZONES, {
     ad: { badge: 'Gift', img: U('1778091959181-9798b0244734', 760, 760), hl: 'Eighteen months in the making.', sub: 'Farmhouse cheddar from sixty cows.', meta: 'From £7' },
     products: [
       { name: 'Moorland Cheddar', price: '£14', tag: 'FLAGSHIP', emoji: '🧀', rating: 4.9, reviews: 3120, cat: 'cheese', special: true, desc: 'Clothbound, aged eighteen months, 500 g.', features: ['Unpasteurised', 'Made on the farm'], review: { who: 'Gwyn E.', text: 'The best cheddar I’ve had.' } },
-      { name: 'Christmas Cheese Box', price: '£39', tag: 'BESTSELLER', emoji: '🎁', rating: 4.9, reviews: 1640, cat: 'cheese', desc: 'Four cheeses, chutney and oatcakes.', features: ['Order by 16 December'], review: { who: 'Imran S.', text: 'A gift everyone loved.' } },
+      { name: 'Christmas Cheese Box', price: '£39', tag: 'BESTSELLER', emoji: '🎁', rating: 4.9, reviews: 1640, cat: 'cheese', desc: 'Four cheeses, chutney and oatcakes.', features: ['Order by 23 December'], review: { who: 'Imran S.', text: 'A gift everyone loved.' } },
       { name: 'Whole Milk Subscription', price: '£7 / week', emoji: '🥛', rating: 4.8, reviews: 2240, cat: 'milk', desc: 'Four litres a week in glass bottles.', features: ['Local delivery'], review: { who: 'Hettie M.', text: 'Cream on top, like I remember.' } },
       { name: 'Clotted Cream', price: '£7', tag: 'SPECIAL', emoji: '🍨', rating: 4.9, reviews: 1460, cat: 'milk', special: true, desc: 'Thick, golden and made this week.', features: ['227 g'], review: { who: 'Rhiannon P.', text: 'Dangerous.' } }
     ],
     shopCats: [ { key: 'cheese', label: 'Cheese', icon: '🧀' }, { key: 'milk', label: 'Milk & cream', icon: '🥛' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Afternoon feed in the winter shed. Every one of these girls has a name and a say in the <b>Moorland Cheddar</b>.', img: U('1771962152057-4c3015841488', 800, 440), eng: '♡ 8.8K · 💬 640', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: free cheese with every box', when: 'Dec 4 · All day', desc: 'A free truckle with every Christmas Cheese Box, one day only.', registered: 1460, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: free cheese with every box', when: 'Dec 26 · All day', desc: 'A free truckle with every Christmas Cheese Box, one day only.', registered: 1460, capacity: 4000 } ],
     about: { founded: 'Exmoor · 1994', story: 'A small family dairy that started making cheese to keep the farm going.', milestones: [['1994', 'The first cheddar'], ['2018', 'Glass bottles back'], ['2026', 'Brand Zone on CattleXX']], values: ['Small herd, known by name', 'Cows out at grass all summer', 'Made on the farm'] } }),
 
   'herdwise': brand({ key: 'herdwise', name: 'Herdwise', color: '#15803D', gradient: MEADOW, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'collars', label: 'Collars', icon: '📡' }, { key: 'software', label: 'Software', icon: '📅' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'A long shed, a hundred cows, one phone that knows how each of them is eating. The <b>Herdwise Collar</b>.', img: U('1763887415522-8cf2821f109b', 800, 440), eng: '♡ 4.2K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Webinar: spotting illness early', when: 'Dec 1 · 20:00', desc: 'What collars notice, and when to call the vet, with live Q&A.', registered: 560, capacity: 1600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Webinar: spotting illness early', when: 'Dec 22 · 20:00', desc: 'What collars notice, and when to call the vet, with live Q&A.', registered: 560, capacity: 1600 } ],
     about: { founded: 'Harper Adams · 2017', story: 'Agricultural engineers and a vet who wanted farmers to know sooner.', milestones: [['2017', 'The first collar'], ['2022', 'Heat Alerts'], ['2026', 'Brand Zone on CattleXX']], values: ['Earlier care for every cow', 'The farmer owns the data', 'Works alongside the vet'] } }),
 
   'byre-and-bale': brand({ key: 'byre-and-bale', name: 'Byre & Bale', color: '#CA8A04', gradient: HAY, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'feeding', label: 'Feeding', icon: '🌾' }, { key: 'comfort', label: 'Comfort', icon: '🪥' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Breakfast queue at the barrier. Less waste, more hay in bellies with the <b>Round Bale Feeder</b>.', img: U('1583095117886-ddb019562ee0', 800, 440), eng: '♡ 3.6K · 💬 220', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 20% off winter kit', when: 'Dec 4 · All day', desc: 'A fifth off feeders, heaters and bedding.', registered: 860, capacity: 2500 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 20% off winter kit', when: 'Dec 26 · All day', desc: 'A fifth off feeders, heaters and bedding.', registered: 860, capacity: 2500 } ],
     about: { founded: 'Shrewsbury · 1985', story: 'A farm supply shop that grew because farmers kept asking for kit that lasts.', milestones: [['1985', 'The first shop'], ['2019', 'Online'], ['2026', 'Brand Zone on CattleXX']], values: ['Kit that lasts', 'Advice from farmers', 'Animal comfort first'] } }),
 
   'taw-valley-livestock': { key: 'taw-valley-livestock', kind: 'business', gw: 'cattle', name: 'Taw Valley Livestock Market', color: '#B45309', gradient: RUSSET, img: U('1549488235-42996ae3b650', 900, 500),
@@ -220,12 +220,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('cattle', [
   { gw: 'cattle', zone: 'hillhead-beef', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Hillhead Live · housing day', desc: 'The herd walks down off the hill into the winter shed.' },
-  { gw: 'cattle', zone: 'moorland-dairy', type: 'Sale', icon: '🧀', time: 'Dec 4', title: 'Moorland Dairy Christmas sale', desc: 'A free truckle with every Christmas Cheese Box.' },
-  { gw: 'cattle', zone: 'byre-and-bale', type: 'Sale', icon: '🌾', time: 'Dec 4', title: 'Byre & Bale Christmas sale', desc: '20% off winter kit.' },
-  { gw: 'cattle', zone: 'herdwise', type: 'Event', icon: '📡', time: 'Dec 1', title: 'Webinar: spotting illness early', desc: 'What collars notice, and when to call the vet.' },
-  { gw: 'cattle', type: 'Event', icon: '💬', time: 'Dec 1', title: 'Winter housing Q&A: live chat', desc: 'The Cattle Yard talks sheds, straw and ventilation.' },
-  { gw: 'cattle', type: 'Event', icon: '🥾', time: 'Dec 5', title: 'Farm walk: soils in winter, Devon', desc: 'Devon Grazing Group digs soil pits on World Soil Day.' },
-  { gw: 'cattle', type: 'Event', icon: '🌱', time: 'Dec 17', title: 'Grazing planning for 2027', desc: 'The Cattle Yard plans next year’s paddocks together.' },
+  { gw: 'cattle', zone: 'moorland-dairy', type: 'Sale', icon: '🧀', time: 'Dec 26', title: 'Moorland Dairy Boxing Day sale', desc: 'A free truckle with every Christmas Cheese Box.' },
+  { gw: 'cattle', zone: 'byre-and-bale', type: 'Sale', icon: '🌾', time: 'Dec 26', title: 'Byre & Bale Boxing Day sale', desc: '20% off winter kit.' },
+  { gw: 'cattle', zone: 'herdwise', type: 'Event', icon: '📡', time: 'Dec 22', title: 'Webinar: spotting illness early', desc: 'What collars notice, and when to call the vet.' },
+  { gw: 'cattle', type: 'Event', icon: '💬', time: 'Dec 22', title: 'Winter housing Q&A: live chat', desc: 'The Cattle Yard talks sheds, straw and ventilation.' },
+  { gw: 'cattle', type: 'Event', icon: '🥾', time: 'Jan 2', title: 'Farm walk: soils in winter, Devon', desc: 'Devon Grazing Group digs soil pits on World Soil Day.' },
+  { gw: 'cattle', type: 'Event', icon: '🌱', time: 'Jan 7', title: 'Grazing planning for 2027', desc: 'The Cattle Yard plans next year’s paddocks together.' },
   { gw: 'cattle', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Christmas get-together, Devon', desc: 'Devon Grazing Group ends the year together.' }
 ]);
 })();

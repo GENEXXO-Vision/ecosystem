@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'bags', label: 'Spacer bags', icon: '🐧' }, { key: 'cases', label: 'Inhaler cases', icon: '🎒' }, { key: 'kids', label: 'Stickers & charts', icon: '⭐' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Back in stock: the <b>Puffin Spacer Bag</b>.', img: U('1778076498997-0bc0fd11397e', 800, 440), eng: '♡ 4.8K · 💬 380', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for delivery before Christmas.', registered: 1120, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 1120, capacity: 4000 } ],
     about: { founded: 'Aberdeen · 2019', story: 'A mum whose son kept losing his spacer at school, and a toy designer. The puffin is from the cliffs near our studio.', milestones: [['2019', 'The first spacer bag'], ['2024', 'School kits in 2,000 schools'], ['2026', 'Brand Zone on AsthmaXX']], values: ['Made for kids to love', 'Easy for teachers to find', 'Recycled fabrics'] } }),
 
   'dustproof-home': brand({ key: 'dustproof-home', name: 'Dustproof Home', color: '#2370B8', gradient: SKY, tier: 'Brand Zone',
@@ -178,7 +178,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'covers', label: 'Covers', icon: '🛏️' }, { key: 'care', label: 'Laundry', icon: '🧺' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'The <b>Soft Barrier</b> mattress cover feels like ordinary cotton.', img: U('1631049552057-403cdb8f0658', 800, 440), eng: '♡ 2.4K · 💬 170', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas bedding sale', when: 'Dec 4 · All day', desc: 'A third off every cover for one day.', registered: 1460, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day bedding sale', when: 'Dec 26 · All day', desc: 'A third off every cover for one day.', registered: 1460, capacity: 5000 } ],
     about: { founded: 'Kendal · 2013', story: 'A family textile business that started weaving barrier fabric when a granddaughter was diagnosed with a dust mite allergy.', milestones: [['2013', 'The first barrier cover'], ['2021', 'The Soft Barrier range'], ['2026', 'Brand Zone on AsthmaXX']], values: ['No plastic membranes', 'Woven in Cumbria', 'Washable at 60°'] } }),
 
   'stride-air': brand({ key: 'stride-air', name: 'Stride Air', color: '#D99A12', gradient: SUN, tier: 'Brand Zone',
@@ -192,7 +192,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'buffs', label: 'Buffs', icon: '🧣' }, { key: 'belts', label: 'Belts & lights', icon: '🏃' }, { key: 'tops', label: 'Tops', icon: '👕' } ],
     feed: [ { type: 'post', sub: 'Brand post · 2h', text: 'The <b>Thermal Run Buff</b>: made for minus two in Roundhay Park.', img: U('1559166515-3452b9ed1e05', 800, 440), eng: '♡ 1.8K · 💬 130', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter run and kit test, Leeds', when: 'Dec 7 · Roundhay Park', desc: 'Try the winter range on an easy 5K with Run Easy Leeds.', registered: 180, capacity: 300 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter run and kit test, Leeds', when: 'Dec 28 · Roundhay Park', desc: 'Try the winter range on an easy 5K with Run Easy Leeds.', registered: 180, capacity: 300 } ],
     about: { founded: 'Sheffield · 2018', story: 'A fell runner with exercise-induced asthma who sewed a mesh panel into a buff, and kept going.', milestones: [['2018', 'The first Thermal Run Buff'], ['2023', 'The inhaler-pocket belt'], ['2026', 'Brand Zone on AsthmaXX']], values: ['Made for real winters', 'Tested in the Peak District', 'Repairs for life'] } }),
 
   'greenline-clean-air': { key: 'greenline-clean-air', kind: 'business', gw: 'asthma', name: 'Greenline Clean Air Services', color: '#0E9A86', gradient: TEAL, img: U('1768471569643-717e823b5f9a', 900, 500),
@@ -221,13 +221,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('asthma', [
   { gw: 'asthma', zone: 'clearleaf-air', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Clearleaf Air Live · Winter air at home', desc: 'An air-quality scientist answers questions about damp, mould and clean air indoors.' },
-  { gw: 'asthma', type: 'Event', icon: '🎒', time: 'Dec 2', title: 'Asthma Parents: school asthma chat', desc: 'An online chat on school plans, spare inhalers and PE.' },
-  { gw: 'asthma', type: 'Event', icon: '🏃', time: 'Nov 29', title: 'Run Easy Leeds: Roundhay Park 5K', desc: 'An easy-paced 5K with a long warm-up. Reliever in your pocket.' },
-  { gw: 'asthma', zone: 'dustproof-home', type: 'Sale', icon: '🛏️', time: 'Dec 4', title: 'Dustproof Home Christmas sale', desc: 'A third off every barrier cover for one day.' },
-  { gw: 'asthma', type: 'Event', icon: '🫁', time: 'Dec 2', title: 'Breathing class with Tom Price', desc: 'An online group class: breathing exercises alongside your usual treatment.' },
-  { gw: 'asthma', type: 'Event', icon: '⭐', time: 'Dec 4', title: 'Spacer tips with an asthma nurse', desc: 'Asthma Parents with Emma Clarke: getting little ones to use a spacer. Online.' },
-  { gw: 'asthma', zone: 'stride-air', type: 'Event', icon: '🧣', time: 'Dec 7', title: 'Winter run and kit test, Leeds', desc: 'Stride Air: try the winter range on an easy 5K in Roundhay Park.' },
-  { gw: 'asthma', zone: 'puffin-packs', type: 'Deadline', icon: '🐧', time: 'Dec 18', title: 'Last order for Christmas delivery', desc: 'Puffin Packs: order by midnight for delivery before Christmas.' }
+  { gw: 'asthma', type: 'Event', icon: '🎒', time: 'Dec 23', title: 'Asthma Parents: school asthma chat', desc: 'An online chat on school plans, spare inhalers and PE.' },
+  { gw: 'asthma', type: 'Event', icon: '🏃', time: 'Dec 20', title: 'Run Easy Leeds: Roundhay Park 5K', desc: 'An easy-paced 5K with a long warm-up. Reliever in your pocket.' },
+  { gw: 'asthma', zone: 'dustproof-home', type: 'Sale', icon: '🛏️', time: 'Dec 26', title: 'Dustproof Home Boxing Day sale', desc: 'A third off every barrier cover for one day.' },
+  { gw: 'asthma', type: 'Event', icon: '🫁', time: 'Dec 23', title: 'Breathing class with Tom Price', desc: 'An online group class: breathing exercises alongside your usual treatment.' },
+  { gw: 'asthma', type: 'Event', icon: '⭐', time: 'Jan 8', title: 'Spacer tips with an asthma nurse', desc: 'Asthma Parents with Emma Clarke: getting little ones to use a spacer. Online.' },
+  { gw: 'asthma', zone: 'stride-air', type: 'Event', icon: '🧣', time: 'Dec 28', title: 'Winter run and kit test, Leeds', desc: 'Stride Air: try the winter range on an easy 5K in Roundhay Park.' },
+  { gw: 'asthma', zone: 'puffin-packs', type: 'Deadline', icon: '🐧', time: 'Dec 21', title: 'Last order for Christmas delivery', desc: 'Puffin Packs: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /ASTHMAXX ═════════ */

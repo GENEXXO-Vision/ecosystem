@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'med', label: 'Mediterranean', icon: '🏛️' }, { key: 'north', label: 'Norway & North', icon: '🐟' }, { key: 'atlantic', label: 'Atlantic islands', icon: '🌺' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Bryggen in the morning, before the second ship docks.', img: U('1544085311-11a028465b03', 800, 440), eng: '♡ 5.6K · 💬 420', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: '2027 excursions early-booking sale', when: 'Nov 28 · All weekend', desc: 'A fifth off every 2027 excursion booked this weekend.', registered: 3260, capacity: 8000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: '2027 excursions early-booking sale', when: 'Dec 19 · All weekend', desc: 'A fifth off every 2027 excursion booked this weekend.', registered: 3260, capacity: 8000 } ],
     about: { founded: 'Lisbon · 2013', story: 'Two former ship guides who thought shore days should be smaller, slower and never late back. We guarantee it: if a tour makes you miss the ship, we get you to the next port.', milestones: [['2013', 'The first tours in Lisbon'], ['2021', '120 ports'], ['2026', 'Brand Zone on CruiseXX']], values: ['Groups of twelve', 'Back-to-ship guarantee', 'Local licensed guides'] } }),
 
   'deckhand-outfitters': brand({ key: 'deckhand-outfitters', name: 'Deckhand Outfitters', color: '#3A6EA5', gradient: NAVY, tier: 'Brand Zone',
@@ -179,7 +179,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'formal', label: 'Formal night', icon: '🤵' }, { key: 'deck', label: 'Deck & shore', icon: '👟' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'The <b>Captain’s Table</b> dinner jacket: out of the case and straight to dinner.', img: U('1774989423979-6a7bf5add3f0', 800, 440), eng: '♡ 3.2K · 💬 240', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Formal-night fitting day', when: 'Dec 4 · Southampton', desc: 'Try on the formal range and get it altered before you sail.', registered: 340, capacity: 600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Formal-night fitting day', when: 'Jan 8 · Southampton', desc: 'Try on the formal range and get it altered before you sail.', registered: 340, capacity: 600 } ],
     about: { founded: 'Portsmouth · 2010', story: 'A naval tailor’s family business that started making clothes for cruise passengers when the ships came to Portsmouth.', milestones: [['2010', 'The first dinner jacket'], ['2020', 'The deck range'], ['2026', 'Brand Zone on CruiseXX']], values: ['Made to travel', 'Free alterations', 'Repairs for life'] } }),
 
   'sealegs-travel': brand({ key: 'sealegs-travel', name: 'Sealegs Travel Goods', color: '#E9C98B', gradient: SAND, tier: 'Brand Zone',
@@ -194,7 +194,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'cabin', label: 'Cabin', icon: '🧰' }, { key: 'shore', label: 'Shore & deck', icon: '🎒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 2h', text: 'The <b>Cabin Kit</b>: hooks, organiser and a night-light.', img: U('1579467299657-4f609d450684', 800, 440), eng: '♡ 2.1K · 💬 160', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for delivery before Christmas.', registered: 780, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 780, capacity: 3000 } ],
     about: { founded: 'Southampton · 2016', story: 'A cruise-ship housekeeper who knew what passengers kept asking for. We make the small things.', milestones: [['2016', 'The first magnetic hooks'], ['2022', 'The Cabin Kit'], ['2026', 'Brand Zone on CruiseXX']], values: ['Small things, done well', 'Recycled packaging', 'Tested at sea'] } }),
 
   'solent-ship-supplies': { key: 'solent-ship-supplies', kind: 'business', gw: 'cruise', name: 'Solent Ship Supplies', color: '#2EC4D6', gradient: SEA, img: U('1548574505-5e239809ee19', 900, 500),
@@ -223,13 +223,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('cruise', [
   { gw: 'cruise', zone: 'azure-wake', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Azure Wake Live · Fjords 2027 launch', desc: 'A walk round the Azure Meridian and the new itinerary, with the captain taking questions in the chat.' },
-  { gw: 'cruise', type: 'Event', icon: '❓', time: 'Dec 1', title: 'First Cruise Club Q&A', desc: 'Old hands answer first-timers’ questions live: tipping, cabins, formal nights and seasickness.' },
-  { gw: 'cruise', type: 'Event', icon: '⚓', time: 'Nov 29', title: 'Sail-away watch, Mayflower Park', desc: 'Southampton Cruisers: wave off the evening ships with a flask of something warm.' },
-  { gw: 'cruise', zone: 'port-starboard', type: 'Sale', icon: '🏛️', time: 'Nov 28', title: '2027 excursions early-booking sale', desc: 'Port & Starboard: a fifth off every 2027 shore day booked this weekend.' },
-  { gw: 'cruise', zone: 'deckhand-outfitters', type: 'Event', icon: '🤵', time: 'Dec 4', title: 'Formal-night fitting day, Southampton', desc: 'Deckhand Outfitters: try the formal range and get it altered before you sail.' },
-  { gw: 'cruise', type: 'Event', icon: '🛳️', time: 'Dec 9', title: 'Ship visit for first-timers', desc: 'First Cruise Club: a guided look round a ship at the Ocean Terminal, Southampton.' },
-  { gw: 'cruise', type: 'Event', icon: '🎄', time: 'Dec 13', title: 'Cruisers’ Christmas lunch', desc: 'Southampton Cruisers’ end-of-year lunch, with the 2027 plans swapped over pudding.' },
-  { gw: 'cruise', zone: 'sealegs-travel', type: 'Deadline', icon: '🧰', time: 'Dec 18', title: 'Last order for Christmas delivery', desc: 'Sealegs Travel Goods: order by midnight for delivery before Christmas.' }
+  { gw: 'cruise', type: 'Event', icon: '❓', time: 'Dec 22', title: 'First Cruise Club Q&A', desc: 'Old hands answer first-timers’ questions live: tipping, cabins, formal nights and seasickness.' },
+  { gw: 'cruise', type: 'Event', icon: '⚓', time: 'Dec 20', title: 'Sail-away watch, Mayflower Park', desc: 'Southampton Cruisers: wave off the evening ships with a flask of something warm.' },
+  { gw: 'cruise', zone: 'port-starboard', type: 'Sale', icon: '🏛️', time: 'Dec 19', title: '2027 excursions early-booking sale', desc: 'Port & Starboard: a fifth off every 2027 shore day booked this weekend.' },
+  { gw: 'cruise', zone: 'deckhand-outfitters', type: 'Event', icon: '🤵', time: 'Jan 8', title: 'Formal-night fitting day, Southampton', desc: 'Deckhand Outfitters: try the formal range and get it altered before you sail.' },
+  { gw: 'cruise', type: 'Event', icon: '🛳️', time: 'Dec 30', title: 'Ship visit for first-timers', desc: 'First Cruise Club: a guided look round a ship at the Ocean Terminal, Southampton.' },
+  { gw: 'cruise', type: 'Event', icon: '🎄', time: 'Dec 20', title: 'Cruisers’ Christmas lunch', desc: 'Southampton Cruisers’ end-of-year lunch, with the 2027 plans swapped over pudding.' },
+  { gw: 'cruise', zone: 'sealegs-travel', type: 'Deadline', icon: '🧰', time: 'Dec 21', title: 'Last order for Christmas delivery', desc: 'Sealegs Travel Goods: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /CRUISEXX ═════════ */

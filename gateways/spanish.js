@@ -161,7 +161,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'readers', label: 'Readers', icon: '📕' }, { key: 'audio', label: 'Audio & more', icon: '🎧' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Six streets, one mystery and a glossary on every page. <b>Seis Calles</b>, for brave beginners.', img: U('1722466123647-29905e8d3d5b', 800, 440), eng: '♡ 5.2K · 💬 310', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Book club: Seis Calles, chapter one', when: 'Dec 2 · 19:30', desc: 'Read it together, in easy Spanish.', registered: 1460, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Book club: Seis Calles, chapter one', when: 'Dec 23 · 19:30', desc: 'Read it together, in easy Spanish.', registered: 1460, capacity: 4000 } ],
     about: { founded: 'Salamanca · 2012', story: 'Teachers writing the stories their students wanted to read.', milestones: [['2012', 'The first reader'], ['2019', 'Audiobooks'], ['2026', 'Brand Zone on SpanishXX']], values: ['Real stories', 'Every level', 'Spain and Latin America'] } }),
 
   'viaje': brand({ key: 'viaje', name: 'Viaje', color: '#CA8A04', gradient: SAFFRON, tier: 'Brand Zone',
@@ -175,7 +175,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'trips', label: 'Week-long', icon: '🏛️' }, { key: 'short', label: 'Short breaks', icon: '🥘' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Golden hour over the rooftops, after a morning of classes. That’s <b>Viaje Madrid</b>.', img: U('1539037116277-4db20889f2d4', 800, 440), eng: '♡ 8.6K · 💬 620', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Spring trips: £100 off before Christmas', when: 'Dec 6 · All week', desc: 'Book a spring language week, £100 off.', registered: 1980, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Spring trips: £100 off before Christmas', when: 'Dec 20 · All week', desc: 'Book a spring language week, £100 off.', registered: 1980, capacity: 5000 } ],
     about: { founded: 'Seville · 2010', story: 'Language teachers and host families who think the best classroom is a real city.', milestones: [['2010', 'Seville'], ['2018', 'Latin America'], ['2026', 'Brand Zone on SpanishXX']], values: ['Small groups', 'Trusted host families', 'Local teachers'] } }),
 
   'despensa': brand({ key: 'despensa', name: 'Despensa', color: '#166534', gradient: OLIVE, tier: 'Brand Zone',
@@ -189,7 +189,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boxes', label: 'Boxes', icon: '🫒' }, { key: 'pantry', label: 'Pantry', icon: '🌶️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A shopping list in Spanish and a street full of little shops. Every <b>Tapas Night Box</b> comes with the list in both languages.', img: U('1605739094919-b444b839a675', 800, 440), eng: '♡ 5.8K · 💬 380', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Cook-along: tortilla in Spanish', when: 'Dec 11 · 18:30', desc: 'Cook a tortilla live, learning the words as you go.', registered: 1240, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Cook-along: tortilla in Spanish', when: 'Jan 8 · 18:30', desc: 'Cook a tortilla live, learning the words as you go.', registered: 1240, capacity: 3000 } ],
     about: { founded: 'Bristol · 2016', story: 'A Galician chef and a Bristol grocer who think food is the tastiest way to learn a language.', milestones: [['2016', 'The shop'], ['2021', 'Bilingual recipe boxes'], ['2026', 'Brand Zone on SpanishXX']], values: ['Real Spanish produce', 'Recipes in two languages', 'Small producers'] } }),
 
   'linea-translations': { key: 'linea-translations', kind: 'business', gw: 'spanish', name: 'Línea Translations', color: '#B91C1C', gradient: RED, img: U('1543783207-ec64e4d95325', 900, 500),
@@ -218,13 +218,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('spanish', [
   { gw: 'spanish', zone: 'hablamos', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Hablamos Live · ordering tapas in Seville', desc: 'A beginners’ class orders for real, live from Triana.' },
-  { gw: 'spanish', zone: 'palabra', type: 'Event', icon: '📕', time: 'Dec 2', title: 'Book club: Seis Calles, chapter one', desc: 'Read it together, in easy Spanish.' },
-  { gw: 'spanish', type: 'Event', icon: '🗣️', time: 'Dec 1', title: 'Live: ser and estar in twenty minutes', desc: 'Spanish Learners Worldwide, live.' },
-  { gw: 'spanish', zone: 'viaje', type: 'Sale', icon: '✈️', time: 'Dec 6', title: 'Spring trips: £100 off before Christmas', desc: 'Book a spring language week.' },
-  { gw: 'spanish', type: 'Event', icon: '☕', time: 'Dec 3', title: 'Manchester Intercambio: Christmas special', desc: 'Half English, half Spanish, all friendly.' },
-  { gw: 'spanish', zone: 'despensa', type: 'Event', icon: '🥔', time: 'Dec 11', title: 'Cook-along: tortilla in Spanish', desc: 'Cook and learn the words as you go.' },
-  { gw: 'spanish', type: 'Event', icon: '🎄', time: 'Dec 12', title: 'Christmas words and traditions in Spanish', desc: 'From Nochebuena to the Three Kings.' },
-  { gw: 'spanish', type: 'Event', icon: '🍳', time: 'Dec 4', title: 'Cook & Speak evening with Carmen Ruiz', desc: 'Three tapas, all in Spanish, in Manchester.' }
+  { gw: 'spanish', zone: 'palabra', type: 'Event', icon: '📕', time: 'Dec 23', title: 'Book club: Seis Calles, chapter one', desc: 'Read it together, in easy Spanish.' },
+  { gw: 'spanish', type: 'Event', icon: '🗣️', time: 'Dec 22', title: 'Live: ser and estar in twenty minutes', desc: 'Spanish Learners Worldwide, live.' },
+  { gw: 'spanish', zone: 'viaje', type: 'Sale', icon: '✈️', time: 'Dec 20', title: 'Spring trips: £100 off before Christmas', desc: 'Book a spring language week.' },
+  { gw: 'spanish', type: 'Event', icon: '☕', time: 'Dec 24', title: 'Manchester Intercambio: Christmas special', desc: 'Half English, half Spanish, all friendly.' },
+  { gw: 'spanish', zone: 'despensa', type: 'Event', icon: '🥔', time: 'Jan 8', title: 'Cook-along: tortilla in Spanish', desc: 'Cook and learn the words as you go.' },
+  { gw: 'spanish', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Christmas words and traditions in Spanish', desc: 'From Nochebuena to the Three Kings.' },
+  { gw: 'spanish', type: 'Event', icon: '🍳', time: 'Jan 8', title: 'Cook & Speak evening with Carmen Ruiz', desc: 'Three tapas, all in Spanish, in Manchester.' }
 ]);
 })();
 /* ═════════ /SPANISHXX ═════════ */

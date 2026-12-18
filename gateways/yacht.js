@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'yachts', label: 'Yachts', icon: '🛥️' }, { key: 'trials', label: 'Sea trials', icon: '🗓️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Three decks of the <b>Corvina Hybrid 82</b>, our largest yacht, seen from the crane on launch day.', img: U('1559385301-0187cb6eff46', 800, 440), eng: '♡ 9.2K · 💬 640', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Corvina 58 virtual tour', when: 'Dec 2 · 19:00', desc: 'A live walk-through of the new 58 with the designer.', registered: 1460, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Corvina 58 virtual tour', when: 'Dec 23 · 19:00', desc: 'A live walk-through of the new 58 with the designer.', registered: 1460, capacity: 4000 } ],
     about: { founded: 'Poole · 1979', story: 'A family boatyard in Poole that has built motor yachts for three generations.', milestones: [['1979', 'The first Corvina'], ['2023', 'The Hybrid 82'], ['2026', 'Brand Zone on YachtXX']], values: ['Built in Poole', 'Designed for owner-drivers', 'Hybrid options'] } }),
 
   'fairwind-share': brand({ key: 'fairwind-share', name: 'Fairwind Share', color: '#B08850', gradient: SAND, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'shares', label: 'Shares', icon: '🔑' }, { key: 'try', label: 'Try it', icon: '🗓️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'A shared 52-footer off Mallorca’s north coast. Six weeks a year, an eighth of the cost.', img: U('1535024966840-e7424dc2635b', 800, 440), eng: '♡ 6.2K · 💬 520', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Shared ownership explained', when: 'Dec 9 · 19:00', desc: 'Live Q&A: what it costs and how the weeks are shared.', registered: 860, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Shared ownership explained', when: 'Dec 30 · 19:00', desc: 'Live Q&A: what it costs and how the weeks are shared.', registered: 860, capacity: 3000 } ],
     about: { founded: 'Lymington · 2015', story: 'Two owners who realised they each used their yachts for three weeks a year.', milestones: [['2015', 'The first shared yacht'], ['2024', 'Forty yachts'], ['2026', 'Brand Zone on YachtXX']], values: ['Honest running costs', 'Fair calendar', 'Fully managed'] } }),
 
   'weatherdeck': brand({ key: 'weatherdeck', name: 'Weatherdeck', color: '#3E8E86', gradient: GLASS, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'shoes', label: 'Shoes', icon: '👟' }, { key: 'bags', label: 'Bags', icon: '👜' }, { key: 'crew', label: 'Crew', icon: '👕' }, { key: 'gifts', label: 'Gifts', icon: '🪢' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Every crew member should know their knots. The <b>Coiled Line Gift Set</b> is a good place to start.', img: U('1744290382098-141bbc2f1733', 800, 440), eng: '♡ 3.2K · 💬 180', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 30% off deck shoes', when: 'Dec 4 · All day', desc: 'Thirty per cent off deck shoes, one day only.', registered: 1180, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 30% off deck shoes', when: 'Dec 26 · All day', desc: 'Thirty per cent off deck shoes, one day only.', registered: 1180, capacity: 4000 } ],
     about: { founded: 'Cowes · 2011', story: 'A former superyacht stewardess who couldn’t find crew kit that lasted a season.', milestones: [['2011', 'The first crew polo'], ['2020', 'Deck shoes'], ['2026', 'Brand Zone on YachtXX']], values: ['Made for a season at sea', 'Recycled fabrics', 'Free name embroidery'] } }),
 
   'bluewater-survey': { key: 'bluewater-survey', kind: 'business', gw: 'yacht', name: 'Bluewater Marine Survey', color: '#0F6E7A', gradient: TEAL, img: U('1785013045447-92e088e00fa1', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('yacht', [
   { gw: 'yacht', zone: 'aurelia-charter', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Aurelia Live · Sunset off Hvar', desc: 'Live from the catamaran Aurelia Sol, with the skipper answering questions.' },
-  { gw: 'yacht', type: 'Event', icon: '❓', time: 'Dec 2', title: 'Live Q&A: planning a 2027 charter', desc: 'Yacht Life skippers answer your questions.' },
-  { gw: 'yacht', zone: 'weatherdeck', type: 'Sale', icon: '👟', time: 'Dec 4', title: 'Weatherdeck Christmas sale', desc: '30% off deck shoes, one day only.' },
-  { gw: 'yacht', zone: 'corvina-yachts', type: 'Event', icon: '🛥️', time: 'Dec 2', title: 'Corvina 58 virtual tour', desc: 'A live walk-through with the designer.' },
-  { gw: 'yacht', type: 'Event', icon: '⚓', time: 'Dec 3', title: 'Winter talk: anchoring in the Med, Southampton', desc: 'Southampton Weekend Boaters’ December talk.' },
-  { gw: 'yacht', zone: 'fairwind-share', type: 'Event', icon: '🔑', time: 'Dec 9', title: 'Shared ownership explained', desc: 'Fairwind Share’s live Q&A on costs and calendars.' },
-  { gw: 'yacht', type: 'Event', icon: '💬', time: 'Dec 9', title: 'Winter boat talk', desc: 'Yacht Life’s online evening of boat questions.' },
-  { gw: 'yacht', type: 'Event', icon: '🎄', time: 'Dec 13', title: 'Christmas sail and mince pies, Southampton', desc: 'Southampton Weekend Boaters out on the Solent.' }
+  { gw: 'yacht', type: 'Event', icon: '❓', time: 'Dec 23', title: 'Live Q&A: planning a 2027 charter', desc: 'Yacht Life skippers answer your questions.' },
+  { gw: 'yacht', zone: 'weatherdeck', type: 'Sale', icon: '👟', time: 'Dec 26', title: 'Weatherdeck Boxing Day sale', desc: '30% off deck shoes, one day only.' },
+  { gw: 'yacht', zone: 'corvina-yachts', type: 'Event', icon: '🛥️', time: 'Dec 23', title: 'Corvina 58 virtual tour', desc: 'A live walk-through with the designer.' },
+  { gw: 'yacht', type: 'Event', icon: '⚓', time: 'Jan 7', title: 'Winter talk: anchoring in the Med, Southampton', desc: 'Southampton Weekend Boaters’ December talk.' },
+  { gw: 'yacht', zone: 'fairwind-share', type: 'Event', icon: '🔑', time: 'Dec 30', title: 'Shared ownership explained', desc: 'Fairwind Share’s live Q&A on costs and calendars.' },
+  { gw: 'yacht', type: 'Event', icon: '💬', time: 'Dec 30', title: 'Winter boat talk', desc: 'Yacht Life’s online evening of boat questions.' },
+  { gw: 'yacht', type: 'Event', icon: '🎄', time: 'Dec 20', title: 'Christmas sail and mince pies, Southampton', desc: 'Southampton Weekend Boaters out on the Solent.' }
 ]);
 })();
 /* ═════════ /YACHTXX ═════════ */

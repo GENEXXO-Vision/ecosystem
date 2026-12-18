@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'kits', label: 'Kits', icon: '🗳️' }, { key: 'refills', label: 'Refills', icon: '📝' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Hands up for the count team! A class ran their own count with the <b>Count Night Pack</b>.', img: U('1477281765962-ef34e8bb0967', 800, 440), eng: '♡ 4.8K · 💬 320', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Schools term sale: kits 15% off', when: 'Dec 3 · All week', desc: 'Mock Election Kits, 15% off.', registered: 980, capacity: 2400 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Schools term sale: kits 15% off', when: 'Jan 7 · All week', desc: 'Mock Election Kits, 15% off.', registered: 980, capacity: 2400 } ],
     about: { founded: 'Nottingham · 2015', story: 'Two teachers who wanted students to experience polling day before their first real vote.', milestones: [['2015', 'The first kit'], ['2021', 'Count Night Pack'], ['2026', 'Brand Zone on ElectionXX']], values: ['Learn by doing', 'Never take sides', 'Made to last'] } }),
 
   'town-hall-tours': brand({ key: 'town-hall-tours', name: 'Town Hall Tours', color: '#57534E', gradient: STONE, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'tours', label: 'Tours', icon: '🏛️' }, { key: 'groups', label: 'Groups & gifts', icon: '🎒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'The dome and the clock tower. The <b>Leeds Town Hall Tour</b> runs every Saturday.', img: U('1592990493652-7ac6eb3af901', 800, 440), eng: '♡ 3.6K · 💬 220', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas lights tour of the civic quarter', when: 'Dec 5 · 16:30', desc: 'Leeds, with mince pies.', registered: 420, capacity: 900 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas lights tour of the civic quarter', when: 'Dec 19 · 16:30', desc: 'Leeds, with mince pies.', registered: 420, capacity: 900 } ],
     about: { founded: 'York · 2017', story: 'Local historians who think town halls are the most interesting buildings nobody visits.', milestones: [['2017', 'The first tour'], ['2023', 'Five cities'], ['2026', 'Brand Zone on ElectionXX']], values: ['Open doors', 'Local history', 'Everyone welcome'] } }),
 
   'plainword-press': brand({ key: 'plainword-press', name: 'Plainword Press', color: '#0F766E', gradient: TEAL, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'guides', label: 'Guides', icon: '📘' }, { key: 'history', label: 'History', icon: '📗' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'One small sticker, a long history. <b>Votes for Women</b>, the story of how the vote was won.', img: U('1534293230397-c067fc201ab8', 800, 440), eng: '♡ 3.2K · 💬 180', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Easy-read guides: live reading', when: 'Dec 9 · 14:00', desc: 'How Voting Works, read aloud with BSL.', registered: 380, capacity: 1000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Easy-read guides: live reading', when: 'Dec 30 · 14:00', desc: 'How Voting Works, read aloud with BSL.', registered: 380, capacity: 1000 } ],
     about: { founded: 'Bristol · 2018', story: 'An easy-read publisher founded with disability groups, so everyone can understand how decisions are made.', milestones: [['2018', 'How Voting Works'], ['2022', 'Audio versions'], ['2026', 'Brand Zone on ElectionXX']], values: ['Plain words', 'Made with readers', 'Never take sides'] } }),
 
   'tellerwise-events': { key: 'tellerwise-events', kind: 'business', gw: 'election', name: 'Tellerwise Events', color: '#1E3A8A', gradient: NAVY, img: U('1737399586992-a5c3567dd0c2', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('election', [
   { gw: 'election', zone: 'ballot-bridge', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Ballot Bridge Live · election night from a count', desc: 'How votes are verified and counted. No parties, no predictions.' },
-  { gw: 'election', type: 'Event', icon: '🙋', time: 'Dec 1', title: 'Live: ask anything about registering', desc: 'First-Time Voters answers your questions.' },
-  { gw: 'election', zone: 'civic-kit', type: 'Sale', icon: '🗳️', time: 'Dec 3', title: 'Schools term sale: kits 15% off', desc: 'Mock Election Kits, 15% off.' },
-  { gw: 'election', type: 'Event', icon: '🏛️', time: 'Dec 3', title: 'Leeds Civic Circle: council meetings explained', desc: 'Tea and no politics.' },
-  { gw: 'election', zone: 'town-hall-tours', type: 'Event', icon: '🎄', time: 'Dec 5', title: 'Christmas lights tour of the civic quarter', desc: 'Leeds, with mince pies.' },
-  { gw: 'election', type: 'Event', icon: '🗂️', time: 'Dec 8', title: 'After the polls close, with Helen Park', desc: 'What happens to your ballot paper.' },
-  { gw: 'election', zone: 'plainword-press', type: 'Event', icon: '📘', time: 'Dec 9', title: 'Easy-read guides: live reading', desc: 'How Voting Works, read aloud with BSL.' },
-  { gw: 'election', type: 'Event', icon: '📊', time: 'Dec 10', title: 'How a count works, start to finish', desc: 'Verification, sorting and the declaration.' }
+  { gw: 'election', type: 'Event', icon: '🙋', time: 'Dec 22', title: 'Live: ask anything about registering', desc: 'First-Time Voters answers your questions.' },
+  { gw: 'election', zone: 'civic-kit', type: 'Sale', icon: '🗳️', time: 'Jan 7', title: 'Schools term sale: kits 15% off', desc: 'Mock Election Kits, 15% off.' },
+  { gw: 'election', type: 'Event', icon: '🏛️', time: 'Jan 7', title: 'Leeds Civic Circle: council meetings explained', desc: 'Tea and no politics.' },
+  { gw: 'election', zone: 'town-hall-tours', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Christmas lights tour of the civic quarter', desc: 'Leeds, with mince pies.' },
+  { gw: 'election', type: 'Event', icon: '🗂️', time: 'Dec 29', title: 'After the polls close, with Helen Park', desc: 'What happens to your ballot paper.' },
+  { gw: 'election', zone: 'plainword-press', type: 'Event', icon: '📘', time: 'Dec 30', title: 'Easy-read guides: live reading', desc: 'How Voting Works, read aloud with BSL.' },
+  { gw: 'election', type: 'Event', icon: '📊', time: 'Jan 7', title: 'How a count works, start to finish', desc: 'Verification, sorting and the declaration.' }
 ]);
 })();
 /* ═════════ /ELECTIONXX — non-partisan: no real parties, candidates or predictions ═════════ */

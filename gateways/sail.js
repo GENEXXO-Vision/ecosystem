@@ -1058,7 +1058,7 @@ Object.assign(ZONES, {
   "feed": [
    {
     "sub": "Company news · 2d",
-    "text": "Winter service booking is open. Drop sails by 30 November for priority turnaround."
+    "text": "Winter service booking is open. Drop sails by 21 December for priority turnaround."
    },
    {
     "sub": "New cloth · 4w",

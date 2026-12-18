@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'strings', label: 'Strings', icon: '🎼' }, { key: 'picks', label: 'Picks', icon: '🔺' }, { key: 'capos', label: 'Capos', icon: '🔧' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Electric or acoustic, we’ve got your set. <b>10–46s</b> are back in three-packs.', img: U('1516924962500-2b4b3b99ea02', 800, 440), eng: '♡ 6.4K · 💬 480', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: strings three for two', when: 'Dec 4 · All day', desc: 'Three sets for the price of two, for one day.', registered: 4260, capacity: 10000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: strings three for two', when: 'Dec 26 · All day', desc: 'Three sets for the price of two, for one day.', registered: 4260, capacity: 10000 } ],
     about: { founded: 'Birmingham · 2011', story: 'A string-winding workshop in Digbeth that started making its own sets.', milestones: [['2011', 'The first set'], ['2020', 'Coated acoustics'], ['2026', 'Brand Zone on GuitarXX']], values: ['Wound in Britain', 'Recyclable packaging', 'Tested on real guitars'] } }),
 
   'tonebox': brand({ key: 'tonebox', name: 'Tonebox Amps', color: '#9CA3AF', gradient: STAGE, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'amps', label: 'Amps', icon: '🔊' }, { key: 'pedals', label: 'Pedals', icon: '🟠' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'On stage in Camden last night: a <b>Tonebox 15</b> and an overdrive, nothing else.', img: U('1498038432885-c6f3f1b912ee', 800, 440), eng: '♡ 5.8K · 💬 420', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Valve amp clinic', when: 'Dec 3 · 19:00', desc: 'How valve amps work and how to look after yours, live from the workshop.', registered: 640, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Valve amp clinic', when: 'Jan 7 · 19:00', desc: 'How valve amps work and how to look after yours, live from the workshop.', registered: 640, capacity: 2000 } ],
     about: { founded: 'Hackney · 2013', story: 'An electronics engineer who repaired amps for pub bands, then started building them.', milestones: [['2013', 'The first amp'], ['2021', 'The Tonebox 15'], ['2026', 'Brand Zone on GuitarXX']], values: ['Hand-wired', 'Repairable for life', 'Built for real rooms'] } }),
 
   'gig-bag-co': brand({ key: 'gig-bag-co', name: 'Gig Bag Co.', color: '#C99A6B', gradient: WOOD, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'cases', label: 'Cases', icon: '🎒' }, { key: 'straps', label: 'Straps', icon: '🟫' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Personalised straps for Christmas: a name, a date or a lyric.', img: U('1568193755668-aae18714a9f1', 800, 440), eng: '♡ 2.8K · 💬 190', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for personalised straps', when: 'Dec 14 · 23:59', desc: 'Order by midnight on 14 December for delivery before Christmas.', registered: 820, capacity: 2500 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for personalised straps', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 820, capacity: 2500 } ],
     about: { founded: 'Walsall · 2016', story: 'A saddler from Walsall’s leather quarter who started making guitar straps for his son.', milestones: [['2016', 'The first strap'], ['2022', 'Padded gig bags'], ['2026', 'Brand Zone on GuitarXX']], values: ['Walsall leather', 'Built to tour', 'Repairs for life'] } }),
 
   'tonewood-timber': { key: 'tonewood-timber', kind: 'business', gw: 'guitar', name: 'Tonewood Timber Co.', color: '#C99A6B', gradient: WOOD, img: U('1559304732-41b6a6a618c3', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('guitar', [
   { gw: 'guitar', zone: 'northbridge', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Northbridge Live · Workshop tour', desc: 'Walk the Kendal workshop with the makers and hear every model played.' },
-  { gw: 'guitar', type: 'Event', icon: '🎤', time: 'Dec 1', title: 'Tuesday open mic, Glasgow', desc: 'Glasgow Guitar Circle in the West End. Sign-up from 7:30.' },
-  { gw: 'guitar', type: 'Event', icon: '💻', time: 'Dec 3', title: 'Online open mic', desc: 'Open Mic Club: play one song from your living room.' },
-  { gw: 'guitar', zone: 'fretwise', type: 'Sale', icon: '🎼', time: 'Dec 4', title: 'Fretwise Christmas sale', desc: 'Three sets of strings for the price of two.' },
-  { gw: 'guitar', zone: 'tonebox', type: 'Event', icon: '🔊', time: 'Dec 3', title: 'Valve amp clinic', desc: 'Tonebox: how valve amps work and how to look after yours.' },
-  { gw: 'guitar', type: 'Event', icon: '🎸', time: 'Dec 2', title: 'Monthly jam, Glasgow', desc: 'Glasgow Guitar Circle: bring a guitar, any level.' },
-  { gw: 'guitar', type: 'Event', icon: '🎄', time: 'Dec 9', title: 'Christmas songs jam', desc: 'Open Mic Club: carols, Christmas pop and a lot of capos.' },
-  { gw: 'guitar', zone: 'gig-bag-co', type: 'Deadline', icon: '🎁', time: 'Dec 14', title: 'Last order for personalised straps', desc: 'Gig Bag Co.: order by midnight for Christmas.' }
+  { gw: 'guitar', type: 'Event', icon: '🎤', time: 'Dec 22', title: 'Tuesday open mic, Glasgow', desc: 'Glasgow Guitar Circle in the West End. Sign-up from 7:30.' },
+  { gw: 'guitar', type: 'Event', icon: '💻', time: 'Jan 7', title: 'Online open mic', desc: 'Open Mic Club: play one song from your living room.' },
+  { gw: 'guitar', zone: 'fretwise', type: 'Sale', icon: '🎼', time: 'Dec 26', title: 'Fretwise Boxing Day sale', desc: 'Three sets of strings for the price of two.' },
+  { gw: 'guitar', zone: 'tonebox', type: 'Event', icon: '🔊', time: 'Jan 7', title: 'Valve amp clinic', desc: 'Tonebox: how valve amps work and how to look after yours.' },
+  { gw: 'guitar', type: 'Event', icon: '🎸', time: 'Dec 23', title: 'Monthly jam, Glasgow', desc: 'Glasgow Guitar Circle: bring a guitar, any level.' },
+  { gw: 'guitar', type: 'Event', icon: '🎄', time: 'Dec 23', title: 'Christmas songs jam', desc: 'Open Mic Club: carols, Christmas pop and a lot of capos.' },
+  { gw: 'guitar', zone: 'gig-bag-co', type: 'Deadline', icon: '🎁', time: 'Dec 21', title: 'Last order for personalised straps', desc: 'Gig Bag Co.: order by midnight for Christmas.' }
 ]);
 })();
 /* ═════════ /GUITARXX ═════════ */

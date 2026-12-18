@@ -149,7 +149,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'In the box · Yesterday', text: 'Every colouring class pack is sorted by colour, so tidy-up takes thirty seconds.', img: U('1501349800519-48093d60bde0', 800, 440), eng: '♡ 5.6K · 💬 310' },
       { type: 'community', who: 'Ellie W.', whoBg: CHALK, sub: 'Community · 1d', text: 'ECT with a tiny budget. What should I buy first for my classroom?', eng: '♡ 204 · 💬 62', reply: 'Welcome, Ellie! Start with Whiteboard Pens and a Teacher’s Desk Kit; most schools supply the books and pencils. Our ECT discount takes 20% off your first order with your school email. ✏️' }
     ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Order for delivery before term ends', when: 'Dec 11 · 23:59', desc: 'School orders placed by 11 December arrive before the end of term.', registered: 2480, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Spring term orders: first-week delivery', when: 'Jan 8 · 23:59', desc: 'School orders placed by 8 January arrive in the first week of term.', registered: 2480, capacity: 6000 } ],
     about: { founded: 'Keswick · 1932', story: 'Pencil-makers in the Lake District for nearly a century, now making stationery for classrooms. We joined GENEXXO as TeacherXX’s Founding Partner because this is where teachers gather.', milestones: [['1932', 'The first pencils made in Keswick'], ['2004', 'The Classroom Pencil Pot'], ['2026', 'Founding Partner on TeacherXX']], values: ['Made to last a school year', 'Recycled where we can', 'Free delivery to schools'] } }),
 
   'planwell': brand({ key: 'planwell', name: 'Planwell', color: '#2F5D50', gradient: CHALK, tier: 'Brand Zone',
@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'planners', label: 'Planners', icon: '📘' }, { key: 'inserts', label: 'Inserts & notes', icon: '🗓️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Spring term inserts are here: <b>January to July</b>, ready to clip in.', img: U('1506784983877-45594efa4cbe', 800, 440), eng: '♡ 6.4K · 💬 510', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Spring inserts before January', when: 'Dec 12 · 23:59', desc: 'Order spring term inserts by 12 December to have them for the first day back.', registered: 1860, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Spring inserts for the first day back', when: 'Jan 2 · 23:59', desc: 'Order spring term inserts by 2 January to have them for the first day back.', registered: 1860, capacity: 5000 } ],
     about: { founded: 'York · 2013', story: 'A maths teacher who designed her own planner because none fitted the job. Every page is tested in real classrooms.', milestones: [['2013', 'The first Planwell, printed for one staffroom'], ['2020', 'Refillable inserts'], ['2026', 'Brand Zone on TeacherXX']], values: ['Designed by teachers', 'Refill, do not replace', 'Printed in the UK'] } }),
 
   'bright-sparks-science': brand({ key: 'bright-sparks-science', name: 'Bright Sparks Science', color: '#E0A21B', gradient: PENCIL, tier: 'Brand Zone',
@@ -194,7 +194,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boxes', label: 'Reading boxes', icon: '📚' }, { key: 'sets', label: 'Class sets', icon: '📖' }, { key: 'corner', label: 'Reading corner', icon: '🛋️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 6h', text: 'The <b>Winter Reading Box</b>: twenty-five books, chosen by teachers.', img: U('1497633762265-9d179a990aa6', 800, 440), eng: '♡ 3.9K · 💬 280', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'LAUNCH', title: 'Christmas reading list launch', when: 'Dec 2 · Online', desc: 'Our teacher panel picks the twenty best books of the year for every key stage.', registered: 3120, capacity: 8000 } ],
+    events: [ { zoneEvent: true, tag: 'LAUNCH', title: 'Christmas reading list launch', when: 'Dec 23 · Online', desc: 'Our teacher panel picks the twenty best books of the year for every key stage.', registered: 3120, capacity: 8000 } ],
     about: { founded: 'Hay-on-Wye · 2008', story: 'A school librarian and a bookseller from the town of books. We choose every title with a panel of working teachers.', milestones: [['2008', 'The first school library box'], ['2019', 'The teacher panel begins'], ['2026', 'Brand Zone on TeacherXX']], values: ['Chosen by teachers', 'Every reader matters', 'Books for keeps'] } }),
 
   'brightboard-classroom': { key: 'brightboard-classroom', kind: 'business', gw: 'teacher', name: 'Brightboard Classroom Tech', color: '#5A9BD5', gradient: SKY, img: U('1580582932707-520aed937b7b', 900, 500),
@@ -223,12 +223,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('teacher', [
   { gw: 'teacher', zone: 'bright-sparks-science', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Bright Sparks Live · Elephant Toothpaste', desc: 'A free live science lesson streamed to KS2 classrooms, with a worksheet to follow along.' },
-  { gw: 'teacher', type: 'Event', icon: '☕', time: 'Nov 29', title: 'The Staffroom: Sunday night check-in', desc: 'An online cuppa before the week starts. Bring your planning, or don’t.' },
-  { gw: 'teacher', type: 'Event', icon: '🔬', time: 'Nov 28', title: 'Science show tour, Cambridge', desc: 'Science Show Workshops: open show for teachers thinking of booking a STEM day.' },
-  { gw: 'teacher', zone: 'story-corner', type: 'Event', icon: '📚', time: 'Dec 2', title: 'Christmas reading list launch', desc: 'Story Corner Books: the teacher panel’s twenty best books of the year. Online.' },
-  { gw: 'teacher', type: 'Event', icon: '🎒', time: 'Dec 3', title: 'Bristol primary resource swap', desc: 'Primary Teachers, Bristol: bring what you don’t need, take what you do.' },
-  { gw: 'teacher', zone: 'inkwell-co', type: 'Deadline', icon: '✏️', time: 'Dec 11', title: 'Order for delivery before term ends', desc: 'Inkwell & Co: school orders placed by midnight arrive before the holidays.' },
-  { gw: 'teacher', zone: 'planwell', type: 'Deadline', icon: '🗓️', time: 'Dec 12', title: 'Spring inserts before January', desc: 'Planwell: order by midnight to have them for the first day back.' },
+  { gw: 'teacher', type: 'Event', icon: '☕', time: 'Dec 20', title: 'The Staffroom: Sunday night check-in', desc: 'An online cuppa before the week starts. Bring your planning, or don’t.' },
+  { gw: 'teacher', type: 'Event', icon: '🔬', time: 'Dec 19', title: 'Science show tour, Cambridge', desc: 'Science Show Workshops: open show for teachers thinking of booking a STEM day.' },
+  { gw: 'teacher', zone: 'story-corner', type: 'Event', icon: '📚', time: 'Dec 23', title: 'Christmas reading list launch', desc: 'Story Corner Books: the teacher panel’s twenty best books of the year. Online.' },
+  { gw: 'teacher', type: 'Event', icon: '🎒', time: 'Jan 7', title: 'Bristol primary resource swap', desc: 'Primary Teachers, Bristol: bring what you don’t need, take what you do.' },
+  { gw: 'teacher', zone: 'inkwell-co', type: 'Deadline', icon: '✏️', time: 'Jan 8', title: 'Spring term orders: first-week delivery', desc: 'Inkwell & Co: school orders placed by midnight arrive in the first week of term.' },
+  { gw: 'teacher', zone: 'planwell', type: 'Deadline', icon: '🗓️', time: 'Jan 2', title: 'Spring inserts for the first day back', desc: 'Planwell: order by midnight to have them for the first day back.' },
   { gw: 'teacher', type: 'Event', icon: '🧭', time: 'Jan 8', title: 'Behaviour CPD day, Leeds', desc: 'Dan Morley: calm, consistent routines for the new term. Open to all schools.' }
 ]);
 })();

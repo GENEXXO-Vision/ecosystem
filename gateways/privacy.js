@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'plans', label: 'Plans', icon: '🧹' }, { key: 'once', label: 'One-off', icon: '🔍' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'This month we removed 41,000 addresses from people-search sites. Your street, your business. <b>Unlisted Monthly</b>.', img: U('1483478550801-ceba5fe50e8e', 800, 440), eng: '♡ 7.8K · 💬 560', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Where is your address online? A live demo', when: 'Dec 2 · 19:00', desc: 'How people-search sites work, and how to opt out yourself.', registered: 1640, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Where is your address online? A live demo', when: 'Dec 23 · 19:00', desc: 'How people-search sites work, and how to opt out yourself.', registered: 1640, capacity: 4000 } ],
     about: { founded: 'Manchester · 2019', story: 'Started after a friend was found by someone she’d moved away from. Now we help anyone keep their address private.', milestones: [['2019', 'Founded'], ['2023', 'Household plans'], ['2026', 'Brand Zone on PrivacyXX']], values: ['Safety first', 'Honest reports', 'Cancel any time'] } }),
 
   'coverlet': brand({ key: 'coverlet', name: 'Coverlet', color: '#B45309', gradient: AMBER, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'covers', label: 'Webcam covers', icon: '📷' }, { key: 'screens', label: 'Privacy screens', icon: '🖥️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Lid open, camera closed. The <b>Coverlet Slide</b>, three for £6.', img: U('1562813733-b31f71025d54', 800, 440), eng: '♡ 4.2K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Stocking filler week: covers half price', when: 'Dec 7 · All week', desc: 'Coverlet Slide packs at half price, wrapped for Christmas.', registered: 2380, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Stocking filler week: covers half price', when: 'Dec 21 · All week', desc: 'Coverlet Slide packs at half price, wrapped for Christmas.', registered: 2380, capacity: 6000 } ],
     about: { founded: 'Bristol · 2017', story: 'A designer who taped over her laptop camera and thought there must be a neater way.', milestones: [['2017', 'The first slide'], ['2021', 'Privacy screens'], ['2026', 'Brand Zone on PrivacyXX']], values: ['Small and neat', 'Made to last', 'Plastic-free packaging'] } }),
 
   'hushline': brand({ key: 'hushline', name: 'Hushline', color: '#6D28D9', gradient: VIOLET, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'mail', label: 'Personal', icon: '✉️' }, { key: 'work', label: 'Business', icon: '🏢' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'One address for the gym, one for the shops, one for friends. <b>Hushline Aliases</b> show you exactly who passed your email on.', img: U('1512428559087-560fa5ceab42', 800, 440), eng: '♡ 5.2K · 💬 310', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Ask for your data: a live walkthrough', when: 'Dec 10 · 18:30', desc: 'Write a subject access request together, step by step.', registered: 1120, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Ask for your data: a live walkthrough', when: 'Jan 7 · 18:30', desc: 'Write a subject access request together, step by step.', registered: 1120, capacity: 3000 } ],
     about: { founded: 'Cambridge · 2018', story: 'A small team who believe email should work for you, not for advertisers.', milestones: [['2018', 'Hushline Mail'], ['2022', 'Aliases'], ['2026', 'Brand Zone on PrivacyXX']], values: ['No adverts, ever', 'Encrypted by default', 'Paid for by members'] } }),
 
   'clearpath-privacy': { key: 'clearpath-privacy', kind: 'business', gw: 'privacy', name: 'Clearpath Privacy', color: '#15803D', gradient: GREEN, img: U('1614064642639-e398cf05badb', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('privacy', [
   { gw: 'privacy', zone: 'quietkey', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Quietkey Live · a family privacy check-up', desc: 'A real family sorts passwords, phones and old accounts in an hour.' },
-  { gw: 'privacy', zone: 'unlisted', type: 'Event', icon: '🧹', time: 'Dec 2', title: 'Where is your address online? A live demo', desc: 'How people-search sites work, and how to opt out.' },
-  { gw: 'privacy', type: 'Event', icon: '📱', time: 'Nov 30', title: 'Live: twenty-minute privacy check-up', desc: 'Privacy for Everyone members do it together.' },
-  { gw: 'privacy', zone: 'coverlet', type: 'Sale', icon: '📷', time: 'Dec 7', title: 'Stocking filler week: covers half price', desc: 'Coverlet Slide packs at half price.' },
-  { gw: 'privacy', type: 'Event', icon: '☕', time: 'Dec 5', title: 'Leeds Digital Safety Café: shopping safely', desc: 'Bring your phone and have a brew in Leeds.' },
-  { gw: 'privacy', zone: 'hushline', type: 'Event', icon: '✉️', time: 'Dec 10', title: 'Ask for your data: a live walkthrough', desc: 'Write a subject access request together.' },
-  { gw: 'privacy', type: 'Event', icon: '🙋', time: 'Dec 7', title: 'Ask us anything: scams and fake texts', desc: 'How to check a message before you tap.' },
-  { gw: 'privacy', type: 'Event', icon: '🏢', time: 'Dec 14', title: 'Small business privacy clinic with Sophie Hart', desc: 'Bring your forms and questions.' }
+  { gw: 'privacy', zone: 'unlisted', type: 'Event', icon: '🧹', time: 'Dec 23', title: 'Where is your address online? A live demo', desc: 'How people-search sites work, and how to opt out.' },
+  { gw: 'privacy', type: 'Event', icon: '📱', time: 'Dec 21', title: 'Live: twenty-minute privacy check-up', desc: 'Privacy for Everyone members do it together.' },
+  { gw: 'privacy', zone: 'coverlet', type: 'Sale', icon: '📷', time: 'Dec 21', title: 'Stocking filler week: covers half price', desc: 'Coverlet Slide packs at half price.' },
+  { gw: 'privacy', type: 'Event', icon: '☕', time: 'Jan 2', title: 'Leeds Digital Safety Café: shopping safely', desc: 'Bring your phone and have a brew in Leeds.' },
+  { gw: 'privacy', zone: 'hushline', type: 'Event', icon: '✉️', time: 'Jan 7', title: 'Ask for your data: a live walkthrough', desc: 'Write a subject access request together.' },
+  { gw: 'privacy', type: 'Event', icon: '🙋', time: 'Dec 28', title: 'Ask us anything: scams and fake texts', desc: 'How to check a message before you tap.' },
+  { gw: 'privacy', type: 'Event', icon: '🏢', time: 'Jan 4', title: 'Small business privacy clinic with Sophie Hart', desc: 'Bring your forms and questions.' }
 ]);
 })();
 /* ═════════ /PRIVACYXX ═════════ */

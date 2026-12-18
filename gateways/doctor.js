@@ -123,7 +123,7 @@ GATEWAYS.doctor = {
       text: 'The <b>Wipe-Clean Ward Case</b> fits every common tablet and survives the cleaning wipes your ward uses. Drop-tested to 1.5 metres.',
       img: U('1758691463203-cce9d415b2b5', 800, 600), eng: '♡ 2.9K · 💬 210 · ↗ 190' },
     { av: 'PN', avBg: INDIGO, author: 'Dr Priya Nair Exam Tutoring', sub: 'Exams & Training · 6h ago', badge: 'PRO ZONE',
-      text: 'Spring sitting group starts 1 December: six doctors, four evenings, timed papers and honest feedback. Two places left.',
+      text: 'Spring sitting group starts 22 December: six doctors, four evenings, timed papers and honest feedback. Two places left.',
       img: U('1758691461990-03b49d969495', 800, 600), eng: '♡ 2.2K · 💬 154 · ↗ 210' }
   ],
   prompts: ['Find me an MRCP Part 1 study group in London', 'How do I plan sleep around a run of four nights?', 'Which specialties suit someone who loves procedures?', 'Book a suturing workshop near Birmingham'],
@@ -150,7 +150,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Behind the seams · Yesterday', text: 'Every scrub set is wear-tested by a doctor or nurse for a full run of nights before it goes on sale.', img: U('1624727828489-a1e03b79bba8', 800, 440), eng: '♡ 4.2K · 💬 290' },
       { type: 'community', who: 'Sam T.', whoBg: INDIGO, sub: 'Community · 1d', text: 'Starting placements in January. Which set should I get as a student?', eng: '♡ 188 · 💬 46', reply: 'Welcome, Sam! The Long Day Scrub Set is the one most students start with, and our student discount takes 20% off with your university email. Add a Personalised Theatre Cap for theatre placements. 🩺' }
     ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Scrubs fitting pop-up', when: 'Dec 3 · Manchester', desc: 'Try every cut and size, get your name embroidered while you wait.', registered: 620, capacity: 900 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Scrubs fitting pop-up', when: 'Jan 7 · Manchester', desc: 'Try every cut and size, get your name embroidered while you wait.', registered: 620, capacity: 900 } ],
     about: { founded: 'Leeds · 2016', story: 'Started by an A&E nurse and a pattern-cutter who were tired of scrubs that fell apart by spring. We joined GENEXXO as DoctorXX’s Founding Partner because this is where the people who wear our scrubs gather.', milestones: [['2016', 'The first Long Day set, sewn in Leeds'], ['2022', 'Wear-tested by 1,000 clinicians'], ['2026', 'Founding Partner on DoctorXX']], values: ['Wear-tested on real shifts', 'Made to last', 'Repair before replace'] } }),
 
   'auscult': brand({ key: 'auscult', name: 'Auscult', color: '#E05A5A', gradient: CORAL, tier: 'Brand Zone',
@@ -166,7 +166,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'stethoscopes', label: 'Stethoscopes', icon: '🩺' }, { key: 'parts', label: 'Parts', icon: '🔩' }, { key: 'service', label: 'Engraving & service', icon: '✍️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'The <b>Auscult Classic</b>, engraved for the class of 2027.', img: U('1505751172876-fa1923c5c528', 800, 440), eng: '♡ 5.1K · 💬 402', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'MASTERCLASS', title: 'Heart sounds masterclass', when: 'Dec 4 · Online', desc: 'A cardiologist talks through murmurs with recorded heart sounds. Free.', registered: 2140, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'MASTERCLASS', title: 'Heart sounds masterclass', when: 'Jan 8 · Online', desc: 'A cardiologist talks through murmurs with recorded heart sounds. Free.', registered: 2140, capacity: 5000 } ],
     about: { founded: 'Sheffield · 2009', story: 'An engineer and a cardiologist who thought a good stethoscope should last a career. Every Auscult is serviced for life.', milestones: [['2009', 'The first Classic'], ['2019', 'The Cardio launches'], ['2026', 'Brand Zone on DoctorXX']], values: ['Built for a career', 'Serviced for life', 'Recycled packaging'] } }),
 
   'ward-round-press': brand({ key: 'ward-round-press', name: 'Ward Round Press', color: '#6C5CE7', gradient: INDIGO, tier: 'Brand Zone',
@@ -181,7 +181,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'qbank', label: 'Question banks', icon: '📝' }, { key: 'books', label: 'Books & cards', icon: '📕' }, { key: 'courses', label: 'Courses', icon: '🎤' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Spring sitting? Our <b>MRCP Part 1 Question Bank</b> has a 12-week plan that fits around nights.', img: U('1759852692971-a2abc6799cbd', 800, 440), eng: '♡ 3.6K · 💬 280', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Spring exam bundle early-bird', when: 'Dec 10 · 23:59', desc: 'Early-bird pricing on the spring bundle ends at midnight on 10 December.', registered: 3180, capacity: 8000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Spring exam bundle early-bird', when: 'Jan 7 · 23:59', desc: 'Early-bird pricing on the spring bundle ends at midnight on 7 January.', registered: 3180, capacity: 8000 } ],
     about: { founded: 'Edinburgh · 2011', story: 'Two registrars who wrote revision notes for their friends, and kept going. Every question is written and checked by practising doctors.', milestones: [['2011', 'The first finals question bank'], ['2018', 'The Pocket Ward Handbook'], ['2026', 'Brand Zone on DoctorXX']], values: ['Written by doctors', 'Explanations first', 'Fair prices for students'] } }),
 
   'bleepwise': brand({ key: 'bleepwise', name: 'Bleepwise', color: '#4F7A8C', gradient: SLATE, tier: 'Brand Zone',
@@ -196,7 +196,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'cases', label: 'Cases', icon: '📱' }, { key: 'pocket', label: 'Pocket kit', icon: '🔦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'The <b>Wipe-Clean Ward Case</b>: drop-tested, wipe-tested, ward-tested.', img: U('1576091160550-2173dba999ef', 800, 440), eng: '♡ 2.9K · 💬 210', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for delivery before Christmas.', registered: 840, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 840, capacity: 3000 } ],
     about: { founded: 'Bristol · 2019', story: 'A junior doctor and a product designer who got fed up with cracked phones and lost penlights. Everything we make is wipe-clean.', milestones: [['2019', 'The first Pocket Penlight'], ['2024', 'The Wipe-Clean Ward Case'], ['2026', 'Brand Zone on DoctorXX']], values: ['Wipe-clean everything', 'Tested on the ward', 'Fair repairs'] } }),
 
   'meridian-medical-supplies': { key: 'meridian-medical-supplies', kind: 'business', gw: 'doctor', name: 'Meridian Medical Supplies', color: '#19B3A6', gradient: TEAL, img: U('1551601651-2a8555f1a136', 900, 500),
@@ -225,13 +225,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('doctor', [
   { gw: 'doctor', zone: 'ward-round-press', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Ward Round Press Live · Exam Q&A', desc: 'Two consultants work through ten membership-exam questions live and take yours in the chat.' },
-  { gw: 'doctor', type: 'Event', icon: '🌙', time: 'Nov 28', title: 'Night Shift Club midnight check-in', desc: 'A quiet online catch-up for anyone on nights. Bring a cup of tea.' },
-  { gw: 'doctor', zone: 'auscult', type: 'Event', icon: '❤️', time: 'Dec 4', title: 'Heart sounds masterclass', desc: 'Auscult: a cardiologist talks through murmurs with recorded heart sounds. Online and free.' },
-  { gw: 'doctor', zone: 'ward-weave', type: 'Event', icon: '🩺', time: 'Dec 3', title: 'Scrubs fitting pop-up, Manchester', desc: 'Ward & Weave: try every cut and size, embroidery while you wait.' },
-  { gw: 'doctor', type: 'Event', icon: '🎄', time: 'Dec 5', title: 'Med Students Manchester winter social', desc: 'The end-of-term social in the Northern Quarter. Exams permitting.' },
-  { gw: 'doctor', zone: 'ward-round-press', type: 'Deadline', icon: '📝', time: 'Dec 10', title: 'Spring exam bundle early-bird ends', desc: 'Ward Round Press: early-bird pricing ends at midnight.' },
-  { gw: 'doctor', type: 'Event', icon: '🪡', time: 'Dec 12', title: 'Suturing workshop, Birmingham', desc: 'Mr Kwame Mensah: three hours of knots and sutures on simulation skin. Four places left.' },
-  { gw: 'doctor', zone: 'bleepwise', type: 'Deadline', icon: '📱', time: 'Dec 18', title: 'Last order for Christmas delivery', desc: 'Bleepwise: order by midnight for delivery before Christmas.' }
+  { gw: 'doctor', type: 'Event', icon: '🌙', time: 'Dec 19', title: 'Night Shift Club midnight check-in', desc: 'A quiet online catch-up for anyone on nights. Bring a cup of tea.' },
+  { gw: 'doctor', zone: 'auscult', type: 'Event', icon: '❤️', time: 'Jan 8', title: 'Heart sounds masterclass', desc: 'Auscult: a cardiologist talks through murmurs with recorded heart sounds. Online and free.' },
+  { gw: 'doctor', zone: 'ward-weave', type: 'Event', icon: '🩺', time: 'Jan 7', title: 'Scrubs fitting pop-up, Manchester', desc: 'Ward & Weave: try every cut and size, embroidery while you wait.' },
+  { gw: 'doctor', type: 'Event', icon: '🎄', time: 'Jan 2', title: 'Med Students Manchester winter social', desc: 'The end-of-term social in the Northern Quarter. Exams permitting.' },
+  { gw: 'doctor', zone: 'ward-round-press', type: 'Deadline', icon: '📝', time: 'Jan 7', title: 'Spring exam bundle early-bird ends', desc: 'Ward Round Press: early-bird pricing ends at midnight.' },
+  { gw: 'doctor', type: 'Event', icon: '🪡', time: 'Jan 2', title: 'Suturing workshop, Birmingham', desc: 'Mr Kwame Mensah: three hours of knots and sutures on simulation skin. Four places left.' },
+  { gw: 'doctor', zone: 'bleepwise', type: 'Deadline', icon: '📱', time: 'Dec 21', title: 'Last order for Christmas delivery', desc: 'Bleepwise: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /DOCTORXX ═════════ */

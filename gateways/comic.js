@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'kits', label: 'Kits', icon: '🖋️' }, { key: 'paper', label: 'Paper', icon: '📄' }, { key: 'pens', label: 'Pens', icon: '🖌️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Pencils first, ink later: our <b>Comic Page Pad</b> has blue lines that disappear on scanning.', img: U('1530103540420-3f5fce164e66', 800, 440), eng: '♡ 6.6K · 💬 480', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a quarter off kits', when: 'Dec 4 · All day', desc: 'A quarter off every kit, for one day.', registered: 2860, capacity: 7000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a quarter off kits', when: 'Dec 26 · All day', desc: 'A quarter off every kit, for one day.', registered: 2860, capacity: 7000 } ],
     about: { founded: 'Sheffield · 2015', story: 'An inker who couldn’t find blue-line pads in Britain and started printing her own.', milestones: [['2015', 'The first page pad'], ['2022', 'The Inker’s Kit'], ['2026', 'Brand Zone on ComicXX']], values: ['Made for comics', 'Refillable where possible', 'Tested by working artists'] } }),
 
   'halftone-comics': brand({ key: 'halftone-comics', name: 'Halftone Comics', color: '#C9851A', gradient: SUNNY, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'membership', label: 'Pull list', icon: '🗂️' }, { key: 'bundles', label: 'Bundles & gifts', icon: '🎁' }, { key: 'supplies', label: 'Supplies', icon: '🛡️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'The window at our Leeds shop, drawn by the Leeds Comics Collective.', img: U('1788808912956-c4b04b764a61', 800, 440), eng: '♡ 4.8K · 💬 360', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Late-night Christmas shopping', when: 'Dec 10 · 18:00', desc: 'Open till 10pm with mince pies and a signing table.', registered: 420, capacity: 600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Late-night Christmas shopping', when: 'Dec 24 · 18:00', desc: 'Open till 10pm with mince pies and a signing table.', registered: 420, capacity: 600 } ],
     about: { founded: 'Leeds · 1994', story: 'A comic shop in Leeds for thirty years, now with a second in York and a busy online store.', milestones: [['1994', 'The Leeds shop opens'], ['2016', 'The York shop'], ['2026', 'Brand Zone on ComicXX']], values: ['Everyone welcome', 'Staff who read everything', 'Local creators on the front table'] } }),
 
   'panelvault': brand({ key: 'panelvault', name: 'Panelvault', color: '#7C3AED', gradient: 'linear-gradient(135deg,#A78BFA,#5B21B6)', tier: 'Brand Zone',
@@ -202,7 +202,7 @@ Object.assign(ZONES, {
     specs: { moq: '50 copies', lead: '5 to 10 working days', regions: 'UK', certs: ['FSC paper', 'Soy-based inks', 'Living Wage employer'] },
     supplies: [ { kind: 'brand', key: 'panel-gutter', what: 'Signed bookplates and launch prints' } ],
     cases: [ { title: 'A collective’s Christmas zines', text: 'Eight zines in one shared riso run, at a third of the cost each.' } ],
-    feed: [ { sub: 'Studio · 3d', text: 'New colour in: fluorescent pink. It glows.' }, { sub: 'Notice · 1w', text: 'Christmas: last artwork by 12 December.' } ],
+    feed: [ { sub: 'Studio · 3d', text: 'New colour in: fluorescent pink. It glows.' }, { sub: 'Notice · 1w', text: 'Christmas: last artwork by 19 December.' } ],
     contact: { person: 'Mhairi Ross, Print jobs', response: 'Replies within 24 hours' } },
 
   'bubble-font-foundry': { key: 'bubble-font-foundry', kind: 'business', gw: 'comic', name: 'Bubble Font Foundry', color: '#2453C9', gradient: INK, img: U('1498075702571-ecb018f3752d', 900, 500),
@@ -220,12 +220,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('comic', [
   { gw: 'comic', zone: 'panel-gutter', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Panel & Gutter Live · Draw-along with the artist', desc: 'A page of The Lighthouse Keeper’s Daughter painted live, with your questions answered.' },
-  { gw: 'comic', type: 'Event', icon: '✏️', time: 'Dec 2', title: 'Live draw-along', desc: 'Panel Talk: one prompt, one hour, everyone draws.' },
-  { gw: 'comic', type: 'Event', icon: '🍺', time: 'Dec 3', title: 'Drink and draw, Leeds', desc: 'Leeds Comics Collective: bring a sketchbook, any level.' },
-  { gw: 'comic', zone: 'nib-brush', type: 'Sale', icon: '🖋️', time: 'Dec 4', title: 'Nib & Brush Christmas sale', desc: 'A quarter off every kit, for one day.' },
-  { gw: 'comic', type: 'Event', icon: '📮', time: 'Dec 3', title: 'December zine swap: posting day', desc: 'Panel Talk: post your zine to your swap partner.' },
-  { gw: 'comic', type: 'Event', icon: '🎄', time: 'Dec 5', title: 'Small-press Christmas fair, Leeds', desc: 'Zines, comics and prints from northern makers in Chapel Allerton.' },
-  { gw: 'comic', zone: 'halftone-comics', type: 'Event', icon: '🌙', time: 'Dec 10', title: 'Late-night Christmas shopping, Halftone Comics', desc: 'Open till 10pm in Leeds, with mince pies and a signing table.' },
+  { gw: 'comic', type: 'Event', icon: '✏️', time: 'Dec 23', title: 'Live draw-along', desc: 'Panel Talk: one prompt, one hour, everyone draws.' },
+  { gw: 'comic', type: 'Event', icon: '🍺', time: 'Jan 7', title: 'Drink and draw, Leeds', desc: 'Leeds Comics Collective: bring a sketchbook, any level.' },
+  { gw: 'comic', zone: 'nib-brush', type: 'Sale', icon: '🖋️', time: 'Dec 26', title: 'Nib & Brush Boxing Day sale', desc: 'A quarter off every kit, for one day.' },
+  { gw: 'comic', type: 'Event', icon: '📮', time: 'Jan 7', title: 'December zine swap: posting day', desc: 'Panel Talk: post your zine to your swap partner.' },
+  { gw: 'comic', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Small-press Christmas fair, Leeds', desc: 'Zines, comics and prints from northern makers in Chapel Allerton.' },
+  { gw: 'comic', zone: 'halftone-comics', type: 'Event', icon: '🌙', time: 'Dec 24', title: 'Late-night Christmas shopping, Halftone Comics', desc: 'Open till 10pm in Leeds, with mince pies and a signing table.' },
   { gw: 'comic', zone: 'panelvault', type: 'Deadline', icon: '🎁', time: 'Dec 23', title: 'Last day for gift subscriptions', desc: 'Panelvault: buy by midnight, delivered by email on Christmas morning.' }
 ]);
 })();

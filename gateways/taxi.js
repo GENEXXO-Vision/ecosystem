@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'courses', label: 'Courses', icon: '🗺️' }, { key: 'appearances', label: 'Appearances', icon: '🎓' }, { key: 'books', label: 'Maps', icon: '📘' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Study by day, point by night. The <b>Starter Course</b> begins in January.', img: U('1516733968668-dbdce39c4651', 800, 440), eng: '♡ 6.4K · 💬 520', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Knowledge open evening', when: 'Dec 2 · 19:00', desc: 'What the Knowledge involves, how long it takes and how to start.', registered: 420, capacity: 900 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Knowledge open evening', when: 'Dec 23 · 19:00', desc: 'What the Knowledge involves, how long it takes and how to start.', registered: 420, capacity: 900 } ],
     about: { founded: 'London · 1998', story: 'A Knowledge school above a café, run by cabbies who remember every appearance they ever sat.', milestones: [['1998', 'The first students'], ['2015', '1,000 badges'], ['2026', 'Brand Zone on TaxiXX']], values: ['Taught by cabbies', 'Honest about the time it takes', 'Students help students'] } }),
 
   'ranklight': brand({ key: 'ranklight', name: 'Ranklight', color: '#2DD4BF', gradient: TEAL, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'payments', label: 'Payments', icon: '💳' }, { key: 'meters', label: 'Meters', icon: '🧮' }, { key: 'lights', label: 'Lights', icon: '💡' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Light on, ready for the next fare. The <b>Tap</b> reader takes every card.', img: U('1638366174129-e83938733381', 800, 440), eng: '♡ 4.2K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: card reader half price', when: 'Dec 4 · All day', desc: 'The Tap reader at half price, one day only.', registered: 1240, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: card reader half price', when: 'Dec 26 · All day', desc: 'The Tap reader at half price, one day only.', registered: 1240, capacity: 4000 } ],
     about: { founded: 'Coventry · 2008', story: 'Engineers who started out repairing taxi meters and now make the kit inside thousands of cabs.', milestones: [['2008', 'The first meter repair'], ['2017', 'The Tap reader'], ['2026', 'Brand Zone on TaxiXX']], values: ['Payouts the next morning', 'Made to be repaired', 'Fair fees'] } }),
 
   'steadyseat': brand({ key: 'steadyseat', name: 'Steadyseat Cab Comfort', color: '#A1A1AA', gradient: NIGHT, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'comfort', label: 'Comfort', icon: '🪑' }, { key: 'mounts', label: 'Mounts', icon: '📱' }, { key: 'kit', label: 'Kit', icon: '☕' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Map up, phone steady, eyes on the road: the <b>Magnetic Phone Mount</b>.', img: U('1600320254374-ce2d293c324e', 800, 440), eng: '♡ 2.8K · 💬 160', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 25% off comfort', when: 'Dec 4 · All day', desc: 'A quarter off back supports and seat covers.', registered: 620, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 25% off comfort', when: 'Dec 26 · All day', desc: 'A quarter off back supports and seat covers.', registered: 620, capacity: 2000 } ],
     about: { founded: 'Leicester · 2015', story: 'A physio married to a cabbie, tired of hearing about his back.', milestones: [['2015', 'The first back support'], ['2022', 'Phone mounts'], ['2026', 'Brand Zone on TaxiXX']], values: ['Made for ten-hour shifts', 'Tested by drivers', 'Two-year guarantee'] } }),
 
   'citywide-cab-insurance': { key: 'citywide-cab-insurance', kind: 'business', gw: 'taxi', name: 'Citywide Cab Insurance', color: '#FACC15', gradient: ROOF, img: U('1582820795651-f358eebe4406', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('taxi', [
   { gw: 'taxi', zone: 'kerbside-cabs', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Kerbside Live · a night shift across London', desc: 'Ride along with a cabbie: the Knowledge in action, every street from memory.' },
-  { gw: 'taxi', zone: 'ranklight', type: 'Sale', icon: '💳', time: 'Dec 4', title: 'Ranklight Christmas sale', desc: 'The Tap card reader at half price, one day only.' },
-  { gw: 'taxi', zone: 'steadyseat', type: 'Sale', icon: '🪑', time: 'Dec 4', title: 'Steadyseat Christmas sale', desc: '25% off back supports and seat covers.' },
-  { gw: 'taxi', type: 'Event', icon: '⚡', time: 'Dec 4', title: 'Going electric: ask a driver', desc: 'Cabbies’ Corner: drivers a year into electric cabs answer questions.' },
-  { gw: 'taxi', type: 'Event', icon: '🍳', time: 'Nov 29', title: 'Drivers’ breakfast, Liverpool', desc: 'Liverpool Cab Drivers meet for their monthly breakfast.' },
-  { gw: 'taxi', zone: 'bluebook-knowledge', type: 'Event', icon: '🗺️', time: 'Dec 2', title: 'Knowledge open evening', desc: 'Bluebook explains what the Knowledge involves and how to start.' },
-  { gw: 'taxi', type: 'Event', icon: '🎄', time: 'Dec 9', title: 'Christmas lights night, Liverpool', desc: 'Liverpool Cab Drivers plan the ranks for the busiest night.' },
-  { gw: 'taxi', type: 'Event', icon: '🌙', time: 'Dec 11', title: 'Party season night-shift meet-up', desc: 'Cabbies’ Corner meets online at half eleven.' }
+  { gw: 'taxi', zone: 'ranklight', type: 'Sale', icon: '💳', time: 'Dec 26', title: 'Ranklight Boxing Day sale', desc: 'The Tap card reader at half price, one day only.' },
+  { gw: 'taxi', zone: 'steadyseat', type: 'Sale', icon: '🪑', time: 'Dec 26', title: 'Steadyseat Boxing Day sale', desc: '25% off back supports and seat covers.' },
+  { gw: 'taxi', type: 'Event', icon: '⚡', time: 'Jan 8', title: 'Going electric: ask a driver', desc: 'Cabbies’ Corner: drivers a year into electric cabs answer questions.' },
+  { gw: 'taxi', type: 'Event', icon: '🍳', time: 'Dec 20', title: 'Drivers’ breakfast, Liverpool', desc: 'Liverpool Cab Drivers meet for their monthly breakfast.' },
+  { gw: 'taxi', zone: 'bluebook-knowledge', type: 'Event', icon: '🗺️', time: 'Dec 23', title: 'Knowledge open evening', desc: 'Bluebook explains what the Knowledge involves and how to start.' },
+  { gw: 'taxi', type: 'Event', icon: '🎄', time: 'Dec 23', title: 'Christmas lights night, Liverpool', desc: 'Liverpool Cab Drivers plan the ranks for the busiest night.' },
+  { gw: 'taxi', type: 'Event', icon: '🌙', time: 'Jan 8', title: 'Party season night-shift meet-up', desc: 'Cabbies’ Corner meets online at half eleven.' }
 ]);
 })();
 /* ═════════ /TAXIXX ═════════ */

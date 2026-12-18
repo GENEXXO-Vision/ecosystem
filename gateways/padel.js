@@ -120,10 +120,10 @@ GATEWAYS.padel = {
       text: 'Winter sun padel weeks in Marbella: 20 degrees, blue skies and a coach on every court. Two spaces left in the January group.',
       img: U('1646649851780-d9701b7c3c04', 800, 600), eng: '♡ 2.9K · 💬 205 · ↗ 188' },
     { av: 'GH', avBg: TEAL, author: 'The Glasshouse Padel Clubs', sub: 'Brand Zone · 4h ago', badge: 'BRAND ZONE',
-      text: 'Our <b>Leeds</b> club opens on 6 December: eight panoramic indoor courts, a café and a coached session for every new member.',
+      text: 'Our <b>Leeds</b> club opens on 27 December: eight panoramic indoor courts, a café and a coached session for every new member.',
       img: U('1767128890954-20ce481be8f0', 800, 600), eng: '♡ 4.4K · 💬 380 · ↗ 520' },
     { av: 'LM', avBg: 'linear-gradient(135deg,#2F8CFF,#123A7A)', author: 'Liga Amateur Madrid', sub: 'Pro Tour · 6h ago', badge: 'COMMUNITY',
-      text: 'The Christmas tournament draw is out: 128 pairs, five divisions, finals on Sunday 13 December. ¡Suerte a todos!',
+      text: 'The Christmas tournament draw is out: 128 pairs, five divisions, finals on Sunday 20 December. ¡Suerte a todos!',
       img: U('1646651105426-e8c8ee9badde', 800, 600), eng: '♡ 2.4K · 💬 196 · ↗ 140' }
   ],
   prompts: ['Find me a 3.0–3.5 game near Manchester this week', 'Best padel racket for a tennis player switching over', 'Plan a padel holiday in Spain in February', 'How do I stop getting padel elbow?'],
@@ -151,7 +151,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Testing · Yesterday', text: 'Every new Solera face is tested by club players in Valencia before it goes into production.', img: U('1646649853703-7645147474ba', 800, 440), eng: '♡ 5.0K · 💬 312' },
       { type: 'community', who: 'Ed T.', whoBg: LIME, sub: 'Community · 1d', text: 'I’m switching from tennis. Round, teardrop or diamond?', eng: '♡ 198 · 💬 74', reply: 'Welcome to padel, Ed! Start with a round racket like the Redonda Control: the big sweet spot forgives tennis timing. Move to a teardrop when you start attacking more. 🎾' }
     ],
-    events: [ { zoneEvent: true, tag: 'DEMO DAY', title: 'Try the whole range', when: 'Dec 5 · The Glasshouse, Canary Wharf', desc: 'Every Solera racket on court to try, with Tom Hale running free mini-clinics.', registered: 210, capacity: 300 } ],
+    events: [ { zoneEvent: true, tag: 'DEMO DAY', title: 'Try the whole range', when: 'Jan 2 · The Glasshouse, Canary Wharf', desc: 'Every Solera racket on court to try, with Tom Hale running free mini-clinics.', registered: 210, capacity: 300 } ],
     about: { founded: 'Valencia, Spain · 2011', story: 'Two club players and an engineer who thought rackets should be tested by the people who play with them. Every Solera racket is designed and tested in Valencia. We joined GENEXXO as PadelXX’s Founding Partner because this is where padel players gather.', milestones: [['2011', 'First racket built in a Valencia workshop'], ['2019', 'The Redonda Control becomes our bestseller'], ['2026', 'Founding Partner on PadelXX']], values: ['Tested by players', 'Elbow-friendly by design', 'Old rackets to junior clubs'] } }),
 
   'pared-balls': brand({ key: 'pared-balls', name: 'Pared Balls', color: '#C2751A', gradient: SUN, tier: 'Brand Zone',
@@ -166,7 +166,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'balls', label: 'Balls', icon: '🎾' }, { key: 'subscription', label: 'Subscription', icon: '📦' }, { key: 'accessories', label: 'Accessories', icon: '🔋' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: '<b>Pared Fresh</b>: tour-grade balls every month, so you always open a new tube.', img: U('1646649853517-e2f75cde1908', 800, 440), eng: '♡ 3.6K · 💬 270', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'OFFER', title: 'Clubs: first Club Box half price', when: 'Until Nov 30', desc: 'Clubs and academies get their first 72-ball Club Box at half price.', registered: 140, capacity: 400 } ],
+    events: [ { zoneEvent: true, tag: 'OFFER', title: 'Clubs: first Club Box half price', when: 'Until Dec 21', desc: 'Clubs and academies get their first 72-ball Club Box at half price.', registered: 140, capacity: 400 } ],
     about: { founded: 'Barcelona, Spain · 2018', story: 'Pared means wall: the thing that makes padel, padel. We make one ball and make it well, and we take the old ones back.', milestones: [['2018', 'First Pared Tour tubes'], ['2022', 'Pared Fresh subscription launches'], ['2026', 'Brand Zone on PadelXX']], values: ['One ball, made well', 'Fresh every month', 'Every tube recycled'] } }),
 
   'lima-court-wear': brand({ key: 'lima-court-wear', name: 'Lima Court Wear', color: '#6E9A0C', gradient: LIME, tier: 'Brand Zone',
@@ -181,12 +181,12 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'shoes', label: 'Shoes', icon: '👟' }, { key: 'apparel', label: 'Apparel', icon: '👕' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'The <b>Espiga Court Shoe</b>: a herringbone sole made for padel turf.', img: U('1613870930431-a09c7139eb33', 800, 440), eng: '♡ 3.1K · 💬 240', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Shoe fitting night', when: 'Dec 4 · Manchester', desc: 'Try every Espiga on court with a gait check, at the Find-a-Fourth Thursday social.', registered: 72, capacity: 120 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Shoe fitting night', when: 'Jan 7 · Manchester', desc: 'Try every Espiga on court with a gait check, at the Find-a-Fourth Thursday social.', registered: 72, capacity: 120 } ],
     about: { founded: 'Lisbon, Portugal · 2016', story: 'A padel shoe company first. We started because tennis shoes do not grip sand-filled turf, and we still test every sole on real courts.', milestones: [['2016', 'The first Espiga sole'], ['2023', 'Apparel launches'], ['2026', 'Brand Zone on PadelXX']], values: ['Made for padel', 'Tested on court', 'Recycled materials'] } }),
 
   'glasshouse-padel': brand({ key: 'glasshouse-padel', name: 'The Glasshouse Padel Clubs', color: '#14B8A6', gradient: TEAL, tier: 'Brand Zone',
     tagline: 'Indoor padel, 6am to 11pm, all year', stats: { followers: '58.3K', content: '420', products: '10' },
-    ad: { badge: 'Opening', img: U('1767128890954-20ce481be8f0', 760, 760), hl: 'Leeds opens 6 December.', sub: 'Eight panoramic indoor courts, a café and a coached first session.', meta: 'Courts from £28' },
+    ad: { badge: 'Opening', img: U('1767128890954-20ce481be8f0', 760, 760), hl: 'Leeds opens 27 December.', sub: 'Eight panoramic indoor courts, a café and a coached first session.', meta: 'Courts from £28' },
     products: [
       { name: 'Court booking, peak (90 min)', price: '£48', tag: 'BOOK', emoji: '🏟️', rating: 4.8, reviews: 3820, cat: 'courts', special: true, desc: 'A panoramic indoor court for four, 5pm to 10pm weekdays and weekends.', features: ['Panoramic glass court', 'Racket hire available', 'Split payment between four'], review: { who: 'Kim L.', text: 'Book, split, play. Never easier.' } },
       { name: 'Court booking, off-peak (90 min)', price: '£28', emoji: '🌅', rating: 4.8, reviews: 2140, cat: 'courts', desc: 'Weekdays before 5pm.', features: ['Same courts, lower price', 'Split payment'], review: { who: 'Pete D.', text: 'Lunchtime padel is the best part of my week.' } },
@@ -195,9 +195,9 @@ Object.assign(ZONES, {
       { name: 'Friday Social Americano', price: '£15', emoji: '🍹', rating: 4.8, reviews: 740, cat: 'coaching', desc: 'Rotate partners every game, then drinks in the café.', features: ['16 players', 'All levels'], review: { who: 'Lola F.', text: 'Best way to meet new players.' } }
     ],
     shopCats: [ { key: 'courts', label: 'Courts', icon: '🏟️' }, { key: 'membership', label: 'Membership', icon: '🔑' }, { key: 'coaching', label: 'Courses & socials', icon: '🎓' } ],
-    feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Our <b>Leeds</b> club opens on 6 December: eight panoramic indoor courts.', img: U('1767128890954-20ce481be8f0', 800, 440), eng: '♡ 4.4K · 💬 380', product: 2 },
+    feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Our <b>Leeds</b> club opens on 27 December: eight panoramic indoor courts.', img: U('1767128890954-20ce481be8f0', 800, 440), eng: '♡ 4.4K · 💬 380', product: 2 },
             { type: 'post', sub: 'Club life · 2d', text: 'Friday Americano at Canary Wharf: 16 players, 7 rounds, one very loud café afterwards.', img: U('1767128890948-0e3f70016b8f', 800, 440), eng: '♡ 1.9K · 💬 133' } ],
-    events: [ { zoneEvent: true, tag: 'OPENING', title: 'Glasshouse Leeds opening day', when: 'Dec 6 · Leeds', desc: 'Free taster sessions every hour, exhibition match at 6pm.', registered: 520, capacity: 800 } ],
+    events: [ { zoneEvent: true, tag: 'OPENING', title: 'Glasshouse Leeds opening day', when: 'Dec 27 · Leeds', desc: 'Free taster sessions every hour, exhibition match at 6pm.', registered: 520, capacity: 800 } ],
     about: { founded: 'London · 2020', story: 'We opened our first four indoor courts in a Canary Wharf warehouse in 2020. Today the Glasshouse runs six clubs across the UK, all indoor, so the weather never cancels a game.', milestones: [['2020', 'Canary Wharf opens with four courts'], ['2024', 'Manchester and Bristol open'], ['2026', 'Brand Zone on PadelXX']], values: ['Indoor, all year', 'Every level welcome', 'Community first'] } }),
 
   'panorama-court-systems': { key: 'panorama-court-systems', kind: 'business', gw: 'padel', name: 'Panorama Court Systems', color: '#2F6FED', gradient: BLUE, img: U('1689942963385-f5bd03f3b270', 900, 500),
@@ -226,12 +226,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('padel', [
   { gw: 'padel', zone: 'glasshouse-padel', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Glasshouse Live · Canary Wharf Exhibition', desc: 'Exhibition doubles on Court 1 at The Glasshouse, Canary Wharf, with commentary from coach Tom Hale.' },
-  { gw: 'padel', zone: 'lima-court-wear', type: 'Event', icon: '👟', time: 'Dec 4', title: 'Shoe fitting night, Manchester', desc: 'Try every Lima Espiga on court with a gait check at the Find-a-Fourth social.' },
-  { gw: 'padel', zone: 'pared-balls', type: 'Offer', icon: '🎾', time: 'Nov 30', title: 'Club Box half price ends', desc: 'Clubs and academies: first 72-ball Pared Club Box at half price, until 30 November.' },
-  { gw: 'padel', type: 'Event', icon: '🏆', time: 'Dec 2', title: 'Manchester winter league launch', desc: 'Find-a-Fourth’s winter league starts. Five divisions, all levels.' },
-  { gw: 'padel', zone: 'solera-padel', type: 'Event', icon: '💎', time: 'Dec 5', title: 'Solera demo day, Canary Wharf', desc: 'Try the whole Solera range at The Glasshouse, with free mini-clinics from Tom Hale.' },
-  { gw: 'padel', zone: 'glasshouse-padel', type: 'Event', icon: '🏟️', time: 'Dec 6', title: 'Glasshouse Leeds opening day', desc: 'Eight new indoor courts. Free tasters every hour and an exhibition match at 6pm.' },
-  { gw: 'padel', type: 'Event', icon: '🎄', time: 'Dec 13', title: 'Liga Amateur Madrid Christmas finals', desc: '128 pairs, five divisions, finals day in Chamartín.' },
+  { gw: 'padel', zone: 'lima-court-wear', type: 'Event', icon: '👟', time: 'Jan 7', title: 'Shoe fitting night, Manchester', desc: 'Try every Lima Espiga on court with a gait check at the Find-a-Fourth social.' },
+  { gw: 'padel', zone: 'pared-balls', type: 'Offer', icon: '🎾', time: 'Dec 21', title: 'Club Box half price ends', desc: 'Clubs and academies: first 72-ball Pared Club Box at half price, until 21 December.' },
+  { gw: 'padel', type: 'Event', icon: '🏆', time: 'Dec 23', title: 'Manchester winter league launch', desc: 'Find-a-Fourth’s winter league starts. Five divisions, all levels.' },
+  { gw: 'padel', zone: 'solera-padel', type: 'Event', icon: '💎', time: 'Jan 2', title: 'Solera demo day, Canary Wharf', desc: 'Try the whole Solera range at The Glasshouse, with free mini-clinics from Tom Hale.' },
+  { gw: 'padel', zone: 'glasshouse-padel', type: 'Event', icon: '🏟️', time: 'Dec 27', title: 'Glasshouse Leeds opening day', desc: 'Eight new indoor courts. Free tasters every hour and an exhibition match at 6pm.' },
+  { gw: 'padel', type: 'Event', icon: '🎄', time: 'Dec 20', title: 'Liga Amateur Madrid Christmas finals', desc: '128 pairs, five divisions, finals day in Chamartín.' },
   { gw: 'padel', type: 'Event', icon: '☀️', time: 'Jan 11', title: 'Winter sun padel week, Marbella', desc: 'Carla Ruiz Padel Academy’s January week: five days, fifteen hours on court.' }
 ]);
 })();

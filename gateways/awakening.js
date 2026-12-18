@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'journals', label: 'Journals', icon: '📔' }, { key: 'pens', label: 'Pens & gifts', icon: '🖋️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'A chair by the window and the day written down. The <b>Inkwell Evening Journal</b>.', img: U('1772588627400-3cfb94322e5e', 800, 440), eng: '♡ 4.8K · 💬 290', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Write-along: closing the year on paper', when: 'Dec 4 · 19:30', desc: 'Forty quiet minutes of writing, together online.', registered: 1340, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Write-along: closing the year on paper', when: 'Jan 8 · 19:30', desc: 'Forty quiet minutes of writing, together online.', registered: 1340, capacity: 4000 } ],
     about: { founded: 'Bristol · 2016', story: 'A bookbinder and a poet making journals that invite you to slow down.', milestones: [['2016', 'The first journal'], ['2022', 'Evening Journal'], ['2026', 'Brand Zone on AwakeningXX']], values: ['Recycled paper', 'Made in Britain', 'Gentle questions'] } }),
 
   'hearthlight': brand({ key: 'hearthlight', name: 'Hearthlight', color: '#44403C', gradient: DUSK, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'candles', label: 'Candles', icon: '🕯️' }, { key: 'small', label: 'Tealights & gifts', icon: '✨' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Sunset, a slow breath, the day settling. Then home, and a <b>Fellside Candle</b> on the table.', img: U('1732107195798-4cb9db201131', 800, 440), eng: '♡ 3.8K · 💬 210', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Advent week: candles 20% off', when: 'Dec 1 · All week', desc: 'Advent and Fellside candles, 20% off.', registered: 1860, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Advent week: candles 20% off', when: 'Dec 22 · All week', desc: 'Advent and Fellside candles, 20% off.', registered: 1860, capacity: 5000 } ],
     about: { founded: 'Ulverston · 2014', story: 'A beekeeper’s daughter pouring candles in an old forge.', milestones: [['2014', 'The forge'], ['2020', 'Beekeeper partnership'], ['2026', 'Brand Zone on AwakeningXX']], values: ['Natural wax', 'Local beekeepers', 'Plastic-free'] } }),
 
   'wayfarer': brand({ key: 'wayfarer', name: 'Wayfarer', color: '#166534', gradient: MOSS, tier: 'Brand Zone',
@@ -219,11 +219,11 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('awakening', [
   { gw: 'awakening', zone: 'stillwater', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Stillwater Live · a sunrise sitting by Derwentwater', desc: 'Twenty quiet minutes on the shore, live.' },
-  { gw: 'awakening', type: 'Event', icon: '🧘', time: 'Nov 29', title: 'Live: a twenty-minute sit together', desc: 'Everyday Awakening sits together, online.' },
-  { gw: 'awakening', zone: 'hearthlight', type: 'Sale', icon: '🕯️', time: 'Dec 1', title: 'Advent week: candles 20% off', desc: 'Advent and Fellside candles.' },
-  { gw: 'awakening', zone: 'inkwell', type: 'Event', icon: '📔', time: 'Dec 4', title: 'Write-along: closing the year on paper', desc: 'Forty quiet minutes of writing together.' },
-  { gw: 'awakening', type: 'Event', icon: '🌲', time: 'Dec 6', title: 'York Quiet Walks: frost on the Ouse', desc: 'A slow walk, then tea, in York.' },
-  { gw: 'awakening', type: 'Event', icon: '✍️', time: 'Dec 8', title: 'Reflective writing evening with Maya Collins', desc: 'Gentle prompts, no reading aloud.' },
+  { gw: 'awakening', type: 'Event', icon: '🧘', time: 'Dec 20', title: 'Live: a twenty-minute sit together', desc: 'Everyday Awakening sits together, online.' },
+  { gw: 'awakening', zone: 'hearthlight', type: 'Sale', icon: '🕯️', time: 'Dec 22', title: 'Advent week: candles 20% off', desc: 'Advent and Fellside candles.' },
+  { gw: 'awakening', zone: 'inkwell', type: 'Event', icon: '📔', time: 'Jan 8', title: 'Write-along: closing the year on paper', desc: 'Forty quiet minutes of writing together.' },
+  { gw: 'awakening', type: 'Event', icon: '🌲', time: 'Dec 27', title: 'York Quiet Walks: frost on the Ouse', desc: 'A slow walk, then tea, in York.' },
+  { gw: 'awakening', type: 'Event', icon: '✍️', time: 'Dec 29', title: 'Reflective writing evening with Maya Collins', desc: 'Gentle prompts, no reading aloud.' },
   { gw: 'awakening', zone: 'wayfarer', type: 'Event', icon: '🌄', time: 'Dec 21', title: 'Solstice dawn walk', desc: 'Watch the sun rise on the shortest day.' },
   { gw: 'awakening', type: 'Event', icon: '🌙', time: 'Dec 21', title: 'Winter solstice: a quiet evening', desc: 'Everyday Awakening, online.' }
 ]);

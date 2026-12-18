@@ -140,7 +140,7 @@ Object.assign(ZONES, {
       { name: 'Heartwood Pro Maple', price: '$189', tag: 'FLAGSHIP', emoji: '🏏', rating: 4.9, reviews: 2860, cat: 'bats', special: true, desc: 'Our pro-grade maple: dense, hard, with a big barrel and a balanced feel.', features: ['Ink-dot tested maple', 'Hand-turned and hand-finished', '30 to 34 inches'], review: { who: 'Jay R.', text: 'Swung one in the cage and bought it on the spot. The sound is everything.' } },
       { name: 'Classic Ash 271', price: '$119', tag: 'BESTSELLER', emoji: '🪵', rating: 4.8, reviews: 1940, cat: 'bats', desc: 'Flexible northern white ash in our most popular turning, the 271.', features: ['Northern white ash', 'Light and whippy', 'Natural finish'], review: { who: 'Rita M.', text: 'Light enough for a rec-leaguer like me, still feels like a real bat.' } },
       { name: 'Youth Birch 28"', price: '$79', tag: 'YOUTH', emoji: '👦', rating: 4.8, reviews: 860, cat: 'bats', desc: 'A forgiving birch bat sized for young players moving to wood.', features: ['Birch, end-loaded light', '26 to 30 inches', 'Youth-league approved'], review: { who: 'Luis (coach)', text: 'Teaches kids to square the ball up. Our whole team has one now.' } },
-      { name: 'Personalised Engraved Bat', price: '$149', tag: 'PERSONALISED', emoji: '✍️', rating: 4.9, reviews: 1210, cat: 'personal', special: true, desc: 'Laser-engraved name, number and date on the barrel. A gift that hits.', features: ['Engraving up to 3 lines', 'Order by 10 December for Christmas', 'Display stand included'], review: { who: 'Hannah W.', text: 'Bought one for my dad’s 70th. He has not stopped showing people.' } },
+      { name: 'Personalised Engraved Bat', price: '$149', tag: 'PERSONALISED', emoji: '✍️', rating: 4.9, reviews: 1210, cat: 'personal', special: true, desc: 'Laser-engraved name, number and date on the barrel. A gift that hits.', features: ['Engraving up to 3 lines', 'Order by 24 December for Christmas', 'Display stand included'], review: { who: 'Hannah W.', text: 'Bought one for my dad’s 70th. He has not stopped showing people.' } },
       { name: 'Fungo 35"', price: '$95', emoji: '🎯', rating: 4.7, reviews: 520, cat: 'bats', desc: 'A long, light fungo for coaches who hit a thousand ground balls a week.', features: ['Ash, 35 inches', 'Thin handle, light barrel'], review: { who: 'Coach Dee', text: 'Saves my shoulder at every practice.' } },
       { name: 'Pine Tar & Grip Kit', price: '$24', emoji: '🧴', rating: 4.6, reviews: 740, cat: 'care', desc: 'Pine tar stick, grip spray and a cloth, in a tin that fits the bat bag.', features: ['Pine tar stick', 'Grip spray', 'Cleaning cloth'], review: { who: 'Ben K.', text: 'Exactly what I needed and nothing I didn’t.' } },
       { name: 'Bat Bone & Re-finish', price: '$35', tag: 'SERVICE', emoji: '🔧', rating: 4.9, reviews: 310, cat: 'care', special: true, desc: 'Send your bat back for boning, a fresh finish and a hardness check.', features: ['Barrel boned by hand', 'New finish', 'Back in 10 days'], review: { who: 'Sam T.', text: 'My gamer came back better than new.' } }
@@ -151,7 +151,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'In the shop · Yesterday', text: 'Every billet is ink-dot tested before it touches the lathe. About one in four does not make the cut.', img: U('1785437017448-46bfdee37f7d', 800, 440), eng: '♡ 6.2K · 💬 388' },
       { type: 'community', who: 'Jay R.', whoBg: RED, sub: 'Community · 1d', text: 'Maple or ash for a high-school hitter moving to wood?', eng: '♡ 241 · 💬 63', reply: 'Great question, Jay. Most young hitters start with ash or birch: more forgiving off the end. Move to the Heartwood maple once you square the ball up regularly. 🏏' }
     ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Open shop day: watch a bat being turned', when: 'Dec 5 · Williamsport, PA + livestream', desc: 'Watch a bat turned from a billet, then engrave your own at the shop.', registered: 640, capacity: 900 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Open shop day: watch a bat being turned', when: 'Jan 2 · Williamsport, PA + livestream', desc: 'Watch a bat turned from a billet, then engrave your own at the shop.', registered: 640, capacity: 900 } ],
     about: { founded: 'Williamsport, Pennsylvania · 1961', story: 'A family bat shop that started with one lathe in a barn. Three generations later we still split, dry and turn every billet ourselves. We joined GENEXXO as BaseballXX’s Founding Partner because this is where players who care about their bat come together.', milestones: [['1961', 'The first bat turned in a barn in Williamsport'], ['1994', 'Heartwood maple becomes our signature'], ['2026', 'Founding Partner on BaseballXX']], values: ['Hand-turned', 'Every billet tested', 'Repair, then replace'] } }),
 
   'rawhide-lace': brand({ key: 'rawhide-lace', name: 'Rawhide & Lace', color: '#B5562B', gradient: CLAY, tier: 'Brand Zone',
@@ -168,7 +168,7 @@ Object.assign(ZONES, {
     shopCats: [ { key: 'gloves', label: 'Gloves & mitts', icon: '🧤' }, { key: 'care', label: 'Care & relace', icon: '🪡' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Our <b>Game-Ready</b> service steams, shapes and pockets your glove by hand.', img: U('1620740528428-59fb523a484a', 800, 440), eng: '♡ 5.3K · 💬 466', product: 0 },
             { type: 'post', sub: 'Workshop · 2d', text: 'One glove, 18 feet of lace, about four hours of hands.', img: U('1749559995884-a3731177edf7', 800, 440), eng: '♡ 2.4K · 💬 140' } ],
-    events: [ { zoneEvent: true, tag: 'WORKSHOP', title: 'Relace your own glove', when: 'Dec 7 · Austin, TX', desc: 'Bring any glove; we teach you to relace and recondition it in an afternoon.', registered: 38, capacity: 50 } ],
+    events: [ { zoneEvent: true, tag: 'WORKSHOP', title: 'Relace your own glove', when: 'Dec 28 · Austin, TX', desc: 'Bring any glove; we teach you to relace and recondition it in an afternoon.', registered: 38, capacity: 50 } ],
     about: { founded: 'Austin, Texas · 2008', story: 'A former college catcher who got tired of month-long break-ins started hand-lacing gloves in his garage. Today every Rawhide & Lace glove ships ready to play.', milestones: [['2008', 'The first glove laced in a garage'], ['2017', 'Game-Ready break-in launches'], ['2026', 'Brand Zone on BaseballXX']], values: ['Hand-laced', 'Ready to play', 'Restore, do not replace'] } }),
 
   'seventh-inning-supply': brand({ key: 'seventh-inning-supply', name: 'Seventh Inning Supply', color: '#1C3A6B', gradient: NAVY, tier: 'Brand Zone',
@@ -183,7 +183,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'apparel', label: 'Jackets & tops', icon: '🧥' }, { key: 'caps', label: 'Caps', icon: '🧢' }, { key: 'gear', label: 'Ballpark gear', icon: '🎒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'The <b>Night Game Jacket</b> is here for the cold innings.', img: U('1617052145671-c6f7ff89f4e9', 800, 440), eng: '♡ 3.9K · 💬 310', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 16 · 23:59', desc: 'Order by midnight on 16 December for delivery before Christmas.', registered: 1840, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 23 · 23:59', desc: 'Order by midnight on 23 December for delivery before Christmas.', registered: 1840, capacity: 5000 } ],
     about: { founded: 'Chicago, Illinois · 2014', story: 'Two friends who met in the bleachers wanted ballpark kit that lasted longer than one season. Seventh Inning Supply makes it in small runs, mostly in the USA.', milestones: [['2014', 'First caps sold outside the ballpark'], ['2021', 'Night Game Jacket launches'], ['2026', 'Brand Zone on BaseballXX']], values: ['Made to last', 'Made in small runs', 'Fans first'] } }),
 
   'bullpen-lab': brand({ key: 'bullpen-lab', name: 'Bullpen Lab', color: '#2E8B57', gradient: GRASS, tier: 'Brand Zone',
@@ -199,7 +199,7 @@ Object.assign(ZONES, {
     shopCats: [ { key: 'sensors', label: 'Sensors', icon: '📡' }, { key: 'radar', label: 'Radar', icon: '📟' }, { key: 'training', label: 'Training', icon: '🥅' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Meet the <b>SpinCore ball</b>: spin rate, axis and speed on your phone.', img: U('1554591203-d6433caa8495', 800, 440), eng: '♡ 4.8K · 💬 512', product: 0 },
             { type: 'post', sub: 'Lab notes · 3d', text: 'What 40,000 tracked curveballs taught us about grip pressure.', img: U('1643225753232-ad7d041ed0f7', 800, 440), eng: '♡ 2.1K · 💬 166' } ],
-    events: [ { zoneEvent: true, tag: 'WEBINAR', title: 'Off-season pitching with data', when: 'Dec 2 · 19:00 ET · online', desc: 'Mara Lindqvist and the Bullpen Lab team on building velocity safely this winter.', registered: 1280, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'WEBINAR', title: 'Off-season pitching with data', when: 'Dec 23 · 19:00 ET · online', desc: 'Mara Lindqvist and the Bullpen Lab team on building velocity safely this winter.', registered: 1280, capacity: 3000 } ],
     about: { founded: 'Boston, Massachusetts · 2019', story: 'Engineers and former college players building the tools they wished they had. Bullpen Lab puts pro-level numbers in reach of every player and coach.', milestones: [['2019', 'First SpinCore prototype'], ['2023', 'SwingTag bat sensor launches'], ['2026', 'Brand Zone on BaseballXX']], values: ['Data that helps, not overwhelms', 'Arm health first', 'Built with coaches'] } }),
 
   'diamond-turf-works': { key: 'diamond-turf-works', kind: 'business', gw: 'baseball', name: 'Diamond Turf Works', color: '#2E8B57', gradient: GRASS, img: U('1464701116432-f476204d6c45', 900, 500),
@@ -228,13 +228,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('baseball', [
   { gw: 'baseball', zone: 'bullpen-lab', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Bullpen Lab Live · Winter Velocity Clinic', desc: 'Pitching coach Mara Lindqvist breaks down three bullpens on SpinCore data, live from Tampa. Questions in the chat.' },
-  { gw: 'baseball', type: 'Event', icon: '🔥', time: 'Dec 16', title: 'Hot Stove night, Wrigleyville', desc: 'The Wrigley Bleacher Crew talks trades and signings on Sheffield Avenue. Toy drive collection on the door.' },
-  { gw: 'baseball', zone: 'bullpen-lab', type: 'Event', icon: '📈', time: 'Dec 2', title: 'Off-season pitching with data', desc: 'A free Bullpen Lab webinar with pitching coach Mara Lindqvist. RSVP inside the Bullpen Lab zone.' },
-  { gw: 'baseball', type: 'Event', icon: '🧤', time: 'Dec 3', title: 'Indoor cage nights start, London', desc: 'London Baseball Social moves indoors for winter. Spare gloves for newcomers.' },
-  { gw: 'baseball', zone: 'ironwood-bat-co', type: 'Event', icon: '🏏', time: 'Dec 5', title: 'Ironwood open shop day', desc: 'Watch a bat turned from a billet in Williamsport, PA, and engrave your own.' },
-  { gw: 'baseball', zone: 'rawhide-lace', type: 'Event', icon: '🪡', time: 'Dec 7', title: 'Relace your own glove, Austin', desc: 'A hands-on afternoon with Rawhide & Lace. Bring any glove.' },
-  { gw: 'baseball', type: 'Event', icon: '⚾', time: 'Dec 13', title: 'Winter hitting camp begins', desc: 'Ray Alvarez Hitting starts four-week winter camps in Phoenix for ages 12 to 18.' },
-  { gw: 'baseball', zone: 'seventh-inning-supply', type: 'Deadline', icon: '🎁', time: 'Dec 16', title: 'Last order for Christmas delivery', desc: 'Seventh Inning Supply: order by midnight for delivery before Christmas.' }
+  { gw: 'baseball', type: 'Event', icon: '🔥', time: 'Jan 6', title: 'Hot Stove night, Wrigleyville', desc: 'The Wrigley Bleacher Crew talks trades and signings on Sheffield Avenue. Toy drive collection on the door.' },
+  { gw: 'baseball', zone: 'bullpen-lab', type: 'Event', icon: '📈', time: 'Dec 23', title: 'Off-season pitching with data', desc: 'A free Bullpen Lab webinar with pitching coach Mara Lindqvist. RSVP inside the Bullpen Lab zone.' },
+  { gw: 'baseball', type: 'Event', icon: '🧤', time: 'Jan 7', title: 'Indoor cage nights start, London', desc: 'London Baseball Social moves indoors for winter. Spare gloves for newcomers.' },
+  { gw: 'baseball', zone: 'ironwood-bat-co', type: 'Event', icon: '🏏', time: 'Jan 2', title: 'Ironwood open shop day', desc: 'Watch a bat turned from a billet in Williamsport, PA, and engrave your own.' },
+  { gw: 'baseball', zone: 'rawhide-lace', type: 'Event', icon: '🪡', time: 'Dec 28', title: 'Relace your own glove, Austin', desc: 'A hands-on afternoon with Rawhide & Lace. Bring any glove.' },
+  { gw: 'baseball', type: 'Event', icon: '⚾', time: 'Jan 3', title: 'Winter hitting camp begins', desc: 'Ray Alvarez Hitting starts four-week winter camps in Phoenix for ages 12 to 18.' },
+  { gw: 'baseball', zone: 'seventh-inning-supply', type: 'Deadline', icon: '🎁', time: 'Dec 23', title: 'Last order for Christmas delivery', desc: 'Seventh Inning Supply: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /BASEBALLXX ═════════ */

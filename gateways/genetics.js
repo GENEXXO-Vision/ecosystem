@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'books', label: 'Books', icon: '📘' }, { key: 'audio', label: 'Podcasts & more', icon: '🎧' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Peas, flies and a photograph that changed everything. <b>Four Letters</b>, now in paperback.', img: U('1641903202531-bfa6bf0c6419', 800, 440), eng: '♡ 5.8K · 💬 340', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Author talk: Four Letters', when: 'Dec 3 · 19:00', desc: 'The story of DNA, live with questions.', registered: 1380, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Author talk: Four Letters', when: 'Jan 7 · 19:00', desc: 'The story of DNA, live with questions.', registered: 1380, capacity: 4000 } ],
     about: { founded: 'London · 2017', story: 'A science writer and a podcast producer who believe anyone can understand genetics.', milestones: [['2017', 'The podcast'], ['2021', 'Four Letters'], ['2026', 'Brand Zone on GeneticsXX']], values: ['Clear, not dumbed down', 'Checked by scientists', 'Curious about everything'] } }),
 
   'brightfield': brand({ key: 'brightfield', name: 'Brightfield', color: '#1D4ED8', gradient: BLUE, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'scopes', label: 'Microscopes', icon: '🔬' }, { key: 'slides', label: 'Slides & extras', icon: '🧫' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Cheek cells at 400×: you can see the nucleus where your DNA lives. <b>Brightfield School 400</b>.', img: U('1738778344503-f6e0df318895', 800, 440), eng: '♡ 6.8K · 💬 480', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas week: Junior microscopes £20 off', when: 'Dec 8 · All week', desc: 'Brightfield Junior with twenty slides, £20 off.', registered: 2040, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas week: Junior microscopes £20 off', when: 'Dec 22 · All week', desc: 'Brightfield Junior with twenty slides, £20 off.', registered: 2040, capacity: 5000 } ],
     about: { founded: 'Sheffield · 2009', story: 'Optics engineers who were tired of school microscopes that broke in a term.', milestones: [['2009', 'The School 400'], ['2018', 'Junior range'], ['2026', 'Brand Zone on GeneticsXX']], values: ['Built to last', 'Repairable', 'Made for learning'] } }),
 
   'rootline': brand({ key: 'rootline', name: 'Rootline', color: '#B45309', gradient: AMBER, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'kits', label: 'DNA kits', icon: '🧬' }, { key: 'records', label: 'Records', icon: '📜' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A wedding photo from 1931 and a match in Ontario. Two halves of one family, back together. <b>Rootline Ancestry Kit</b>.', img: U('1794129980718-661655420ce3', 800, 440), eng: '♡ 5.4K · 💬 360', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Family-history evening: reading your DNA matches', when: 'Dec 9 · 18:30', desc: 'Which cousins are which, explained live.', registered: 1820, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Family-history evening: reading your DNA matches', when: 'Dec 30 · 18:30', desc: 'Which cousins are which, explained live.', registered: 1820, capacity: 5000 } ],
     about: { founded: 'Dublin · 2015', story: 'Genealogists and scientists helping families find each other. We never offer health reports and we never sell your data.', milestones: [['2015', 'Records first'], ['2020', 'DNA kits'], ['2026', 'Brand Zone on GeneticsXX']], values: ['Ancestry only', 'Your data, your choice', 'Records and DNA together'] } }),
 
   'sequence-north': { key: 'sequence-north', kind: 'business', gw: 'genetics', name: 'Sequence North', color: '#0F766E', gradient: TEAL, img: U('1758206523826-a65d4cf070aa', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('genetics', [
   { gw: 'genetics', zone: 'helixa', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Helixa Live · strawberry DNA with a Year 9 class', desc: 'A Leicester class extracts DNA, live.' },
-  { gw: 'genetics', zone: 'basepair', type: 'Event', icon: '📘', time: 'Dec 3', title: 'Author talk: Four Letters', desc: 'The story of DNA, live with questions.' },
-  { gw: 'genetics', type: 'Event', icon: '🍓', time: 'Dec 2', title: 'Live: kitchen DNA extraction, step by step', desc: 'Genetics Explained members try it together.' },
-  { gw: 'genetics', zone: 'brightfield', type: 'Sale', icon: '🔬', time: 'Dec 8', title: 'Christmas week: Junior microscopes £20 off', desc: 'Brightfield Junior with twenty slides.' },
-  { gw: 'genetics', type: 'Event', icon: '🍌', time: 'Dec 6', title: 'Cambridge Gene Club: how bananas got their genes', desc: 'A short talk and a friendly chat.' },
-  { gw: 'genetics', zone: 'rootline', type: 'Event', icon: '🌳', time: 'Dec 9', title: 'Family-history evening: reading your DNA matches', desc: 'Which cousins are which, explained live.' },
-  { gw: 'genetics', type: 'Event', icon: '🙋', time: 'Dec 9', title: 'Ask a geneticist anything', desc: 'The science, explained. No medical advice.' },
-  { gw: 'genetics', type: 'Event', icon: '📝', time: 'Dec 12', title: 'A-level genetics revision with Ella Morgan', desc: 'Punnett squares and protein synthesis.' }
+  { gw: 'genetics', zone: 'basepair', type: 'Event', icon: '📘', time: 'Jan 7', title: 'Author talk: Four Letters', desc: 'The story of DNA, live with questions.' },
+  { gw: 'genetics', type: 'Event', icon: '🍓', time: 'Dec 23', title: 'Live: kitchen DNA extraction, step by step', desc: 'Genetics Explained members try it together.' },
+  { gw: 'genetics', zone: 'brightfield', type: 'Sale', icon: '🔬', time: 'Dec 22', title: 'Christmas week: Junior microscopes £20 off', desc: 'Brightfield Junior with twenty slides.' },
+  { gw: 'genetics', type: 'Event', icon: '🍌', time: 'Dec 27', title: 'Cambridge Gene Club: how bananas got their genes', desc: 'A short talk and a friendly chat.' },
+  { gw: 'genetics', zone: 'rootline', type: 'Event', icon: '🌳', time: 'Dec 30', title: 'Family-history evening: reading your DNA matches', desc: 'Which cousins are which, explained live.' },
+  { gw: 'genetics', type: 'Event', icon: '🙋', time: 'Dec 30', title: 'Ask a geneticist anything', desc: 'The science, explained. No medical advice.' },
+  { gw: 'genetics', type: 'Event', icon: '📝', time: 'Jan 2', title: 'A-level genetics revision with Ella Morgan', desc: 'Punnett squares and protein synthesis.' }
 ]);
 })();
 /* ═════════ /GENETICSXX ═════════ */

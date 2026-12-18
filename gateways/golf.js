@@ -150,7 +150,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Workshop · Yesterday', text: 'Every Swilcan putter is milled, then finished by hand by one of four people in our Fife workshop.', img: U('1765198955329-54f2ece22c52', 800, 440), eng: '♡ 5.6K · 💬 340' },
       { type: 'community', who: 'Nadia S.', whoBg: FAIRWAY, sub: 'Community · 1d', text: 'I’m a 28 handicap. Are forged irons too much for me?', eng: '♡ 212 · 💬 58', reply: 'Good question, Nadia. At 28, our Kingdom Game-Improvement irons will help more: a hollow body that launches high and forgives off-centre hits. Come in for a fitting and we will show you the numbers. ⛳' }
     ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Workshop open day: forge to fitting', when: 'Dec 5 · St Andrews + livestream', desc: 'See an iron ground by hand, then hit the range on a launch monitor.', registered: 480, capacity: 700 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Workshop open day: forge to fitting', when: 'Jan 2 · St Andrews + livestream', desc: 'See an iron ground by hand, then hit the range on a launch monitor.', registered: 480, capacity: 700 } ],
     about: { founded: 'St Andrews, Fife · 1898', story: 'A clubmaker’s workshop a mile from the Old Course, making clubs by hand for more than a century. We joined GENEXXO as GolfXX’s Founding Partner because this is where golfers who care about their game gather.', milestones: [['1898', 'The first hickory clubs made in Fife'], ['1985', 'The Kingdom Forged line begins'], ['2026', 'Founding Partner on GolfXX']], values: ['Forged and fitted', 'Made by hand', 'Repair before replace'] } }),
 
   'heather-gorse': brand({ key: 'heather-gorse', name: 'Heather & Gorse', color: '#6B4E9B', gradient: HEATHER, tier: 'Brand Zone',
@@ -166,7 +166,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'waterproofs', label: 'Waterproofs', icon: '🧥' }, { key: 'knitwear', label: 'Knitwear', icon: '🧶' }, { key: 'layers', label: 'Layers & mitts', icon: '🌡️' }, { key: 'service', label: 'Repair', icon: '🪡' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Meet <b>The Haar</b>: fully waterproof and silent at the top of your swing.', img: U('1592919505780-303950717480', 800, 440), eng: '♡ 4.6K · 💬 318', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 17 · 23:59', desc: 'Order by midnight on 17 December for delivery before Christmas.', registered: 1260, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 24 · 23:59', desc: 'Order by midnight on 24 December for delivery before Christmas.', registered: 1260, capacity: 4000 } ],
     about: { founded: 'North Berwick, East Lothian · 2005', story: 'We started making golf clothes for the weather on the East Lothian links: wind, rain, sun and haar, sometimes in one round.', milestones: [['2005', 'First waterproofs sold in a North Berwick pro shop'], ['2018', 'Knitwear made in the Scottish Borders'], ['2026', 'Brand Zone on GolfXX']], values: ['Made for real weather', 'Knitted in Scotland', 'Repair and re-proof'] } }),
 
   'pinseeker-balls': brand({ key: 'pinseeker-balls', name: 'Pinseeker Balls', color: '#B8912F', gradient: GOLD, tier: 'Brand Zone',
@@ -175,13 +175,13 @@ Object.assign(ZONES, {
     products: [
       { name: 'Pinseeker Tour (dozen)', price: '£39', tag: 'BESTSELLER', emoji: '⚪', rating: 4.8, reviews: 3640, cat: 'balls', special: true, desc: 'Four-piece urethane ball with tour spin around the greens.', features: ['Urethane cover', 'Four-piece', 'White or yellow'], review: { who: 'Fiona K.', text: 'Same spin as the big brands at half the price.' } },
       { name: 'Pinseeker Soft (dozen)', price: '£24', emoji: '🟡', rating: 4.7, reviews: 2120, cat: 'balls', desc: 'Low compression for slower swing speeds. Long and soft.', features: ['Low compression', 'Ionomer cover'], review: { who: 'Steve H.', text: 'Perfect for my swing speed.' } },
-      { name: 'Personalised Dozen', price: '£45', tag: 'PERSONALISED', emoji: '✍️', rating: 4.9, reviews: 1460, cat: 'gifts', special: true, desc: 'Up to three lines of text or a logo on every ball.', features: ['Up to 3 lines', 'Order by 12 December for Christmas'], review: { who: 'Gary P.', text: 'Our society balls look brilliant.' } },
+      { name: 'Personalised Dozen', price: '£45', tag: 'PERSONALISED', emoji: '✍️', rating: 4.9, reviews: 1460, cat: 'gifts', special: true, desc: 'Up to three lines of text or a logo on every ball.', features: ['Up to 3 lines', 'Order by 19 December for Christmas'], review: { who: 'Gary P.', text: 'Our society balls look brilliant.' } },
       { name: 'Hole-in-One Gift Box', price: '£29', tag: 'GIFT', emoji: '🎁', rating: 4.8, reviews: 620, cat: 'gifts', desc: 'A display box for that once-in-a-lifetime ball, engraved with the date and hole.', features: ['Oak display case', 'Engraved plaque'], review: { who: 'Paddy O.', text: 'Hole 7, 2026. Forever.' } },
       { name: 'Ball Fitting', price: 'Free', tag: 'SERVICE', emoji: '🎯', rating: 4.9, reviews: 380, cat: 'service', desc: 'Answer six questions about your game and we match you to a ball.', features: ['Free online', 'Sample sleeve'], review: { who: 'Nadia S.', text: 'Didn’t know it mattered until I tried.' } }
     ],
     shopCats: [ { key: 'balls', label: 'Balls', icon: '⚪' }, { key: 'gifts', label: 'Personalised & gifts', icon: '🎁' }, { key: 'service', label: 'Ball fitting', icon: '🎯' } ],
-    feed: [ { type: 'post', sub: 'Brand post · 6h', text: 'Christmas: order <b>personalised Pinseeker Tour</b> balls by 12 December.', img: U('1562204320-31975a5e09ce', 800, 440), eng: '♡ 2.8K · 💬 190', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Personalised orders for Christmas', when: 'Dec 12 · 23:59', desc: 'Personalised balls ordered by 12 December arrive before Christmas.', registered: 2040, capacity: 6000 } ],
+    feed: [ { type: 'post', sub: 'Brand post · 6h', text: 'Christmas: order <b>personalised Pinseeker Tour</b> balls by 19 December.', img: U('1562204320-31975a5e09ce', 800, 440), eng: '♡ 2.8K · 💬 190', product: 2 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Personalised orders for Christmas', when: 'Dec 19 · 23:59', desc: 'Personalised balls ordered by 19 December arrive before Christmas.', registered: 2040, capacity: 6000 } ],
     about: { founded: 'Birmingham · 2015', story: 'Three golfers who thought a tour ball should not cost £60 a dozen. We sell direct, so you get tour quality for less.', milestones: [['2015', 'Pinseeker Tour launches online'], ['2021', 'Personalisation launches'], ['2026', 'Brand Zone on GolfXX']], values: ['Tour quality, fair price', 'Direct to golfers', 'Recycled packaging'] } }),
 
   'caddieline': brand({ key: 'caddieline', name: 'Caddieline', color: '#1F6B3F', gradient: FAIRWAY, tier: 'Brand Zone',
@@ -196,7 +196,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'trolleys', label: 'Trolleys', icon: '🛒' }, { key: 'bags', label: 'Bags', icon: '🎒' }, { key: 'accessories', label: 'Winter & service', icon: '❄️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'The <b>Caddieline Follow</b> walks the course with you, hands-free.', img: U('1593282153762-a41e3cceb06c', 800, 440), eng: '♡ 3.7K · 💬 290', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEMO DAY', title: 'Try the Follow on the course', when: 'Dec 6 · Roundhay, Leeds', desc: 'Walk nine holes with a Caddieline Follow at the Sunday Hackers’ round.', registered: 36, capacity: 60 } ],
+    events: [ { zoneEvent: true, tag: 'DEMO DAY', title: 'Try the Follow on the course', when: 'Dec 27 · Roundhay, Leeds', desc: 'Walk nine holes with a Caddieline Follow at the Sunday Hackers’ round.', registered: 36, capacity: 60 } ],
     about: { founded: 'Nottingham · 2012', story: 'Engineers who love walking golf courses. We build trolleys that last, and we repair them rather than sell you a new one.', milestones: [['2012', 'The first Classic Electric'], ['2025', 'The Follow launches'], ['2026', 'Brand Zone on GolfXX']], values: ['Built to last', 'Kind to the course', 'Repair first'] } }),
 
   'greenkeeper-supply-co': { key: 'greenkeeper-supply-co', kind: 'business', gw: 'golf', name: 'Greenkeeper Supply Co', color: '#1F6B3F', gradient: FAIRWAY, img: U('1605144884374-ecbb643615f6', 900, 500),
@@ -225,12 +225,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('golf', [
   { gw: 'golf', zone: 'linksmith-clubs', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Linksmith Live · Forge Cam, St Andrews', desc: 'Watch a Kingdom Forged iron ground by hand in the Fife workshop, and ask the fitter anything.' },
-  { gw: 'golf', type: 'Event', icon: '🌉', time: 'Nov 28', title: 'Swilcan Bridge meet-up, St Andrews', desc: 'The Old Course Ballot Club meets at the bridge for a photo and a coffee. Everyone welcome.' },
-  { gw: 'golf', zone: 'linksmith-clubs', type: 'Event', icon: '🏌️', time: 'Dec 5', title: 'Linksmith workshop open day', desc: 'See an iron ground by hand in St Andrews, then hit the range on a launch monitor.' },
-  { gw: 'golf', zone: 'caddieline', type: 'Event', icon: '🛒', time: 'Dec 6', title: 'Caddieline Follow demo, Leeds', desc: 'Walk nine holes with the hands-free trolley at the Sunday Hackers’ round.' },
-  { gw: 'golf', zone: 'pinseeker-balls', type: 'Deadline', icon: '⚪', time: 'Dec 12', title: 'Personalised balls for Christmas', desc: 'Order personalised Pinseeker balls by midnight to arrive before Christmas.' },
-  { gw: 'golf', type: 'Event', icon: '🎄', time: 'Dec 13', title: 'Christmas Texas Scramble, Leeds', desc: 'Sunday Hackers’ festive scramble: teams of four, fancy dress optional, mince pies at the turn.' },
-  { gw: 'golf', zone: 'heather-gorse', type: 'Deadline', icon: '🧥', time: 'Dec 17', title: 'Last order for Christmas delivery', desc: 'Heather & Gorse: order by midnight for delivery before Christmas.' },
+  { gw: 'golf', type: 'Event', icon: '🌉', time: 'Dec 19', title: 'Swilcan Bridge meet-up, St Andrews', desc: 'The Old Course Ballot Club meets at the bridge for a photo and a coffee. Everyone welcome.' },
+  { gw: 'golf', zone: 'linksmith-clubs', type: 'Event', icon: '🏌️', time: 'Jan 2', title: 'Linksmith workshop open day', desc: 'See an iron ground by hand in St Andrews, then hit the range on a launch monitor.' },
+  { gw: 'golf', zone: 'caddieline', type: 'Event', icon: '🛒', time: 'Dec 27', title: 'Caddieline Follow demo, Leeds', desc: 'Walk nine holes with the hands-free trolley at the Sunday Hackers’ round.' },
+  { gw: 'golf', zone: 'pinseeker-balls', type: 'Deadline', icon: '⚪', time: 'Dec 19', title: 'Personalised balls for Christmas', desc: 'Order personalised Pinseeker balls by midnight to arrive before Christmas.' },
+  { gw: 'golf', type: 'Event', icon: '🎄', time: 'Dec 20', title: 'Christmas Texas Scramble, Leeds', desc: 'Sunday Hackers’ festive scramble: teams of four, fancy dress optional, mince pies at the turn.' },
+  { gw: 'golf', zone: 'heather-gorse', type: 'Deadline', icon: '🧥', time: 'Dec 24', title: 'Last order for Christmas delivery', desc: 'Heather & Gorse: order by midnight for delivery before Christmas.' },
   { gw: 'golf', type: 'Event', icon: '☀️', time: 'Feb 8', title: 'Algarve winter sun week', desc: 'Fairway Escapes’ hosted February week: five nights and four rounds on the coast.' }
 ]);
 })();

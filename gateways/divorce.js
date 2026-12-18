@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boxes', label: 'Boxes', icon: '📦' }, { key: 'helpers', label: 'Helpers', icon: '🗓️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'A big hug at handover. The <b>Comfort Bear Pair</b>: one bear in each home.', img: U('1528743061033-811f9c409881', 800, 440), eng: '♡ 5.6K · 💬 420', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Two-home Christmas: starter boxes 20% off', when: 'Dec 3 · All week', desc: 'Starter Boxes, 20% off.', registered: 1180, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Two-home Christmas: starter boxes 20% off', when: 'Dec 24 · All week', desc: 'Starter Boxes, 20% off.', registered: 1180, capacity: 3000 } ],
     about: { founded: 'Leeds · 2018', story: 'A separated dad who was tired of forgotten toothbrushes and tearful bedtimes.', milestones: [['2018', 'The first box'], ['2023', 'Comfort bears'], ['2026', 'Brand Zone on DivorceXX']], values: ['Children first', 'Kind design', 'Fair prices'] } }),
 
   'freshstart-removals': brand({ key: 'freshstart-removals', name: 'Freshstart Removals', color: '#B45309', gradient: SAND, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'moves', label: 'Moves', icon: '🚚' }, { key: 'storage', label: 'Storage & boxes', icon: '🏠' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Boxes by the window and the light coming in. A <b>Small Move</b> for a fresh start.', img: U('1663625318264-695d2d04f11a', 800, 440), eng: '♡ 3.6K · 💬 220', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free moving checklist evening', when: 'Dec 8 · 18:30', desc: 'Plan a calm move, live online.', registered: 620, capacity: 1600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free moving checklist evening', when: 'Dec 29 · 18:30', desc: 'Plan a calm move, live online.', registered: 620, capacity: 1600 } ],
     about: { founded: 'Bristol · 2015', story: 'A family firm that noticed many of its moves came at hard times, and trained its team to be gentle.', milestones: [['2015', 'The first van'], ['2021', 'Storage'], ['2026', 'Brand Zone on DivorceXX']], values: ['Careful and kind', 'Fixed prices', 'No rush'] } }),
 
   'hopscotch-books': brand({ key: 'hopscotch-books', name: 'Hopscotch Books', color: '#6D28D9', gradient: LILAC, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'picture', label: 'Picture books', icon: '🚪' }, { key: 'older', label: 'Older children & parents', icon: '📓' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Footprints in the sand and a story for bedtime. <b>Still My Family</b>, for ages four to eight.', img: U('1601193708180-afe6737e5636', 800, 440), eng: '♡ 3.8K · 💬 210', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Story time live: Two Doors', when: 'Dec 6 · 10:00', desc: 'The author reads, and answers children’s questions.', registered: 840, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Story time live: Two Doors', when: 'Dec 27 · 10:00', desc: 'The author reads, and answers children’s questions.', registered: 840, capacity: 2000 } ],
     about: { founded: 'York · 2017', story: 'A children’s author and a family therapist writing the books they wished existed.', milestones: [['2017', 'Two Doors'], ['2022', 'Parent’s Guide'], ['2026', 'Brand Zone on DivorceXX']], values: ['Gentle honesty', 'No blame', 'Every family’s story'] } }),
 
   'calmsplit-money': { key: 'calmsplit-money', kind: 'business', gw: 'divorce', name: 'Calmsplit Money', color: '#B45309', gradient: SAND, img: U('1542338332-76971ae8c292', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('divorce', [
   { gw: 'divorce', zone: 'middleway-mediation', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Middleway Live · telling the children, together', desc: 'A mediator and a child psychologist answer your questions.' },
-  { gw: 'divorce', type: 'Event', icon: '🎄', time: 'Dec 1', title: 'Live: planning a two-home Christmas', desc: 'Parenting Apart shares what works.' },
-  { gw: 'divorce', zone: 'twohomes', type: 'Sale', icon: '📦', time: 'Dec 3', title: 'Two-home Christmas: starter boxes 20% off', desc: 'Starter Boxes, 20% off.' },
-  { gw: 'divorce', type: 'Event', icon: '☕', time: 'Dec 5', title: 'Bristol Parents Apart: the school holidays', desc: 'Coffee and company, no judgement.' },
-  { gw: 'divorce', zone: 'hopscotch-books', type: 'Event', icon: '🚪', time: 'Dec 6', title: 'Story time live: Two Doors', desc: 'The author reads and answers children’s questions.' },
-  { gw: 'divorce', zone: 'freshstart-removals', type: 'Event', icon: '🚚', time: 'Dec 8', title: 'Free moving checklist evening', desc: 'Plan a calm move, live online.' },
-  { gw: 'divorce', type: 'Event', icon: '🙋', time: 'Dec 9', title: 'Ask a mediator anything', desc: 'General questions only. Not legal advice.' },
-  { gw: 'divorce', type: 'Event', icon: '💷', time: 'Dec 10', title: 'Budget starter session with Nia Robinson', desc: 'Your money, mapped out, kindly.' }
+  { gw: 'divorce', type: 'Event', icon: '🎄', time: 'Dec 22', title: 'Live: planning a two-home Christmas', desc: 'Parenting Apart shares what works.' },
+  { gw: 'divorce', zone: 'twohomes', type: 'Sale', icon: '📦', time: 'Dec 24', title: 'Two-home Christmas: starter boxes 20% off', desc: 'Starter Boxes, 20% off.' },
+  { gw: 'divorce', type: 'Event', icon: '☕', time: 'Jan 2', title: 'Bristol Parents Apart: the school holidays', desc: 'Coffee and company, no judgement.' },
+  { gw: 'divorce', zone: 'hopscotch-books', type: 'Event', icon: '🚪', time: 'Dec 27', title: 'Story time live: Two Doors', desc: 'The author reads and answers children’s questions.' },
+  { gw: 'divorce', zone: 'freshstart-removals', type: 'Event', icon: '🚚', time: 'Dec 29', title: 'Free moving checklist evening', desc: 'Plan a calm move, live online.' },
+  { gw: 'divorce', type: 'Event', icon: '🙋', time: 'Dec 30', title: 'Ask a mediator anything', desc: 'General questions only. Not legal advice.' },
+  { gw: 'divorce', type: 'Event', icon: '💷', time: 'Jan 7', title: 'Budget starter session with Nia Robinson', desc: 'Your money, mapped out, kindly.' }
 ]);
 })();
 /* ═════════ /DIVORCEXX ═════════ */

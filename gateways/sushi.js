@@ -112,7 +112,7 @@ GATEWAYS.sushi = {
       text: 'Six months of Rice Timer and Friday sushi nights. Salmon nigiri with a little roe on top. My dad asked which restaurant I got it from 🍣',
       img: U('1781478990255-f4f61976a1dc', 800, 600), eng: '♡ 19.4K · 💬 2.2K · ↗ 640' },
     { av: 'KS', avBg: SALMON, author: 'Kaito Sushi Bar', sub: 'Founding Partner · Brand Zone', badge: 'BRAND ZONE',
-      text: 'The <b>Winter Omakase</b> starts on 1 December: fourteen courses at the counter, with yellowtail, scallop and winter citrus, in London, Manchester and Edinburgh.',
+      text: 'The <b>Winter Omakase</b> starts on 22 December: fourteen courses at the counter, with yellowtail, scallop and winter citrus, in London, Manchester and Edinburgh.',
       img: U('1783797407105-8fe9464ec94c', 800, 600), eng: '♡ 12.2K · 💬 980 · ↗ 1.5K' },
     { av: 'HK', avBg: INK, author: 'Hinoki Knife Co.', sub: 'Brand Zone · 1h ago', badge: 'BRAND ZONE',
       text: 'One long pull, never a saw. The <b>Yanagiba</b> is made for slicing fish in a single stroke, finished by hand in Seki.',
@@ -136,7 +136,7 @@ const brand = (o) => Object.assign({ kind: 'brand', gw: 'sushi', verified: true 
 Object.assign(ZONES, {
   'kaito': brand({ key: 'kaito', name: 'Kaito Sushi Bar', color: '#FF8A65', gradient: SALMON, tier: 'Founding Partner',
     tagline: 'Counter sushi in London, Manchester and Edinburgh', stats: { followers: '226K', content: '1.2K', products: '24' },
-    ad: { badge: 'Featured', img: U('1778071073381-1a4dc5650727', 760, 760), hl: 'The Winter Omakase.', sub: 'Fourteen courses at the counter, from 1 December.', meta: 'From £18' },
+    ad: { badge: 'Featured', img: U('1778071073381-1a4dc5650727', 760, 760), hl: 'The Winter Omakase.', sub: 'Fourteen courses at the counter, from 22 December.', meta: 'From £18' },
     products: [
       { name: 'Winter Omakase (per guest)', price: '£95', tag: 'FLAGSHIP', emoji: '🍣', rating: 4.9, reviews: 3260, cat: 'counter', special: true, desc: 'Fourteen courses at the counter, made in front of you: yellowtail, scallop, winter citrus and the chef’s choice.', features: ['Two sittings a night', 'Allergies planned around', 'Twelve seats'], review: { who: 'Fay M.', text: 'Ninety minutes of pure theatre.' } },
       { name: 'Lunch Nigiri Set', price: '£24', tag: 'BESTSELLER', emoji: '🍱', rating: 4.8, reviews: 4120, cat: 'counter', desc: 'Eight nigiri, a roll and miso soup, weekday lunchtimes.', features: ['Under 40 minutes'], review: { who: 'Dan R.', text: 'The best lunch hour in Soho.' } },
@@ -146,11 +146,11 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'counter', label: 'At the counter', icon: '🍣' }, { key: 'takeaway', label: 'Take away', icon: '🥡' }, { key: 'gifts', label: 'Gift vouchers', icon: '🎁' } ],
     feed: [
-      { type: 'post', sub: 'Brand post · 2h', text: 'The <b>Winter Omakase</b> begins on 1 December at all three counters.', img: U('1772285283419-b34f42b4a4df', 800, 440), eng: '♡ 12.2K · 💬 980 · ↗ 1.5K', product: 0 },
+      { type: 'post', sub: 'Brand post · 2h', text: 'The <b>Winter Omakase</b> begins on 22 December at all three counters.', img: U('1772285283419-b34f42b4a4df', 800, 440), eng: '♡ 12.2K · 💬 980 · ↗ 1.5K', product: 0 },
       { type: 'post', sub: 'Behind the counter · Yesterday', text: 'Our fish comes from Grimsby every morning at six. The rice is seasoned four times a night, never in advance.', img: U('1758384075930-6e3835d22b1d', 800, 440), eng: '♡ 5.2K · 💬 380' },
       { type: 'community', who: 'Sid P.', whoBg: INK, sub: 'Community · 1d', text: 'I have a shellfish allergy. Can I still do the omakase?', eng: '♡ 340 · 💬 72', reply: 'Hi Sid, yes. Add the allergy when you book in Counter Seats and it goes straight to the chef, who will plan your fourteen courses without shellfish and prepare them on a separate board. Please remind us when you sit down too. 🍣' }
     ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter Omakase opening night', when: 'Dec 1 · 18:00', desc: 'The first night of the winter menu, at all three counters.', registered: 2860, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter Omakase opening night', when: 'Dec 22 · 18:00', desc: 'The first night of the winter menu, at all three counters.', registered: 2860, capacity: 3000 } ],
     about: { founded: 'London · 2011', story: 'A twelve-seat counter off Berwick Street that now has siblings in Manchester and Edinburgh. Still twelve seats each. Founding Partner on SushiXX because sushi lovers already talk about us here.', milestones: [['2011', 'The first counter in Soho'], ['2019', 'Manchester and Edinburgh'], ['2026', 'Founding Partner on SushiXX']], values: ['Twelve seats, never more', 'British fish where we can', 'Every allergy planned for'] } }),
 
   'hinoki-knives': brand({ key: 'hinoki-knives', name: 'Hinoki Knife Co.', color: '#7C8CA6', gradient: INK, tier: 'Brand Zone',
@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'knives', label: 'Knives', icon: '🔪' }, { key: 'care', label: 'Boards & stones', icon: '🪨' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Chef Mei has used the same <b>Santoku</b> every service for eleven years. Sharpened free, every spring.', img: U('1787504916907-10106151ae01', 800, 440), eng: '♡ 6.8K · 💬 520', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: free whetstone', when: 'Dec 4 · All day', desc: 'A free whetstone with every knife, for one day.', registered: 2140, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: free whetstone', when: 'Dec 26 · All day', desc: 'A free whetstone with every knife, for one day.', registered: 2140, capacity: 5000 } ],
     about: { founded: 'Seki · 1948 · UK since 2017', story: 'A family knife workshop in Seki, Japan’s knife city, now selling direct to cooks in Britain with a UK sharpening service.', milestones: [['1948', 'The workshop opens in Seki'], ['2017', 'The UK shop and sharpening service'], ['2026', 'Brand Zone on SushiXX']], values: ['Finished by hand', 'Sharpened free for life', 'One knife, used for decades'] } }),
 
   'umami-pantry': brand({ key: 'umami-pantry', name: 'Umami Pantry', color: '#C9B48A', gradient: RICE, tier: 'Brand Zone',
@@ -178,7 +178,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boxes', label: 'Boxes', icon: '📦' }, { key: 'rice', label: 'Rice', icon: '🍚' }, { key: 'nori', label: 'Nori', icon: '🟩' }, { key: 'extras', label: 'Extras', icon: '🌱' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Fresh <b>British wasabi</b> is back in stock for December.', img: U('1761314026068-f07ec1ce6e2b', 800, 440), eng: '♡ 2.8K · 💬 190', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for delivery before Christmas.', registered: 980, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 980, capacity: 3000 } ],
     about: { founded: 'Bristol · 2015', story: 'A Japanese grocery in Bristol that started posting rice to customers who had moved away. Now we post to the whole country.', milestones: [['2015', 'The shop in Bristol'], ['2021', 'The Sushi Pantry Box'], ['2026', 'Brand Zone on SushiXX']], values: ['Allergens on everything', 'Real ingredients', 'Small producers'] } }),
 
   'rolly': brand({ key: 'rolly', name: 'Rolly', color: '#A3C45A', gradient: WASABI, tier: 'Brand Zone',
@@ -221,13 +221,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('sushi', [
   { gw: 'sushi', zone: 'rolly', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Rolly Live · Roll-along Night', desc: 'Roll along with Chef Mika and ask anything in the chat.' },
-  { gw: 'sushi', type: 'Event', icon: '🍶', time: 'Dec 1', title: 'Warm sake night, Edinburgh', desc: 'Edinburgh Sushi Club with Anna Cole: six sakes, warm and chilled, in Leith.' },
-  { gw: 'sushi', zone: 'hinoki-knives', type: 'Sale', icon: '🔪', time: 'Dec 4', title: 'Hinoki Christmas sale: free whetstone', desc: 'A free whetstone with every knife, for one day.' },
-  { gw: 'sushi', zone: 'kaito', type: 'Event', icon: '🍣', time: 'Dec 1', title: 'Kaito Winter Omakase opening night', desc: 'The winter menu begins at the London, Manchester and Edinburgh counters.' },
-  { gw: 'sushi', type: 'Event', icon: '🍚', time: 'Dec 4', title: 'Sushi basics class, London', desc: 'Joel Mensah Sushi School: rice, maki and nigiri, then dinner.' },
-  { gw: 'sushi', type: 'Event', icon: '🏆', time: 'Dec 10', title: 'Roll Call: best piece of the year vote', desc: 'The community picks its favourite piece of sushi of 2026.' },
-  { gw: 'sushi', type: 'Event', icon: '🎄', time: 'Dec 14', title: 'Christmas sushi dinner, Edinburgh', desc: 'Edinburgh Sushi Club’s Christmas dinner in the New Town.' },
-  { gw: 'sushi', zone: 'umami-pantry', type: 'Deadline', icon: '📦', time: 'Dec 18', title: 'Last order for Christmas delivery', desc: 'Umami Pantry: order by midnight for delivery before Christmas.' }
+  { gw: 'sushi', type: 'Event', icon: '🍶', time: 'Dec 22', title: 'Warm sake night, Edinburgh', desc: 'Edinburgh Sushi Club with Anna Cole: six sakes, warm and chilled, in Leith.' },
+  { gw: 'sushi', zone: 'hinoki-knives', type: 'Sale', icon: '🔪', time: 'Dec 26', title: 'Hinoki Boxing Day sale: free whetstone', desc: 'A free whetstone with every knife, for one day.' },
+  { gw: 'sushi', zone: 'kaito', type: 'Event', icon: '🍣', time: 'Dec 22', title: 'Kaito Winter Omakase opening night', desc: 'The winter menu begins at the London, Manchester and Edinburgh counters.' },
+  { gw: 'sushi', type: 'Event', icon: '🍚', time: 'Jan 8', title: 'Sushi basics class, London', desc: 'Joel Mensah Sushi School: rice, maki and nigiri, then dinner.' },
+  { gw: 'sushi', type: 'Event', icon: '🏆', time: 'Jan 7', title: 'Roll Call: best piece of the year vote', desc: 'The community picks its favourite piece of sushi of 2026.' },
+  { gw: 'sushi', type: 'Event', icon: '🎄', time: 'Dec 21', title: 'Christmas sushi dinner, Edinburgh', desc: 'Edinburgh Sushi Club’s Christmas dinner in the New Town.' },
+  { gw: 'sushi', zone: 'umami-pantry', type: 'Deadline', icon: '📦', time: 'Dec 21', title: 'Last order for Christmas delivery', desc: 'Umami Pantry: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /SUSHIXX ═════════ */

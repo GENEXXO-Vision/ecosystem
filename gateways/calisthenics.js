@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'chalk', label: 'Chalk', icon: '🧴' }, { key: 'care', label: 'Hand care', icon: '🤲' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Cold bars, warm hands: <b>Liquid Chalk</b> and a hand balm for after.', img: U('1765302741884-e846c7a178df', 800, 440), eng: '♡ 5.4K · 💬 380', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: two-for-one chalk', when: 'Dec 4 · All day', desc: 'Two liquid chalks for the price of one.', registered: 2240, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: two-for-one chalk', when: 'Dec 26 · All day', desc: 'Two liquid chalks for the price of one.', registered: 2240, capacity: 6000 } ],
     about: { founded: 'Leeds · 2018', story: 'Two climbers who switched to the bars and missed good chalk. We make it in small batches in Leeds.', milestones: [['2018', 'The first liquid chalk'], ['2023', 'Hand care range'], ['2026', 'Brand Zone on CalisthenicsXX']], values: ['Made in Leeds', 'Fragrance-free', 'Kind to skin'] } }),
 
   'lever-apparel': brand({ key: 'lever-apparel', name: 'Lever Apparel', color: '#94A3B8', gradient: SLATE, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'shorts', label: 'Shorts', icon: '🩳' }, { key: 'tops', label: 'Tops', icon: '👕' }, { key: 'socks', label: 'Socks', icon: '🧦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Floor work, bar work, upside-down work: the <b>Inversion Short</b> stays put through all of it.', img: U('1634225253504-43d3103669dc', 800, 440), eng: '♡ 4.6K · 💬 320', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter range launch', when: 'Dec 4 · 18:00', desc: 'The Winter Park Layer launches with a live session from Hulme Park.', registered: 980, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Winter range launch', when: 'Jan 8 · 18:00', desc: 'The Winter Park Layer launches with a live session from Hulme Park.', registered: 980, capacity: 3000 } ],
     about: { founded: 'Manchester · 2020', story: 'Made by people who train in parks, for people who train in parks. Every piece is tested upside down.', milestones: [['2020', 'The Inversion Short'], ['2024', 'Recycled fabrics only'], ['2026', 'Brand Zone on CalisthenicsXX']], values: ['Tested upside down', 'Recycled fabrics', 'Sizes for every body'] } }),
 
   'paralette-co': brand({ key: 'paralette-co', name: 'Paralette Co.', color: '#A8A29E', gradient: CHALK, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'parallettes', label: 'Parallettes', icon: '🪵' }, { key: 'blocks', label: 'Blocks & handles', icon: '🧱' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Handstand work, wrist-friendly: <b>Handstand Blocks</b>.', img: U('1576094168768-4078c686a1c5', 800, 440), eng: '♡ 2.6K · 💬 180', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for delivery before Christmas.', registered: 820, capacity: 2500 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for delivery before Christmas.', registered: 820, capacity: 2500 } ],
     about: { founded: 'Hereford · 2019', story: 'A furniture maker who started making parallettes for his son. Each pair is cut, sanded and oiled by hand.', milestones: [['2019', 'The first pair'], ['2024', 'Handstand blocks'], ['2026', 'Brand Zone on CalisthenicsXX']], values: ['Made by hand', 'Ash from managed woods', 'Repairs for life'] } }),
 
   'outdoor-gym-works': { key: 'outdoor-gym-works', kind: 'business', gw: 'calisthenics', name: 'Outdoor Gym Works', color: '#EF4444', gradient: RED, img: U('1782923825017-986e4c7eadc8', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('calisthenics', [
   { gw: 'calisthenics', zone: 'barline-rigs', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Barline Live · Front lever clinic', desc: 'Coach Dan Kowalski runs the front lever ladder live and checks your form in the chat.' },
-  { gw: 'calisthenics', type: 'Event', icon: '🌳', time: 'Nov 29', title: 'Sunday bars session, Manchester', desc: 'Manchester Street Workout at Hulme Park. Beginners’ corner from 10am.' },
-  { gw: 'calisthenics', zone: 'grip-theory', type: 'Sale', icon: '🧴', time: 'Dec 4', title: 'Grip Theory Christmas sale', desc: 'Two liquid chalks for the price of one.' },
-  { gw: 'calisthenics', zone: 'lever-apparel', type: 'Event', icon: '🧥', time: 'Dec 4', title: 'Lever Apparel winter launch', desc: 'The Winter Park Layer, launched live from Hulme Park.' },
-  { gw: 'calisthenics', type: 'Event', icon: '🤸', time: 'Dec 6', title: 'Handstand workshop, Bristol', desc: 'Jordan Blake: three hours, all levels, lots of wall work.' },
-  { gw: 'calisthenics', type: 'Event', icon: '💪', time: 'Dec 1', title: 'December pull-up challenge', desc: 'Bar Crew: a little more every day for 31 days, at your level.' },
-  { gw: 'calisthenics', type: 'Event', icon: '🩺', time: 'Dec 9', title: 'Wrists and shoulders: free talk', desc: 'Priya Nair on the injuries bars cause, and the warm-ups that prevent them.' },
-  { gw: 'calisthenics', zone: 'paralette-co', type: 'Deadline', icon: '🎁', time: 'Dec 18', title: 'Last order for Christmas parallettes', desc: 'Paralette Co.: order by midnight for delivery before Christmas.' }
+  { gw: 'calisthenics', type: 'Event', icon: '🌳', time: 'Dec 20', title: 'Sunday bars session, Manchester', desc: 'Manchester Street Workout at Hulme Park. Beginners’ corner from 10am.' },
+  { gw: 'calisthenics', zone: 'grip-theory', type: 'Sale', icon: '🧴', time: 'Dec 26', title: 'Grip Theory Boxing Day sale', desc: 'Two liquid chalks for the price of one.' },
+  { gw: 'calisthenics', zone: 'lever-apparel', type: 'Event', icon: '🧥', time: 'Jan 8', title: 'Lever Apparel winter launch', desc: 'The Winter Park Layer, launched live from Hulme Park.' },
+  { gw: 'calisthenics', type: 'Event', icon: '🤸', time: 'Dec 27', title: 'Handstand workshop, Bristol', desc: 'Jordan Blake: three hours, all levels, lots of wall work.' },
+  { gw: 'calisthenics', type: 'Event', icon: '💪', time: 'Dec 22', title: 'December pull-up challenge', desc: 'Bar Crew: a little more every day for 31 days, at your level.' },
+  { gw: 'calisthenics', type: 'Event', icon: '🩺', time: 'Dec 30', title: 'Wrists and shoulders: free talk', desc: 'Priya Nair on the injuries bars cause, and the warm-ups that prevent them.' },
+  { gw: 'calisthenics', zone: 'paralette-co', type: 'Deadline', icon: '🎁', time: 'Dec 21', title: 'Last order for Christmas parallettes', desc: 'Paralette Co.: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /CALISTHENICSXX ═════════ */

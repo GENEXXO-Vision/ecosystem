@@ -149,7 +149,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'In the workshop · Yesterday', text: 'Every frame is signed by the person who built it. Lift the bottom cloth on yours and say hello to Dev.', img: U('1759722667832-48e555120458', 800, 440), eng: '♡ 4.4K · 💬 310' },
       { type: 'community', who: 'Fran L.', whoBg: SAGE, sub: 'Community · 1d', text: 'Our doorway is 74cm. Will the Hollow Three-Seater get in?', eng: '♡ 210 · 💬 46', reply: 'Hi Fran! With its feet off the Hollow is 74cm high, so a 74cm door is right on the limit. Pop your hall and stair measurements into Fit Check and send us the result: if it is too tight, we can build it with removable arms at no extra cost. 📐' }
     ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Nov 30 · 23:59', desc: 'In-stock sofas ordered by 30 November arrive before Christmas.', registered: 1840, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'In-stock sofas ordered by 21 December arrive before Christmas.', registered: 1840, capacity: 4000 } ],
     about: { founded: 'High Wycombe · 1962', story: 'Three generations of chair-makers in the town that built Britain’s furniture. We still make every frame by hand, and we joined SofaXX as Founding Partner because this is where people talk about sofas honestly.', milestones: [['1962', 'The first workshop on Desborough Road'], ['2015', 'Selling direct, made to order'], ['2026', 'Founding Partner on SofaXX']], values: ['Made by hand in Britain', 'Frames for a lifetime', 'Repair before replace'] } }),
 
   'cushionry': brand({ key: 'cushionry', name: 'Cushionry', color: '#B48AA8', gradient: PLUM, tier: 'Brand Zone',
@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'covers', label: 'Covers', icon: '📏' }, { key: 'cushions', label: 'Cushions', icon: '🟧' }, { key: 'refills', label: 'Refills', icon: '🪶' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Twenty-four velvets. Pick four and we will tell you if they work together.', img: U('1553114552-c4ece3a33c93', 800, 440), eng: '♡ 5.2K · 💬 410', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas cushion sale', when: 'Dec 4 · All day', desc: 'A third off every scatter cushion for one day.', registered: 3620, capacity: 9000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day cushion sale', when: 'Dec 26 · All day', desc: 'A third off every scatter cushion for one day.', registered: 3620, capacity: 9000 } ],
     about: { founded: 'Nottingham · 2017', story: 'A family of curtain-makers who started cutting covers for people’s tired sofas. Now we do it for 30,000 homes a year.', milestones: [['2017', 'The first made-to-measure cover'], ['2023', 'Any brand, any cushion'], ['2026', 'Brand Zone on SofaXX']], values: ['Refresh, don’t replace', 'Cut in Nottingham', 'Washable, always'] } }),
 
   'woolpack': brand({ key: 'woolpack', name: 'Woolpack Throws', color: '#A0845C', gradient: OAT, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'throws', label: 'Throws', icon: '🧶' }, { key: 'small', label: 'Lap blankets', icon: '🧣' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'The looms are running seven days for Christmas. <b>Pennine Wool Throws</b> in twelve colours.', img: U('1698936061086-2bf99c7b9fc5', 800, 440), eng: '♡ 3.1K · 💬 190', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Mill open day, Halifax', when: 'Dec 5 · 10:00', desc: 'See the looms running, then buy seconds in the mill shop.', registered: 640, capacity: 1200 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Mill open day, Halifax', when: 'Jan 2 · 10:00', desc: 'See the looms running, then buy seconds in the mill shop.', registered: 640, capacity: 1200 } ],
     about: { founded: 'Halifax · 1891', story: 'A Calder Valley mill that has woven wool for 135 years. We still buy fleece from Yorkshire and Lancashire farms.', milestones: [['1891', 'The mill opens'], ['2019', 'Selling direct'], ['2026', 'Brand Zone on SofaXX']], values: ['British wool only', 'Woven, not printed', 'Seconds, never wasted'] } }),
 
   'settle-down': brand({ key: 'settle-down', name: 'Settle Down', color: '#5C7A59', gradient: SAGE, tier: 'Brand Zone',
@@ -202,7 +202,7 @@ Object.assign(ZONES, {
     specs: { moq: 'One cushion', lead: 'Cut within 5 days', regions: 'UK-wide', certs: ['UK furniture fire-safety compliant', 'ISO 9001', 'ISO 14001'] },
     supplies: [ { kind: 'brand', key: 'hearth-hollow', what: 'Every seat foam and feather wrap since 1998' }, { kind: 'brand', key: 'cushionry', what: 'Seat cushion refills' } ],
     cases: [ { title: 'A Lancashire sofa factory', text: 'Moved to recycled-foam bases and cut foam waste by 40%.' } ],
-    feed: [ { sub: 'Product · 4d', text: 'New: a recycled-core seat foam that keeps its height for ten years in our tests.' }, { sub: 'Notice · 1w', text: 'Christmas: last foam orders 16 December.' } ],
+    feed: [ { sub: 'Product · 4d', text: 'New: a recycled-core seat foam that keeps its height for ten years in our tests.' }, { sub: 'Notice · 1w', text: 'Christmas: last foam orders 23 December.' } ],
     contact: { person: 'Gary Holt, Trade accounts', response: 'Replies within 24 hours' } },
 
   'careful-carry': { key: 'careful-carry', kind: 'business', gw: 'sofa', name: 'Careful Carry Delivery', color: '#C2593A', gradient: TERRA, img: U('1550581190-9c1c48d21d6c', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('sofa', [
   { gw: 'sofa', zone: 'settle-down', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Settle Down Live · sofa beds for Christmas guests', desc: 'Every sofa bed unfolded on camera, and your questions answered.' },
-  { gw: 'sofa', type: 'Event', icon: '🪑', time: 'Nov 29', title: 'Ask an upholsterer: live Q&A', desc: 'Sofa Shoppers with Nell Hartley: is your old sofa worth saving?' },
-  { gw: 'sofa', zone: 'cushionry', type: 'Sale', icon: '🟧', time: 'Dec 4', title: 'Cushionry Christmas sale', desc: 'A third off every scatter cushion for one day.' },
-  { gw: 'sofa', zone: 'hearth-hollow', type: 'Deadline', icon: '🛋️', time: 'Nov 30', title: 'Last order for Christmas delivery', desc: 'Hearth & Hollow: in-stock sofas ordered by midnight arrive before Christmas.' },
-  { gw: 'sofa', type: 'Event', icon: '🔨', time: 'Dec 3', title: 'Drop-in stool workshop, Bristol', desc: 'Bristol Upholstery Circle: re-web and recover a stool in an evening. Tools provided.' },
-  { gw: 'sofa', zone: 'woolpack', type: 'Event', icon: '🧶', time: 'Dec 5', title: 'Woolpack mill open day, Halifax', desc: 'Watch the looms, then shop seconds in the mill shop.' },
-  { gw: 'sofa', type: 'Event', icon: '📐', time: 'Dec 9', title: 'Small living rooms: free webinar', desc: 'Marcus Bell on sofa size, rugs and walkways in rooms under 12 square metres.' },
-  { gw: 'sofa', zone: 'woolpack', type: 'Deadline', icon: '🎄', time: 'Dec 18', title: 'Woolpack Christmas order deadline', desc: 'Woolpack Throws: order by midnight for delivery before Christmas.' }
+  { gw: 'sofa', type: 'Event', icon: '🪑', time: 'Dec 20', title: 'Ask an upholsterer: live Q&A', desc: 'Sofa Shoppers with Nell Hartley: is your old sofa worth saving?' },
+  { gw: 'sofa', zone: 'cushionry', type: 'Sale', icon: '🟧', time: 'Dec 26', title: 'Cushionry Boxing Day sale', desc: 'A third off every scatter cushion for one day.' },
+  { gw: 'sofa', zone: 'hearth-hollow', type: 'Deadline', icon: '🛋️', time: 'Dec 21', title: 'Last order for Christmas delivery', desc: 'Hearth & Hollow: in-stock sofas ordered by midnight arrive before Christmas.' },
+  { gw: 'sofa', type: 'Event', icon: '🔨', time: 'Jan 7', title: 'Drop-in stool workshop, Bristol', desc: 'Bristol Upholstery Circle: re-web and recover a stool in an evening. Tools provided.' },
+  { gw: 'sofa', zone: 'woolpack', type: 'Event', icon: '🧶', time: 'Jan 2', title: 'Woolpack mill open day, Halifax', desc: 'Watch the looms, then shop seconds in the mill shop.' },
+  { gw: 'sofa', type: 'Event', icon: '📐', time: 'Dec 30', title: 'Small living rooms: free webinar', desc: 'Marcus Bell on sofa size, rugs and walkways in rooms under 12 square metres.' },
+  { gw: 'sofa', zone: 'woolpack', type: 'Deadline', icon: '🎄', time: 'Dec 21', title: 'Woolpack Christmas order deadline', desc: 'Woolpack Throws: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /SOFAXX ═════════ */

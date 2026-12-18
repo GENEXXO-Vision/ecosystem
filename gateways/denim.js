@@ -132,7 +132,7 @@ Object.assign(ZONES, {
    "zoneEvent": true,
    "tag": "FADE CLINIC",
    "title": "Iron Hall Fade Gallery — Raw Denim Clinic",
-   "when": "Nov 29 · Yokohama workshop",
+   "when": "Dec 20 · Yokohama workshop",
    "desc": "A live raw-denim clinic from the Yokohama workshop — first-soak timing, fade care, weight selection, and a Fade Gallery of customer 534S submissions. Bring your pair and your questions.",
    "registered": 560,
    "capacity": 900

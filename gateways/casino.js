@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'shows', label: 'Shows', icon: '🎺' }, { key: 'magic', label: 'Magic & gifts', icon: '🃏' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'A packed bar before the first set. <b>Jazz Night</b> starts at nine.', img: U('1578911489158-334e5cd2a051', 800, 440), eng: '♡ 5.4K · 💬 380', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Velvet Room Jazz Nights return', when: 'Dec 4 · 21:00', desc: 'A five-piece band, late. 18+.', registered: 1240, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Velvet Room Jazz Nights return', when: 'Jan 8 · 21:00', desc: 'A five-piece band, late. 18+.', registered: 1240, capacity: 3000 } ],
     about: { founded: 'Manchester · 2014', story: 'Musicians and magicians who wanted a proper stage for late-night shows.', milestones: [['2014', 'The first show'], ['2022', 'Cabaret'], ['2026', 'Brand Zone on CasinoXX']], values: ['Live music', 'Fair prices', 'A great night'] } }),
 
   'felt-and-fold': brand({ key: 'felt-and-fold', name: 'Felt & Fold', color: '#059669', gradient: FELT, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'sets', label: 'Sets', icon: '🎲' }, { key: 'tables', label: 'Tables', icon: '🟩' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'A hand of cards and a pile of practice chips. The <b>Games Night Set</b>: all the fun, none of the stakes.', img: U('1596451190630-186aff535bf2', 800, 440), eng: '♡ 4.2K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Learn the games, live online', when: 'Dec 7 · 19:30', desc: 'Rules explained with practice chips. 18+.', registered: 720, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Learn the games, live online', when: 'Dec 28 · 19:30', desc: 'Rules explained with practice chips. 18+.', registered: 720, capacity: 2000 } ],
     about: { founded: 'Sheffield · 2016', story: 'Two furniture makers who loved games nights and wanted kit that keeps money off the table.', milestones: [['2016', 'The first table'], ['2021', 'Games Night Set'], ['2026', 'Brand Zone on CasinoXX']], values: ['Play, not money', 'Made to last', 'Adults only'] } }),
 
   'copper-coupe': brand({ key: 'copper-coupe', name: 'Copper Coupe', color: '#6366F1', gradient: NIGHT, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'drinks', label: 'Cocktails', icon: '🍸' }, { key: 'free', label: 'Alcohol-free', icon: '🍹' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A slow pour under the purple lights. The <b>House Coupe</b>.', img: U('1566417713940-fe7c737a9ef2', 800, 440), eng: '♡ 3.6K · 💬 210', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Zero-proof Thursdays', when: 'Dec 10 · 18:00', desc: 'Alcohol-free cocktails, half price.', registered: 540, capacity: 1400 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Zero-proof Thursdays', when: 'Jan 7 · 18:00', desc: 'Alcohol-free cocktails, half price.', registered: 540, capacity: 1400 } ],
     about: { founded: 'Liverpool · 2019', story: 'Bartenders who believe the alcohol-free list deserves the same care as the rest.', milestones: [['2019', 'Opened'], ['2023', 'Zero-proof menu'], ['2026', 'Brand Zone on CasinoXX']], values: ['Care in every glass', 'Drink responsibly', 'Everyone welcome'] } }),
 
   'fairplay-academy': { key: 'fairplay-academy', kind: 'business', gw: 'casino', name: 'Fairplay Academy', color: '#D4A73A', gradient: BRASS, img: U('1592398191853-bfc54477c4d0', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('casino', [
   { gw: 'casino', zone: 'harbour-lights-resort', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Harbour Lights Live · how the odds really work', desc: 'A croupier shows why the house has the edge. 18+.' },
-  { gw: 'casino', type: 'Event', icon: '🎡', time: 'Dec 2', title: 'Live: the maths of roulette', desc: 'Know the Odds explains the green zero. 18+.' },
-  { gw: 'casino', zone: 'velvet-room-shows', type: 'Event', icon: '🎺', time: 'Dec 4', title: 'Velvet Room Jazz Nights return', desc: 'A five-piece band, late. 18+.' },
-  { gw: 'casino', type: 'Event', icon: '🃏', time: 'Dec 4', title: 'Liverpool Games Night: December', desc: 'Cards and dice for fun. No stakes, 18+.' },
-  { gw: 'casino', zone: 'felt-and-fold', type: 'Event', icon: '🎲', time: 'Dec 7', title: 'Learn the games, live online', desc: 'Rules explained with practice chips. 18+.' },
-  { gw: 'casino', type: 'Event', icon: '🧮', time: 'Dec 8', title: 'The gambler’s fallacy, with Maureen Hale', desc: 'Why streaks feel meaningful and aren’t.' },
-  { gw: 'casino', zone: 'copper-coupe', type: 'Event', icon: '🍹', time: 'Dec 10', title: 'Zero-proof Thursdays', desc: 'Alcohol-free cocktails, half price.' },
-  { gw: 'casino', type: 'Event', icon: '💬', time: 'Dec 11', title: 'Staying in control: a conversation', desc: 'Aisha Cole on limits, breaks and getting help.' }
+  { gw: 'casino', type: 'Event', icon: '🎡', time: 'Dec 23', title: 'Live: the maths of roulette', desc: 'Know the Odds explains the green zero. 18+.' },
+  { gw: 'casino', zone: 'velvet-room-shows', type: 'Event', icon: '🎺', time: 'Jan 8', title: 'Velvet Room Jazz Nights return', desc: 'A five-piece band, late. 18+.' },
+  { gw: 'casino', type: 'Event', icon: '🃏', time: 'Jan 8', title: 'Liverpool Games Night: December', desc: 'Cards and dice for fun. No stakes, 18+.' },
+  { gw: 'casino', zone: 'felt-and-fold', type: 'Event', icon: '🎲', time: 'Dec 28', title: 'Learn the games, live online', desc: 'Rules explained with practice chips. 18+.' },
+  { gw: 'casino', type: 'Event', icon: '🧮', time: 'Dec 29', title: 'The gambler’s fallacy, with Maureen Hale', desc: 'Why streaks feel meaningful and aren’t.' },
+  { gw: 'casino', zone: 'copper-coupe', type: 'Event', icon: '🍹', time: 'Jan 7', title: 'Zero-proof Thursdays', desc: 'Alcohol-free cocktails, half price.' },
+  { gw: 'casino', type: 'Event', icon: '💬', time: 'Jan 8', title: 'Staying in control: a conversation', desc: 'Aisha Cole on limits, breaks and getting help.' }
 ]);
 })();
 /* ═════════ /CASINOXX ═════════ */

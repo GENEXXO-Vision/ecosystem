@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'clay', label: 'Clay', icon: '🧱' }, { key: 'tools', label: 'Tools', icon: '🛠️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Twelve-and-a-half kilos of <b>Grogged Sculpting Clay</b> becomes one portrait head.', img: U('1758522277297-e7c5c327fd4f', 800, 440), eng: '♡ 4.8K · 💬 360', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a quarter off tools', when: 'Dec 4 · All day', desc: 'A quarter off every tool and armature, for one day.', registered: 1860, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a quarter off tools', when: 'Dec 26 · All day', desc: 'A quarter off every tool and armature, for one day.', registered: 1860, capacity: 5000 } ],
     about: { founded: 'Stoke-on-Trent · 1971', story: 'A family clay works in the Potteries that started selling to sculptors when the local studios asked.', milestones: [['1971', 'The clay works opens'], ['2012', 'Sculpture clays and armatures'], ['2026', 'Brand Zone on SculptureXX']], values: ['Dug in Staffordshire', 'Recycled packaging', 'Advice by phone'] } }),
 
   'plinth-gallery': brand({ key: 'plinth-gallery', name: 'Plinth', color: '#8A6A2E', gradient: BRONZE, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'sculpture', label: 'Sculpture', icon: '🗿' }, { key: 'gifts', label: 'Gifts', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'The <b>Christmas Edit</b>: forty pieces by living artists, all under £300.', img: U('1571033690858-b336bfa1dd0f', 800, 440), eng: '♡ 3.9K · 💬 280', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last orders for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by 18 December for delivery before Christmas.', registered: 640, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last orders for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by 21 December for delivery before Christmas.', registered: 640, capacity: 2000 } ],
     about: { founded: 'London · 2019', story: 'A gallery for people who’d love a sculpture but thought they couldn’t afford one. Artists keep 60% of every sale.', milestones: [['2019', 'The first fifty pieces'], ['2023', '300 artists'], ['2026', 'Brand Zone on SculptureXX']], values: ['Artists keep 60%', 'Living artists only', 'Free returns'] } }),
 
   'carve-club': brand({ key: 'carve-club', name: 'Carve Club', color: '#6B7280', gradient: SLATE, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'courses', label: 'Courses', icon: '🪨' }, { key: 'kits', label: 'Kits', icon: '🧰' }, { key: 'gifts', label: 'Gifts', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Day three on the <b>Beginners Carving Weekend</b>: six people, six faces appearing out of stone.', img: U('1662808141421-54240cbfd45f', 800, 440), eng: '♡ 2.4K · 💬 180', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December taster weekend', when: 'Dec 12 · 09:30', desc: 'Two taster days back to back, near Stroud.', registered: 22, capacity: 24 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'December taster weekend', when: 'Jan 2 · 09:30', desc: 'Two taster days back to back, near Stroud.', registered: 22, capacity: 24 } ],
     about: { founded: 'Gloucestershire · 2016', story: 'A stonemason who wanted more people to feel stone give under a chisel. Over 4,000 people have carved with us.', milestones: [['2016', 'The first weekend'], ['2022', 'Home carving kits'], ['2026', 'Brand Zone on SculptureXX']], values: ['Safety first', 'Small groups', 'Local stone'] } }),
 
   'severn-art-foundry': { key: 'severn-art-foundry', kind: 'business', gw: 'sculpture', name: 'Severn Art Foundry', color: '#8A6A2E', gradient: BRONZE, img: U('1601887389937-0b02c26b602c', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('sculpture', [
   { gw: 'sculpture', zone: 'hollow-lane-park', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Hollow Lane Live · A bronze pour from the foundry', desc: 'Molten bronze poured into twelve moulds, live, with the foundry team explaining each step.' },
-  { gw: 'sculpture', type: 'Event', icon: '🗿', time: 'Dec 2', title: 'Live portrait sculpt-along', desc: 'Clay & Chisel: model a small head in 90 minutes, online.' },
-  { gw: 'sculpture', type: 'Event', icon: '✏️', time: 'Dec 4', title: 'Life modelling session, Bristol', desc: 'Bristol Sculptors: a three-hour pose in Bedminster.' },
-  { gw: 'sculpture', zone: 'wedge-wire', type: 'Sale', icon: '🛠️', time: 'Dec 4', title: 'Wedge & Wire Christmas sale', desc: 'A quarter off every tool and armature, for one day.' },
-  { gw: 'sculpture', zone: 'hollow-lane-park', type: 'Event', icon: '🏮', time: 'Dec 5', title: 'Lantern night on the Winter Trail', desc: 'Hollow Lane Sculpture Park after dark, with mulled drinks at the barn.' },
-  { gw: 'sculpture', type: 'Event', icon: '🚪', time: 'Dec 6', title: 'Open studios weekend, Bristol', desc: 'Bristol Sculptors open their Bedminster studios.' },
-  { gw: 'sculpture', zone: 'carve-club', type: 'Event', icon: '🪨', time: 'Dec 12', title: 'Stone carving taster weekend', desc: 'Carve Club: two taster days near Stroud.' },
-  { gw: 'sculpture', zone: 'plinth-gallery', type: 'Deadline', icon: '🎁', time: 'Dec 18', title: 'Last orders for Christmas delivery', desc: 'Plinth: order by midnight for delivery before Christmas.' }
+  { gw: 'sculpture', type: 'Event', icon: '🗿', time: 'Dec 23', title: 'Live portrait sculpt-along', desc: 'Clay & Chisel: model a small head in 90 minutes, online.' },
+  { gw: 'sculpture', type: 'Event', icon: '✏️', time: 'Jan 8', title: 'Life modelling session, Bristol', desc: 'Bristol Sculptors: a three-hour pose in Bedminster.' },
+  { gw: 'sculpture', zone: 'wedge-wire', type: 'Sale', icon: '🛠️', time: 'Dec 26', title: 'Wedge & Wire Boxing Day sale', desc: 'A quarter off every tool and armature, for one day.' },
+  { gw: 'sculpture', zone: 'hollow-lane-park', type: 'Event', icon: '🏮', time: 'Jan 2', title: 'Lantern night on the Winter Trail', desc: 'Hollow Lane Sculpture Park after dark, with mulled drinks at the barn.' },
+  { gw: 'sculpture', type: 'Event', icon: '🚪', time: 'Dec 27', title: 'Open studios weekend, Bristol', desc: 'Bristol Sculptors open their Bedminster studios.' },
+  { gw: 'sculpture', zone: 'carve-club', type: 'Event', icon: '🪨', time: 'Jan 2', title: 'Stone carving taster weekend', desc: 'Carve Club: two taster days near Stroud.' },
+  { gw: 'sculpture', zone: 'plinth-gallery', type: 'Deadline', icon: '🎁', time: 'Dec 21', title: 'Last orders for Christmas delivery', desc: 'Plinth: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /SCULPTUREXX ═════════ */

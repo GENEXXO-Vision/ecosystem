@@ -161,7 +161,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'headsets', label: 'Headsets', icon: '🎧' }, { key: 'desk', label: 'Desk', icon: '📝' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Pens out, ears on. Notes and clear calls all afternoon with the <b>Talktrack Solo</b>.', img: U('1517048676732-d65bc937f952', 800, 440), eng: '♡ 5.6K · 💬 380', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Follow-Up Friday: an hour of calls, together', when: 'Dec 4 · 10:00', desc: 'Make your follow-up calls alongside hundreds of others, live.', registered: 1460, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Follow-Up Friday: an hour of calls, together', when: 'Jan 8 · 10:00', desc: 'Make your follow-up calls alongside hundreds of others, live.', registered: 1460, capacity: 4000 } ],
     about: { founded: 'Leeds · 2011', story: 'Audio engineers who sat next to a sales floor and heard the problem.', milestones: [['2011', 'The first headset'], ['2020', 'Quiet Booth'], ['2026', 'Brand Zone on SalesXX']], values: ['Clear sound', 'Two-year warranty', 'Repairable'] } }),
 
   'counterpoint': brand({ key: 'counterpoint', name: 'Counterpoint', color: '#B45309', gradient: AMBER, tier: 'Brand Zone',
@@ -175,7 +175,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'readers', label: 'Card readers', icon: '💳' }, { key: 'tills', label: 'Tills & stock', icon: '🖥️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'Keys to the shop, a reader in his pocket and the shutters up by eight. <b>Counterpoint Go</b>.', img: U('1762471712594-eadf362e7d0f', 800, 440), eng: '♡ 8.4K · 💬 620', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Small Business Saturday: readers half price', when: 'Dec 5 · All day', desc: 'Counterpoint Go at half price for independent shops.', registered: 2240, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Small Business Saturday: readers half price', when: 'Jan 2 · All day', desc: 'Counterpoint Go at half price for independent shops.', registered: 2240, capacity: 6000 } ],
     about: { founded: 'Manchester · 2014', story: 'A market trader and a payments engineer who wanted small shops to pay fair fees.', milestones: [['2014', 'The first reader'], ['2021', 'The Till'], ['2026', 'Brand Zone on SalesXX']], values: ['Fair, flat fees', 'Help from real people', 'Independent shops first'] } }),
 
   'firsthand': brand({ key: 'firsthand', name: 'Firsthand', color: '#334155', gradient: SLATE, tier: 'Brand Zone',
@@ -189,7 +189,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'books', label: 'Books', icon: '📕' }, { key: 'courses', label: 'Courses', icon: '🎓' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Heads together, questions ready. A team reading <b>Ask, Don’t Tell</b> together.', img: U('1538688423619-a81d3f23454b', 800, 440), eng: '♡ 3.6K · 💬 220', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Author talk: Ask, Don’t Tell', when: 'Dec 9 · 18:30', desc: 'The author on discovery calls, live with Q&A.', registered: 980, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Author talk: Ask, Don’t Tell', when: 'Dec 30 · 18:30', desc: 'The author on discovery calls, live with Q&A.', registered: 980, capacity: 3000 } ],
     about: { founded: 'London · 2018', story: 'A publisher run by former salespeople, printing the books they wish they’d had.', milestones: [['2018', 'The first book'], ['2023', 'Online courses'], ['2026', 'Brand Zone on SalesXX']], values: ['Written by practitioners', 'No tricks', 'Short and useful'] } }),
 
   'northbound-outreach': { key: 'northbound-outreach', kind: 'business', gw: 'sales', name: 'Northbound Outreach', color: '#1E3A8A', gradient: NAVY, img: U('1780733066188-6586795a6da7', 900, 500),
@@ -218,13 +218,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('sales', [
   { gw: 'sales', zone: 'pipewise', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Pipewise Live · a real Monday pipeline review', desc: 'A real sales team reviews its deals, start to finish.' },
-  { gw: 'sales', type: 'Event', icon: '🎭', time: 'Dec 1', title: 'Live role-play: the price objection', desc: 'Honest Selling members practise “it’s too expensive”.' },
-  { gw: 'sales', zone: 'talktrack', type: 'Event', icon: '📞', time: 'Dec 4', title: 'Follow-Up Friday: an hour of calls', desc: 'Make your follow-ups alongside hundreds of others.' },
-  { gw: 'sales', zone: 'counterpoint', type: 'Sale', icon: '💳', time: 'Dec 5', title: 'Small Business Saturday: readers half price', desc: 'Counterpoint Go at half price for independent shops.' },
-  { gw: 'sales', type: 'Event', icon: '🥐', time: 'Dec 3', title: 'Bristol Sales Breakfast: Christmas trading', desc: 'Breakfast and honest talk in Bristol.' },
-  { gw: 'sales', zone: 'firsthand', type: 'Event', icon: '📕', time: 'Dec 9', title: 'Author talk: Ask, Don’t Tell', desc: 'Discovery calls, live with Q&A.' },
-  { gw: 'sales', type: 'Event', icon: '🙋', time: 'Dec 8', title: 'New to sales: ask us anything', desc: 'Honest Selling answers your first-month questions.' },
-  { gw: 'sales', type: 'Event', icon: '🤝', time: 'Dec 15', title: 'Negotiation clinic with Helen Ward', desc: 'Bring a real deal, leave with a plan.' }
+  { gw: 'sales', type: 'Event', icon: '🎭', time: 'Dec 22', title: 'Live role-play: the price objection', desc: 'Honest Selling members practise “it’s too expensive”.' },
+  { gw: 'sales', zone: 'talktrack', type: 'Event', icon: '📞', time: 'Jan 8', title: 'Follow-Up Friday: an hour of calls', desc: 'Make your follow-ups alongside hundreds of others.' },
+  { gw: 'sales', zone: 'counterpoint', type: 'Sale', icon: '💳', time: 'Jan 2', title: 'Small Business Saturday: readers half price', desc: 'Counterpoint Go at half price for independent shops.' },
+  { gw: 'sales', type: 'Event', icon: '🥐', time: 'Dec 24', title: 'Bristol Sales Breakfast: Christmas trading', desc: 'Breakfast and honest talk in Bristol.' },
+  { gw: 'sales', zone: 'firsthand', type: 'Event', icon: '📕', time: 'Dec 30', title: 'Author talk: Ask, Don’t Tell', desc: 'Discovery calls, live with Q&A.' },
+  { gw: 'sales', type: 'Event', icon: '🙋', time: 'Dec 29', title: 'New to sales: ask us anything', desc: 'Honest Selling answers your first-month questions.' },
+  { gw: 'sales', type: 'Event', icon: '🤝', time: 'Jan 5', title: 'Negotiation clinic with Helen Ward', desc: 'Bring a real deal, leave with a plan.' }
 ]);
 })();
 /* ═════════ /SALESXX ═════════ */

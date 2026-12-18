@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'courses', label: 'Courses', icon: '🤟' }, { key: 'interpreting', label: 'Interpreting', icon: '🗣️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Hands in for week ten: a whole team graduates from the <b>BSL Beginners’ Course</b>.', img: U('1531844251246-9a1bfaae09fc', 800, 440), eng: '♡ 7.8K · 💬 560', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free BSL taster: greetings and names', when: 'Dec 3 · 18:30', desc: 'An hour with a Deaf tutor, online.', registered: 2140, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free BSL taster: greetings and names', when: 'Jan 7 · 18:30', desc: 'An hour with a Deaf tutor, online.', registered: 2140, capacity: 5000 } ],
     about: { founded: 'Manchester · 2011', story: 'Deaf tutors and interpreters who want more people signing in everyday life.', milestones: [['2011', 'The first course'], ['2019', 'Interpreting service'], ['2026', 'Brand Zone on EqualityXX']], values: ['Taught by Deaf tutors', 'Qualified interpreters', 'Small classes'] } }),
 
   'easyreach': brand({ key: 'easyreach', name: 'Easyreach', color: '#D97706', gradient: SUN, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'home', label: 'Home', icon: '🍳' }, { key: 'outdoor', label: 'Out & about', icon: '🎒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'A park, a picnic and friends. The folding <b>Walking Trail Seat</b> means nobody has to sit it out.', img: U('1763901326436-256ad090a6c9', 800, 440), eng: '♡ 4.6K · 💬 280', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas week: kitchen sets 25% off', when: 'Dec 5 · All week', desc: 'Easygrip Kitchen Sets, 25% off.', registered: 1680, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas week: kitchen sets 25% off', when: 'Dec 19 · All week', desc: 'Easygrip Kitchen Sets, 25% off.', registered: 1680, capacity: 4000 } ],
     about: { founded: 'Nottingham · 2015', story: 'Designers who test every product with disabled and older people before it goes on sale.', milestones: [['2015', 'The first grip'], ['2022', 'Outdoor range'], ['2026', 'Brand Zone on EqualityXX']], values: ['Tested by real users', 'Good-looking and useful', 'Fair prices'] } }),
 
   'mosaic-books': brand({ key: 'mosaic-books', name: 'Mosaic Books', color: '#7E22CE', gradient: PLUM, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'picture', label: 'Picture books', icon: '📗' }, { key: 'schools', label: 'Schools & gifts', icon: '📦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A high five at the end of story time. <b>Our Street</b>, read aloud in classrooms across Britain.', img: U('1461532257246-777de18cd58b', 800, 440), eng: '♡ 5.2K · 💬 340', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Story time live: Our Street', when: 'Dec 6 · 10:30', desc: 'The author reads, with BSL interpretation.', registered: 1240, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Story time live: Our Street', when: 'Dec 27 · 10:30', desc: 'The author reads, with BSL interpretation.', registered: 1240, capacity: 3000 } ],
     about: { founded: 'Bristol · 2017', story: 'A teacher and an illustrator making the books they couldn’t find for their classroom.', milestones: [['2017', 'Our Street'], ['2022', 'Class book boxes'], ['2026', 'Brand Zone on EqualityXX']], values: ['Every child in the story', 'Authors from everywhere', 'Read aloud well'] } }),
 
   'brightside-recruitment': { key: 'brightside-recruitment', kind: 'business', gw: 'equality', name: 'Brightside Recruitment', color: '#B91C1C', gradient: POPPY, img: U('1758272133803-1cbb513689ca', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('equality', [
   { gw: 'equality', zone: 'openway', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Openway Live · an access review of a Leeds theatre', desc: 'Disabled testers try the whole visit, live.' },
-  { gw: 'equality', zone: 'signbridge', type: 'Event', icon: '🤟', time: 'Dec 3', title: 'Free BSL taster: greetings and names', desc: 'An hour with a Deaf tutor, online.' },
-  { gw: 'equality', type: 'Event', icon: '💼', time: 'Dec 2', title: 'Live: fair hiring in one hour', desc: 'Equal Voices members share what works.' },
-  { gw: 'equality', zone: 'easyreach', type: 'Sale', icon: '🍳', time: 'Dec 5', title: 'Christmas week: kitchen sets 25% off', desc: 'Easygrip Kitchen Sets, 25% off.' },
-  { gw: 'equality', type: 'Event', icon: '🎄', time: 'Dec 5', title: 'Birmingham Access Group: the Christmas market, tested', desc: 'A friendly meet-up and honest reviews.' },
-  { gw: 'equality', zone: 'mosaic-books', type: 'Event', icon: '📗', time: 'Dec 6', title: 'Story time live: Our Street', desc: 'The author reads, with BSL interpretation.' },
-  { gw: 'equality', type: 'Event', icon: '🙋', time: 'Dec 10', title: 'Ask us anything: reasonable adjustments', desc: 'Real examples, explained simply. Not legal advice.' },
-  { gw: 'equality', type: 'Event', icon: '🚪', time: 'Dec 15', title: 'Venue access clinic with Peter Walsh', desc: 'Bring photos of your entrance and questions.' }
+  { gw: 'equality', zone: 'signbridge', type: 'Event', icon: '🤟', time: 'Jan 7', title: 'Free BSL taster: greetings and names', desc: 'An hour with a Deaf tutor, online.' },
+  { gw: 'equality', type: 'Event', icon: '💼', time: 'Dec 23', title: 'Live: fair hiring in one hour', desc: 'Equal Voices members share what works.' },
+  { gw: 'equality', zone: 'easyreach', type: 'Sale', icon: '🍳', time: 'Dec 19', title: 'Christmas week: kitchen sets 25% off', desc: 'Easygrip Kitchen Sets, 25% off.' },
+  { gw: 'equality', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Birmingham Access Group: the Christmas market, tested', desc: 'A friendly meet-up and honest reviews.' },
+  { gw: 'equality', zone: 'mosaic-books', type: 'Event', icon: '📗', time: 'Dec 27', title: 'Story time live: Our Street', desc: 'The author reads, with BSL interpretation.' },
+  { gw: 'equality', type: 'Event', icon: '🙋', time: 'Jan 7', title: 'Ask us anything: reasonable adjustments', desc: 'Real examples, explained simply. Not legal advice.' },
+  { gw: 'equality', type: 'Event', icon: '🚪', time: 'Jan 5', title: 'Venue access clinic with Peter Walsh', desc: 'Bring photos of your entrance and questions.' }
 ]);
 })();
 /* ═════════ /EQUALITYXX ═════════ */

@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'classes', label: 'Classes', icon: '🍝' }, { key: 'online', label: 'Online', icon: '💻' }, { key: 'gifts', label: 'Gifts', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Ravioli by the tray at this morning’s <b>Pasta Morning</b>.', img: U('1465911817134-741b5e473a1b', 800, 440), eng: '♡ 8.2K · 💬 640', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas pasta cook-along', when: 'Dec 4 · 18:00', desc: 'Make tortellini for Christmas, live online.', registered: 1240, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas pasta cook-along', when: 'Dec 22 · 18:00', desc: 'Make tortellini for Christmas, live online.', registered: 1240, capacity: 3000 } ],
     about: { founded: 'Rome · 2014', story: 'A former trattoria kitchen in Testaccio, Rome’s old food district, turned into a cooking school.', milestones: [['2014', 'The first class'], ['2021', 'Live online'], ['2026', 'Brand Zone on RomeXX']], values: ['Taught by Romans', 'Local producers', 'Everyone eats together'] } }),
 
   'casa-sette-colli': brand({ key: 'casa-sette-colli', name: 'Casa Sette Colli', color: '#5E8C61', gradient: CYPRESS, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'rooms', label: 'Rooms', icon: '🛏️' }, { key: 'offers', label: 'Offers', icon: '❄️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Domes and rooftops from the <b>Aventine Terrace</b>, just after breakfast.', img: U('1773590320601-b909dde1823d', 800, 440), eng: '♡ 6.4K · 💬 420', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: Winter Escape from €300', when: 'Dec 4 · All day', desc: 'Three winter nights for €300, one day only.', registered: 2140, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: Winter Escape from €300', when: 'Dec 26 · All day', desc: 'Three winter nights for €300, one day only.', registered: 2140, capacity: 6000 } ],
     about: { founded: 'Rome · 2012', story: 'A family who restored a guesthouse on the Aventine, then one on each of the other six hills.', milestones: [['2012', 'The Aventine house'], ['2022', 'All seven hills'], ['2026', 'Brand Zone on RomeXX']], values: ['Local staff', 'Breakfast from local bakers', 'Restored, not rebuilt'] } }),
 
   'dispensa': brand({ key: 'dispensa', name: 'Dispensa', color: '#8A5A3C', gradient: STONE, tier: 'Brand Zone',
@@ -184,13 +184,13 @@ Object.assign(ZONES, {
     ad: { badge: 'Gift', img: U('1600803907087-f56d462fd26b', 760, 760), hl: 'Rome, in a box.', sub: 'Pecorino, guanciale and pasta from small Roman producers.', meta: 'From £12' },
     products: [
       { name: 'Carbonara Box', price: '£34', tag: 'FLAGSHIP', emoji: '📦', rating: 4.9, reviews: 1860, cat: 'boxes', special: true, desc: 'Guanciale, Pecorino Romano, bronze-cut rigatoni and Franco’s recipe card. Serves six.', features: ['Next-day delivery', 'Chilled packaging'], review: { who: 'Pete G.', text: 'Tastes like Testaccio.' } },
-      { name: 'Roman Christmas Hamper', price: '£85', tag: 'BESTSELLER', emoji: '🎄', rating: 4.8, reviews: 960, cat: 'boxes', desc: 'Panettone, olive oil, pasta, wine and biscotti.', features: ['Order by 18 December'], review: { who: 'Fiona M.', text: 'Everyone wanted the hamper.' } },
+      { name: 'Roman Christmas Hamper', price: '£85', tag: 'BESTSELLER', emoji: '🎄', rating: 4.8, reviews: 960, cat: 'boxes', desc: 'Panettone, olive oil, pasta, wine and biscotti.', features: ['Order by 21 December'], review: { who: 'Fiona M.', text: 'Everyone wanted the hamper.' } },
       { name: 'Bronze-Cut Pasta, Four Shapes', price: '£12', emoji: '🍝', rating: 4.8, reviews: 1240, cat: 'pantry', desc: 'Rigatoni, spaghetti, tonnarelli and mezze maniche.', features: ['500 g each'], review: { who: 'Rachel O.', text: 'The sauce clings properly.' } },
       { name: 'Monthly Pantry Box', price: '£29', tag: 'SPECIAL', emoji: '🫒', rating: 4.8, reviews: 420, cat: 'boxes', special: true, desc: 'A box of Roman ingredients and recipes every month.', features: ['Skip any month'], review: { who: 'Cal B.', text: 'A treat every month.' } }
     ],
     shopCats: [ { key: 'boxes', label: 'Boxes', icon: '📦' }, { key: 'pantry', label: 'Pantry', icon: '🫒' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Bronze-cut pasta, rough enough for the sauce to cling, in every <b>Carbonara Box</b>. No cream in sight.', img: U('1447279506476-3faec8071eee', 800, 440), eng: '♡ 3.6K · 💬 280', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last orders for Christmas hampers', when: 'Dec 18 · 23:59', desc: 'Order by 18 December for delivery before Christmas.', registered: 640, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last orders for Christmas hampers', when: 'Dec 21 · 23:59', desc: 'Order by 21 December for delivery before Christmas.', registered: 640, capacity: 2000 } ],
     about: { founded: 'London · 2017', story: 'A Roman in London who missed proper guanciale, and started importing it for friends.', milestones: [['2017', 'The first delivery'], ['2023', 'The Carbonara Box'], ['2026', 'Brand Zone on RomeXX']], values: ['Small producers', 'Fairly paid', 'Recyclable cold packaging'] } }),
 
   'tiber-travel-partners': { key: 'tiber-travel-partners', kind: 'business', gw: 'rome', name: 'Tiber Travel Partners', color: '#B5462B', gradient: TERRA, img: U('1531572753322-ad063cecc140', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('rome', [
   { gw: 'rome', zone: 'via-lucia-tours', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Via Lucia Live · Sunrise at the Colosseum', desc: 'The arena floor at first light, live, with a guide answering your questions.' },
-  { gw: 'rome', type: 'Event', icon: '💬', time: 'Dec 1', title: 'Italian conversation evening, London', desc: 'London Italian Conversation Club: tables by level, aperitivo.' },
-  { gw: 'rome', type: 'Event', icon: '❓', time: 'Dec 3', title: 'Live Q&A: planning a winter trip to Rome', desc: 'Roma Lovers: guides answer your questions.' },
-  { gw: 'rome', zone: 'casa-sette-colli', type: 'Sale', icon: '❄️', time: 'Dec 4', title: 'Casa Sette Colli Christmas sale', desc: 'Three winter nights for €300, one day only.' },
-  { gw: 'rome', zone: 'testaccio-kitchen', type: 'Event', icon: '🍝', time: 'Dec 4', title: 'Christmas pasta cook-along', desc: 'Testaccio Kitchen: make tortellini, live online.' },
-  { gw: 'rome', type: 'Event', icon: '👩‍🍳', time: 'Dec 4', title: 'Pasta cook-along', desc: 'Roma Lovers cook cacio e pepe together online.' },
-  { gw: 'rome', type: 'Event', icon: '🥂', time: 'Dec 8', title: 'Christmas aperitivo, London', desc: 'London Italian Conversation Club’s festive evening.' },
-  { gw: 'rome', zone: 'dispensa', type: 'Deadline', icon: '🎄', time: 'Dec 18', title: 'Last orders for Christmas hampers', desc: 'Dispensa: order by midnight for delivery before Christmas.' }
+  { gw: 'rome', type: 'Event', icon: '💬', time: 'Dec 22', title: 'Italian conversation evening, London', desc: 'London Italian Conversation Club: tables by level, aperitivo.' },
+  { gw: 'rome', type: 'Event', icon: '❓', time: 'Jan 7', title: 'Live Q&A: planning a winter trip to Rome', desc: 'Roma Lovers: guides answer your questions.' },
+  { gw: 'rome', zone: 'casa-sette-colli', type: 'Sale', icon: '❄️', time: 'Dec 26', title: 'Casa Sette Colli Boxing Day sale', desc: 'Three winter nights for €300, one day only.' },
+  { gw: 'rome', zone: 'testaccio-kitchen', type: 'Event', icon: '🍝', time: 'Dec 22', title: 'Christmas pasta cook-along', desc: 'Testaccio Kitchen: make tortellini, live online.' },
+  { gw: 'rome', type: 'Event', icon: '👩‍🍳', time: 'Jan 8', title: 'Pasta cook-along', desc: 'Roma Lovers cook cacio e pepe together online.' },
+  { gw: 'rome', type: 'Event', icon: '🥂', time: 'Dec 22', title: 'Christmas aperitivo, London', desc: 'London Italian Conversation Club’s festive evening.' },
+  { gw: 'rome', zone: 'dispensa', type: 'Deadline', icon: '🎄', time: 'Dec 21', title: 'Last orders for Christmas hampers', desc: 'Dispensa: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /ROMEXX ═════════ */

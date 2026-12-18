@@ -150,7 +150,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Made by us · Yesterday', text: 'Every new colour is voted for by the Type 1 Together community. Next up: midnight blue.', img: U('1684156486280-ff59f07fc5bb', 800, 440), eng: '♡ 3.8K · 💬 410' },
       { type: 'community', who: 'Priya S.', whoBg: BERRY, sub: 'Community · 1d', text: 'My son is six and pulls his sensor off at night. Anything that helps?', eng: '♡ 268 · 💬 92', reply: 'Hi Priya, that is so common at six! Lots of families use the Kids’ Sensor Armband at night with an Overpatch underneath. Have a word with your diabetes team about placement too: they will have seen it many times. 💙' }
     ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Colour vote: 2027 Overpatch', when: 'Dec 3 · Online', desc: 'Pick the next three Overpatch colours with the community.', registered: 6200, capacity: 20000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Colour vote: 2027 Overpatch', when: 'Jan 7 · Online', desc: 'Pick the next three Overpatch colours with the community.', registered: 6200, capacity: 20000 } ],
     about: { founded: 'Cambridge · 2017', story: 'Founded by a designer with type 1 who was tired of sensors falling off and kit bags that did not fit. We joined GENEXXO as DiabetesXX’s Founding Partner because this is where people with diabetes talk.', milestones: [['2017', 'The first Overpatch'], ['2023', 'One million patches a year'], ['2026', 'Founding Partner on DiabetesXX']], values: ['Designed by people who wear it', 'Skin-friendly materials', 'A colour for everyone'] } }),
 
   'balance-bakery': brand({ key: 'balance-bakery', name: 'Balance Bakery', color: '#F28C28', gradient: ORANGE, tier: 'Brand Zone',
@@ -179,7 +179,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'socks', label: 'Socks', icon: '🧦' }, { key: 'care', label: 'Foot care', icon: '🧴' }, { key: 'shoes', label: 'Shoes', icon: '👟' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Pale soles so you can see a mark. The <b>Daily Diabetic Sock</b>.', img: U('1773837463640-e615246f7fa4', 800, 440), eng: '♡ 2.6K · 💬 180', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter sock sale', when: 'Nov 28 · All weekend', desc: 'Buy two five-packs, get a third free, this weekend only.', registered: 1840, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter sock sale', when: 'Dec 19 · All weekend', desc: 'Buy two five-packs, get a third free, this weekend only.', registered: 1840, capacity: 5000 } ],
     about: { founded: 'Leicester · 2011', story: 'A third-generation sock mill that started making diabetic socks when a podiatrist asked. Still knitted in Leicester.', milestones: [['2011', 'The first diabetic sock'], ['2019', 'Wide-fit shoes'], ['2026', 'Brand Zone on DiabetesXX']], values: ['Knitted in Leicester', 'Designed with podiatrists', 'Built to last'] } }),
 
   'quick-lift': brand({ key: 'quick-lift', name: 'Quick Lift', color: '#7A2E9C', gradient: BERRY, tier: 'Brand Zone',
@@ -193,7 +193,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'tablets', label: 'Tablets', icon: '🍬' }, { key: 'gels', label: 'Gels', icon: '💧' }, { key: 'kits', label: 'Hypo kits', icon: '👛' } ],
     feed: [ { type: 'post', sub: 'Brand post · 2h', text: 'A <b>Hypo Kit Pouch</b> for every classroom: tablets, gel and the steps on a card.', img: U('1543362906-acfc16c67564', 800, 440), eng: '♡ 1.9K · 💬 140', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Schools pack orders for January', when: 'Dec 12 · 23:59', desc: 'Order hypo kit pouches for the new term by 12 December.', registered: 620, capacity: 2000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Schools pack orders for January', when: 'Jan 2 · 23:59', desc: 'Order hypo kit pouches for the new term by 2 January.', registered: 620, capacity: 2000 } ],
     about: { founded: 'Nottingham · 2008', story: 'Made by a pharmacist who wanted glucose tablets that tasted nice and fitted a pocket.', milestones: [['2008', 'The first tube'], ['2020', 'The Hypo Kit Pouch'], ['2026', 'Brand Zone on DiabetesXX']], values: ['Clear labels', 'Tastes good', 'Fits a pocket'] } }),
 
   'brightwell-pharmacy': { key: 'brightwell-pharmacy', kind: 'business', gw: 'diabetes', name: 'Brightwell Pharmacy Group', color: '#1D6FD8', gradient: BLUE, img: U('1624454002429-40ed87a5ec04', 900, 500),
@@ -204,7 +204,7 @@ Object.assign(ZONES, {
     specs: { moq: 'n/a', lead: 'Same or next day', regions: 'Yorkshire & the Midlands', certs: ['GPhC-registered pharmacies', 'ISO 9001', 'Healthy Living Pharmacy'] },
     supplies: [ { kind: 'brand', key: 'quick-lift', what: 'Glucose tablets and hypo kits in every branch' } ],
     cases: [ { title: 'Sheffield delivery', text: 'Twelve thousand prescriptions a month delivered to people’s doors.' } ],
-    feed: [ { sub: 'Service · 2d', text: 'Christmas opening hours are up. Order repeat prescriptions by 16 December.' }, { sub: 'News · 1w', text: 'Diabetes check clinics now in every branch.' } ],
+    feed: [ { sub: 'Service · 2d', text: 'Christmas opening hours are up. Order repeat prescriptions by 23 December.' }, { sub: 'News · 1w', text: 'Diabetes check clinics now in every branch.' } ],
     contact: { person: 'Helen Ward, Partnerships', response: 'Replies within one working day' } },
 
   'carelink-education': { key: 'carelink-education', kind: 'business', gw: 'diabetes', name: 'Carelink Diabetes Education', color: '#F28C28', gradient: ORANGE, img: U('1660314002642-77bbfe3e9b48', 900, 500),
@@ -222,13 +222,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('diabetes', [
   { gw: 'diabetes', zone: 'balance-bakery', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Balance Bakery Live · Christmas baking', desc: 'Stollen and mince pies baked live, with the carbs per portion worked out on screen.' },
-  { gw: 'diabetes', type: 'Event', icon: '💬', time: 'Dec 3', title: 'Type 1 Together parents’ evening chat', desc: 'An online chat for parents of children with type 1. School, sleep and sensors.' },
-  { gw: 'diabetes', type: 'Event', icon: '🚶', time: 'Nov 28', title: 'Kelvingrove Park walk, Glasgow', desc: 'Diabetes Walkers Glasgow: an easy loop from the bandstand, then tea.' },
-  { gw: 'diabetes', zone: 'glucora', type: 'Event', icon: '🎨', time: 'Dec 3', title: 'Glucora colour vote', desc: 'Pick the next three Overpatch colours with the community.' },
-  { gw: 'diabetes', zone: 'solewell', type: 'Sale', icon: '🧦', time: 'Nov 28', title: 'Solewell winter sock sale', desc: 'Buy two five-packs, get a third free, all weekend.' },
-  { gw: 'diabetes', type: 'Event', icon: '🍽️', time: 'Dec 3', title: 'Eating out at Christmas: online talk', desc: 'Sarah Quinn on menus, carbs and enjoying the party. Free.' },
-  { gw: 'diabetes', type: 'Event', icon: '🌳', time: 'Dec 5', title: 'Pollok Country Park long walk', desc: 'Diabetes Walkers Glasgow’s monthly longer walk. Bring your hypo kit.' },
-  { gw: 'diabetes', zone: 'quick-lift', type: 'Deadline', icon: '👛', time: 'Dec 12', title: 'Schools pack orders for January', desc: 'Quick Lift: order hypo kit pouches for the new term.' }
+  { gw: 'diabetes', type: 'Event', icon: '💬', time: 'Jan 7', title: 'Type 1 Together parents’ evening chat', desc: 'An online chat for parents of children with type 1. School, sleep and sensors.' },
+  { gw: 'diabetes', type: 'Event', icon: '🚶', time: 'Dec 19', title: 'Kelvingrove Park walk, Glasgow', desc: 'Diabetes Walkers Glasgow: an easy loop from the bandstand, then tea.' },
+  { gw: 'diabetes', zone: 'glucora', type: 'Event', icon: '🎨', time: 'Jan 7', title: 'Glucora colour vote', desc: 'Pick the next three Overpatch colours with the community.' },
+  { gw: 'diabetes', zone: 'solewell', type: 'Sale', icon: '🧦', time: 'Dec 19', title: 'Solewell winter sock sale', desc: 'Buy two five-packs, get a third free, all weekend.' },
+  { gw: 'diabetes', type: 'Event', icon: '🍽️', time: 'Dec 24', title: 'Eating out at Christmas: online talk', desc: 'Sarah Quinn on menus, carbs and enjoying the party. Free.' },
+  { gw: 'diabetes', type: 'Event', icon: '🌳', time: 'Jan 2', title: 'Pollok Country Park long walk', desc: 'Diabetes Walkers Glasgow’s monthly longer walk. Bring your hypo kit.' },
+  { gw: 'diabetes', zone: 'quick-lift', type: 'Deadline', icon: '👛', time: 'Jan 2', title: 'Schools pack orders for January', desc: 'Quick Lift: order hypo kit pouches for the new term.' }
 ]);
 })();
 /* ═════════ /DIABETESXX ═════════ */

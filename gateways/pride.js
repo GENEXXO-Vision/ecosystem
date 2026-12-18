@@ -124,7 +124,7 @@ GATEWAYS.pride = {
       text: 'Christmas can be hard when family is complicated. Plan a way out, plan a call with a friend, and know that chosen family counts as family.',
       img: U('1573225063823-21ec7ba08e64', 800, 600), eng: '♡ 6.8K · 💬 520 · ↗ 1.6K' },
     { av: 'RL', avBg: SUN, author: 'Ruby Lux Makeup & Drag', sub: 'Pride Events · 6h ago', badge: 'PRO ZONE',
-      text: 'Christmas drag brunch in Brighton on 12 December. Bottomless pancakes, carols with a twist and absolutely no dress code.',
+      text: 'Christmas drag brunch in Brighton on 19 December. Bottomless pancakes, carols with a twist and absolutely no dress code.',
       img: U('1779906923896-ee20b705fa70', 800, 600), eng: '♡ 5.4K · 💬 380 · ↗ 460' }
   ],
   prompts: ['What is on for LGBTQ+ people in Manchester this weekend?', 'How do I support a friend who has just come out?', 'Plan a Pride trip to Madrid next summer', 'Find a sober queer social near me'],
@@ -150,7 +150,7 @@ Object.assign(ZONES, {
       { type: 'post', sub: 'Giving back · Yesterday', text: 'This year’s Pride collection raised £148,000 for LGBTQ+ youth charities. Thank you.', img: U('1637631531662-cea0fb4b1d97', 800, 440), eng: '♡ 9.8K · 💬 640' },
       { type: 'community', who: 'Nia O.', whoBg: SKY, sub: 'Community · 1d', text: 'Do you make the knit in bigger sizes? I am a 5XL.', eng: '♡ 380 · 💬 64', reply: 'Hi Nia! Yes: the Winter Pride Knit is made to order up to 6XL. Pick “Made to measure” on the product page and we will knit it for you in about two weeks. 🧶' }
     ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Proud Friday', when: 'Dec 4 · All day', desc: 'A fifth off everything, and the youth-charity donation doubled for the day.', registered: 6240, capacity: 15000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Proud Friday', when: 'Jan 8 · All day', desc: 'A fifth off everything, and the youth-charity donation doubled for the day.', registered: 6240, capacity: 15000 } ],
     about: { founded: 'Glasgow · 2016', story: 'Two friends with one knitting machine and a stall at Glasgow Pride. Now we knit for the whole country, and a tenth of every Pride piece goes to LGBTQ+ youth charities. Founding Partner on PrideXX because this is where our people are.', milestones: [['2016', 'A stall at Glasgow Pride'], ['2021', 'Our own knitting mill in the East End'], ['2026', 'Founding Partner on PrideXX']], values: ['LGBTQ+-owned, LGBTQ+-staffed', 'Made in Scotland', 'Giving back, every sale'] } }),
 
   'spectrum-books': brand({ key: 'spectrum-books', name: 'Spectrum Books', color: '#7DD3FC', gradient: SKY, tier: 'Brand Zone',
@@ -164,7 +164,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'subscription', label: 'Book Box', icon: '📚' }, { key: 'packs', label: 'Reading packs', icon: '📖' }, { key: 'gifts', label: 'Gifts', icon: '👜' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'December’s <b>Book Box</b> is packed: a winter romance and a history of queer Brighton.', img: U('1545231097-cbd796f1d95f', 800, 440), eng: '♡ 4.6K · 💬 320', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Queer book club online', when: 'Nov 28 · 19:30', desc: 'This month’s pick, with the author joining for the last half hour.', registered: 1840, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Queer book club online', when: 'Dec 19 · 19:30', desc: 'This month’s pick, with the author joining for the last half hour.', registered: 1840, capacity: 3000 } ],
     about: { founded: 'Brighton · 2009', story: 'A tiny shop off St James’s Street that grew into the UK’s busiest LGBTQ+ bookshop, and a book box that goes to 40,000 doors.', milestones: [['2009', 'The shop opens in Kemptown'], ['2019', 'The Book Box begins'], ['2026', 'Brand Zone on PrideXX']], values: ['Every story deserves a shelf', 'Booksellers, not algorithms', 'Free books for youth groups'] } }),
 
   'out-and-away': brand({ key: 'out-and-away', name: 'Out & Away Travel', color: '#FFC94D', gradient: SUN, tier: 'Brand Zone',
@@ -192,7 +192,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'christmas', label: 'Christmas', icon: '🎄' }, { key: 'cards', label: 'Cards', icon: '💌' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Our <b>Christmas packs</b> are back, with six new designs for chosen family.', img: U('1516119555254-e3b36f4b6769', 800, 440), eng: '♡ 3.4K · 💬 210', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 18 · 23:59', desc: 'Order by midnight on 18 December for second-class delivery before Christmas.', registered: 1120, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 21 · 23:59', desc: 'Order by midnight on 21 December for second-class delivery before Christmas.', registered: 1120, capacity: 4000 } ],
     about: { founded: 'Bristol · 2018', story: 'An illustrator who could not find a card for her two mums. Now we draw cards for every kind of family.', milestones: [['2018', 'The first ten designs'], ['2023', 'In 900 shops'], ['2026', 'Brand Zone on PrideXX']], values: ['Every family on a card', 'Recycled card, always', 'Drawn by queer illustrators'] } }),
 
   'carnival-works': { key: 'carnival-works', kind: 'business', gw: 'pride', name: 'Carnival Works', color: '#FF5DA2', gradient: PINK, img: U('1785682563963-df7952f27708', 900, 500),
@@ -214,20 +214,20 @@ Object.assign(ZONES, {
     specs: { moq: 'One session', lead: 'Start within 3 weeks', regions: 'UK-wide & online', certs: ['ISO 9001', 'Accredited trainers', 'Cyber Essentials'] },
     supplies: [ { kind: 'brand', key: 'out-and-away', what: 'Inclusion training for every Out & Away planner' } ],
     cases: [ { title: 'A 2,000-person retailer in Yorkshire', text: 'Trained 180 store managers and launched a staff network with 300 members.' } ],
-    feed: [ { sub: 'Webinar · 2d', text: 'Free: “Getting pronouns right at work”, 3 December, 12:30.' } ],
+    feed: [ { sub: 'Webinar · 2d', text: 'Free: “Getting pronouns right at work”, 7 January, 12:30.' } ],
     contact: { person: 'Priya Shah, Employer partnerships', response: 'Replies within one working day' } }
 });
 
 /* events in the Events tab */
 gxEvents('pride', [
   { gw: 'pride', zone: 'out-and-away', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Out & Away Live · Pride trips 2027', desc: 'Planners walk through Madrid, Amsterdam and Sitges and answer your questions in the chat.' },
-  { gw: 'pride', type: 'Event', icon: '🧣', time: 'Dec 10', title: 'Trans+ winter social, Manchester', desc: 'Manchester Queer Social: hot drinks, games and good company in the Northern Quarter. All welcome.' },
-  { gw: 'pride', zone: 'proud-threads', type: 'Sale', icon: '🧶', time: 'Dec 4', title: 'Proud Friday at Proud Threads', desc: 'A fifth off everything, and the youth-charity donation doubled.' },
-  { gw: 'pride', zone: 'spectrum-books', type: 'Event', icon: '📚', time: 'Nov 28', title: 'Queer book club online', desc: 'Spectrum Books: this month’s pick, with the author for the last half hour.' },
-  { gw: 'pride', type: 'Event', icon: '🎗️', time: 'Dec 1', title: 'World AIDS Day: red ribbon walk, London', desc: 'Out & About walks from King’s Cross to remember, and raises money for HIV charities.' },
-  { gw: 'pride', type: 'Event', icon: '💼', time: 'Dec 3', title: 'Getting pronouns right at work: free webinar', desc: 'Open Door Workplace Inclusion, 12:30. For managers and colleagues.' },
-  { gw: 'pride', type: 'Event', icon: '🥞', time: 'Dec 12', title: 'Christmas drag brunch, Brighton', desc: 'Hosted by Ruby Lux: pancakes, carols with a twist, no dress code.' },
-  { gw: 'pride', zone: 'kin-cards', type: 'Deadline', icon: '🎄', time: 'Dec 18', title: 'Last order for Christmas cards', desc: 'Kin & Co. Cards: order by midnight for delivery before Christmas.' }
+  { gw: 'pride', type: 'Event', icon: '🧣', time: 'Jan 7', title: 'Trans+ winter social, Manchester', desc: 'Manchester Queer Social: hot drinks, games and good company in the Northern Quarter. All welcome.' },
+  { gw: 'pride', zone: 'proud-threads', type: 'Sale', icon: '🧶', time: 'Jan 8', title: 'Proud Friday at Proud Threads', desc: 'A fifth off everything, and the youth-charity donation doubled.' },
+  { gw: 'pride', zone: 'spectrum-books', type: 'Event', icon: '📚', time: 'Dec 19', title: 'Queer book club online', desc: 'Spectrum Books: this month’s pick, with the author for the last half hour.' },
+  { gw: 'pride', type: 'Event', icon: '🎗️', time: 'Dec 22', title: 'Winter solidarity walk, London', desc: 'Out & About walks from King’s Cross and raises money for HIV charities.' },
+  { gw: 'pride', type: 'Event', icon: '💼', time: 'Jan 7', title: 'Getting pronouns right at work: free webinar', desc: 'Open Door Workplace Inclusion, 12:30. For managers and colleagues.' },
+  { gw: 'pride', type: 'Event', icon: '🥞', time: 'Dec 19', title: 'Christmas drag brunch, Brighton', desc: 'Hosted by Ruby Lux: pancakes, carols with a twist, no dress code.' },
+  { gw: 'pride', zone: 'kin-cards', type: 'Deadline', icon: '🎄', time: 'Dec 21', title: 'Last order for Christmas cards', desc: 'Kin & Co. Cards: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /PRIDEXX ═════════ */

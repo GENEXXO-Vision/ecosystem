@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'wet', label: 'Wet food', icon: '🍗' }, { key: 'boxes', label: 'Taster boxes', icon: '📦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Kitten-sized chunks: the <b>Kitten Recipe</b>, for the first year.', img: U('1529778873920-4da4926a72c2', 800, 440), eng: '♡ 7.8K · 💬 640', product: 2 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a free taster box', when: 'Dec 4 · All day', desc: 'A free taster box with any order of two cases.', registered: 4120, capacity: 10000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a free taster box', when: 'Dec 26 · All day', desc: 'A free taster box with any order of two cases.', registered: 4120, capacity: 10000 } ],
     about: { founded: 'Frome · 2016', story: 'A vet nurse and a chef who wanted cat food made like proper food. Every recipe is checked by our vet nutritionist.', milestones: [['2016', 'The first recipe'], ['2022', 'Senior Recipe'], ['2026', 'Brand Zone on CatXX']], values: ['Complete and balanced', 'Small batches', 'Checked by a vet nutritionist'] } }),
 
   'litterly': brand({ key: 'litterly', name: 'Litterly', color: '#2F7E73', gradient: TEAL, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'litter', label: 'Litter', icon: '🌱' }, { key: 'subscription', label: 'Subscriptions', icon: '📦' }, { key: 'trays', label: 'Trays', icon: '🚪' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Low-dust, light and plant-based: <b>Pea Fibre Litter</b>.', img: U('1676053922722-9917810bc23b', 800, 440), eng: '♡ 3.4K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Litter Q&A with a vet nurse', when: 'Dec 2 · 19:00', desc: 'Trays, litter types and what changes in the tray can mean.', registered: 860, capacity: 2500 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Litter Q&A with a vet nurse', when: 'Dec 23 · 19:00', desc: 'Trays, litter types and what changes in the tray can mean.', registered: 860, capacity: 2500 } ],
     about: { founded: 'Norwich · 2019', story: 'Made from pea fibre left over from food processing in East Anglia.', milestones: [['2019', 'The first bag'], ['2024', 'Subscriptions'], ['2026', 'Brand Zone on CatXX']], values: ['Plant-based', 'Low dust', 'Delivered, not carried'] } }),
 
   'pounce-play': brand({ key: 'pounce-play', name: 'Pounce Play', color: '#B39470', gradient: CREAM, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'toys', label: 'Toys', icon: '🪶' }, { key: 'feeders', label: 'Feeders', icon: '🧩' }, { key: 'gifts', label: 'Gifts', icon: '🎄' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'The <b>Advent Calendar</b> is back. Twenty-four doors, one very interested kitten.', img: U('1764323170445-37743bbb2ec1', 800, 440), eng: '♡ 4.2K · 💬 320', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 17 · 23:59', desc: 'Order by midnight on 17 December for delivery before Christmas.', registered: 980, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas delivery', when: 'Dec 24 · 23:59', desc: 'Order by midnight on 24 December for delivery before Christmas.', registered: 980, capacity: 3000 } ],
     about: { founded: 'Bristol · 2018', story: 'A behaviourist and a designer making toys that let indoor cats hunt, safely.', milestones: [['2018', 'The first den'], ['2023', 'Puzzle feeders'], ['2026', 'Brand Zone on CatXX']], values: ['Enrichment first', 'Safe by design', 'Recyclable where possible'] } }),
 
   'feline-feed-mills': { key: 'feline-feed-mills', kind: 'business', gw: 'cat', name: 'Feline Feed Mills', color: '#6D28D9', gradient: VIOLET, img: U('1757430757969-3d2b92025097', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('cat', [
   { gw: 'cat', zone: 'purrch', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Purrch Live · Build a catio with us', desc: 'A Garden Catio goes up in an afternoon, with workshop cats supervising.' },
-  { gw: 'cat', type: 'Event', icon: '🐾', time: 'Dec 2', title: 'Ask a behaviourist live', desc: 'Cat Lounge with Hannah Price: scratching, spraying and cats who don’t get on.' },
-  { gw: 'cat', zone: 'tabby-kitchen', type: 'Sale', icon: '🍗', time: 'Dec 4', title: 'Tabby Kitchen Christmas sale', desc: 'A free taster box with any order of two cases.' },
-  { gw: 'cat', type: 'Event', icon: '🏠', time: 'Dec 4', title: 'New foster training, Cardiff', desc: 'Cardiff Cat Rescue Volunteers: learn to foster. All costs covered.' },
-  { gw: 'cat', zone: 'litterly', type: 'Event', icon: '🌱', time: 'Dec 2', title: 'Litter Q&A with a vet nurse', desc: 'Trays, litter and what changes in the tray can mean.' },
-  { gw: 'cat', type: 'Event', icon: '🎄', time: 'Dec 3', title: 'Cats vs Christmas trees photo contest', desc: 'Cat Lounge: show us the chaos. Winners chosen by vote.' },
-  { gw: 'cat', type: 'Event', icon: '❤️', time: 'Dec 5', title: 'Christmas adoption day, Cardiff', desc: 'Meet cats looking for homes, with the rescue team on hand.' },
-  { gw: 'cat', zone: 'pounce-play', type: 'Deadline', icon: '🎁', time: 'Dec 17', title: 'Last order for Christmas toys', desc: 'Pounce Play: order by midnight for delivery before Christmas.' }
+  { gw: 'cat', type: 'Event', icon: '🐾', time: 'Dec 23', title: 'Ask a behaviourist live', desc: 'Cat Lounge with Hannah Price: scratching, spraying and cats who don’t get on.' },
+  { gw: 'cat', zone: 'tabby-kitchen', type: 'Sale', icon: '🍗', time: 'Dec 26', title: 'Tabby Kitchen Boxing Day sale', desc: 'A free taster box with any order of two cases.' },
+  { gw: 'cat', type: 'Event', icon: '🏠', time: 'Jan 8', title: 'New foster training, Cardiff', desc: 'Cardiff Cat Rescue Volunteers: learn to foster. All costs covered.' },
+  { gw: 'cat', zone: 'litterly', type: 'Event', icon: '🌱', time: 'Dec 23', title: 'Litter Q&A with a vet nurse', desc: 'Trays, litter and what changes in the tray can mean.' },
+  { gw: 'cat', type: 'Event', icon: '🎄', time: 'Dec 24', title: 'Cats vs Christmas trees photo contest', desc: 'Cat Lounge: show us the chaos. Winners chosen by vote.' },
+  { gw: 'cat', type: 'Event', icon: '❤️', time: 'Dec 19', title: 'Christmas adoption day, Cardiff', desc: 'Meet cats looking for homes, with the rescue team on hand.' },
+  { gw: 'cat', zone: 'pounce-play', type: 'Deadline', icon: '🎁', time: 'Dec 24', title: 'Last order for Christmas toys', desc: 'Pounce Play: order by midnight for delivery before Christmas.' }
 ]);
 })();
 /* ═════════ /CATXX ═════════ */

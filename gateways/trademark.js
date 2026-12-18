@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'naming', label: 'Naming', icon: '⚡' }, { key: 'checks', label: 'Checks', icon: '✅' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'A shop corner and a name still to find. A <b>Naming Workshop</b> starts with what makes you different.', img: U('1573612665222-8112c04e17c6', 800, 440), eng: '♡ 3.8K · 💬 240', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Naming workshop for founders', when: 'Dec 9 · 18:30', desc: 'Live online, two hours.', registered: 420, capacity: 1000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Naming workshop for founders', when: 'Dec 30 · 18:30', desc: 'Live online, two hours.', registered: 420, capacity: 1000 } ],
     about: { founded: 'York · 2016', story: 'Writers and researchers who think a good name should be both memorable and protectable.', milestones: [['2016', 'First name'], ['2022', 'Name Sprint'], ['2026', 'Brand Zone on TrademarkXX']], values: ['Distinctive first', 'Search early', 'Honest shortlists'] } }),
 
   'logobench': brand({ key: 'logobench', name: 'Logobench', color: '#9D174D', gradient: ROSE, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'logos', label: 'Logos', icon: '✏️' }, { key: 'refresh', label: 'Refresh & checks', icon: '🔄' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'A new mark, tested on the screen. <b>Logo Starter</b>, three original routes.', img: U('1776278806688-64ef6a7e2cc5', 800, 440), eng: '♡ 3.4K · 💬 200', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'New-year launch: Logo Starter 15% off', when: 'Dec 3 · All week', desc: 'For businesses launching in January.', registered: 360, capacity: 1000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'New-year launch: Logo Starter 15% off', when: 'Jan 7 · All week', desc: 'For businesses launching in January.', registered: 360, capacity: 1000 } ],
     about: { founded: 'Bristol · 2018', story: 'Designers who only make original marks, and work alongside attorneys so founders don’t get caught out.', milestones: [['2018', 'First logo'], ['2023', 'Full Identity'], ['2026', 'Brand Zone on TrademarkXX']], values: ['Original work', 'Clear files', 'Protect early'] } }),
 
   'markwatch': brand({ key: 'markwatch', name: 'Markwatch', color: '#047857', gradient: MINT, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'watch', label: 'Watching', icon: '👀' }, { key: 'reminders', label: 'Reminders', icon: '⏰' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'An old shop front, a name used for a hundred years. <b>Watch, One Mark</b> helps keep yours.', img: U('1636668150626-e5ddfcb5c3c3', 800, 440), eng: '♡ 2.8K · 💬 160', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'What to do when an alert arrives', when: 'Dec 10 · 12:30', desc: 'A short live session.', registered: 240, capacity: 800 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'What to do when an alert arrives', when: 'Jan 7 · 12:30', desc: 'A short live session.', registered: 240, capacity: 800 } ],
     about: { founded: 'London · 2020', story: 'Engineers and attorneys building simple watching tools for small businesses.', milestones: [['2020', 'First alert'], ['2024', 'Renewal reminders'], ['2026', 'Brand Zone on TrademarkXX']], values: ['Simple alerts', 'Fair prices', 'Refer to attorneys'] } }),
 
   'startline-business-hub': { key: 'startline-business-hub', kind: 'business', gw: 'trademark', name: 'Startline Business Hub', color: '#A16207', gradient: GOLD, img: U('1787532378729-fe4241197405', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('trademark', [
   { gw: 'trademark', zone: 'brightmark-ip', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Brightmark Live · can I trademark my business name?', desc: 'Founders’ questions answered. General information only.' },
-  { gw: 'trademark', type: 'Event', icon: '🙋', time: 'Dec 2', title: 'Live: “Can I trademark my business name?”', desc: 'Small Brands, Big Names. Experiences, not advice.' },
-  { gw: 'trademark', zone: 'logobench', type: 'Sale', icon: '✏️', time: 'Dec 3', title: 'New-year launch: Logo Starter 15% off', desc: 'For businesses launching in January.' },
-  { gw: 'trademark', type: 'Event', icon: '☕', time: 'Dec 4', title: 'Manchester Makers: name feedback night', desc: 'Coffee and honest feedback.' },
-  { gw: 'trademark', type: 'Event', icon: '🔎', time: 'Dec 8', title: 'Search before you design, with Priya Shah', desc: 'Why the name comes before the logo.' },
-  { gw: 'trademark', zone: 'namecraft-studio', type: 'Event', icon: '🧠', time: 'Dec 9', title: 'Naming workshop for founders', desc: 'Live online, two hours.' },
-  { gw: 'trademark', zone: 'markwatch', type: 'Event', icon: '👀', time: 'Dec 10', title: 'What to do when an alert arrives', desc: 'A short live session.' },
-  { gw: 'trademark', type: 'Event', icon: '🚀', time: 'Dec 11', title: 'Founder session with Leo Grant', desc: 'Plan your next ninety days.' }
+  { gw: 'trademark', type: 'Event', icon: '🙋', time: 'Dec 23', title: 'Live: “Can I trademark my business name?”', desc: 'Small Brands, Big Names. Experiences, not advice.' },
+  { gw: 'trademark', zone: 'logobench', type: 'Sale', icon: '✏️', time: 'Jan 7', title: 'New-year launch: Logo Starter 15% off', desc: 'For businesses launching in January.' },
+  { gw: 'trademark', type: 'Event', icon: '☕', time: 'Jan 8', title: 'Manchester Makers: name feedback night', desc: 'Coffee and honest feedback.' },
+  { gw: 'trademark', type: 'Event', icon: '🔎', time: 'Dec 29', title: 'Search before you design, with Priya Shah', desc: 'Why the name comes before the logo.' },
+  { gw: 'trademark', zone: 'namecraft-studio', type: 'Event', icon: '🧠', time: 'Dec 30', title: 'Naming workshop for founders', desc: 'Live online, two hours.' },
+  { gw: 'trademark', zone: 'markwatch', type: 'Event', icon: '👀', time: 'Jan 7', title: 'What to do when an alert arrives', desc: 'A short live session.' },
+  { gw: 'trademark', type: 'Event', icon: '🚀', time: 'Jan 8', title: 'Founder session with Leo Grant', desc: 'Plan your next ninety days.' }
 ]);
 })();
 /* ═════════ /TRADEMARKXX ═════════ */

@@ -114,7 +114,7 @@ GATEWAYS.camera = {
       text: 'The <b>Halden M6</b>: a medium-format camera with a waist-level finder, designed in Edinburgh. Slow down and look down.',
       img: U('1763315152539-06fc234b526c', 800, 600), eng: '♡ 16.4K · 💬 1.3K · ↗ 2.4K' },
     { av: 'SL', avBg: STEEL, author: 'Silverline Film Lab', sub: 'Brand Zone · 1h ago', badge: 'BRAND ZONE',
-      text: 'Send us your rolls by 9 December and your scans are back before Christmas. Every roll developed by hand in Brighton.',
+      text: 'Send us your rolls by 23 December and your scans are back before Christmas. Every roll developed by hand in Brighton.',
       img: U('1766039132515-ea88dc3950bd', 800, 600), eng: '♡ 5.2K · 💬 420 · ↗ 380' },
     { av: 'DA', avBg: NIGHT, author: '@first_dslr_dani', sub: 'Learn · 2h ago', badge: 'COMMUNITY',
       text: 'Shutter at 1/1000 and my camera is somehow frozen mid-air. (My friend threw it. It was fine. Don’t do this.)',
@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'develop', label: 'Develop', icon: '🎞️' }, { key: 'prints', label: 'Prints', icon: '🖼️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Twelve hundred rolls through the lab this week. <b>Develop and Scan</b>, back in five days.', img: U('1772441936553-31bf98952dfc', 800, 440), eng: '♡ 5.2K · 💬 420', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last day to send film for Christmas', when: 'Dec 9 · 17:00', desc: 'Post your rolls by 9 December and your scans are back before Christmas.', registered: 1840, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last day to send film for Christmas', when: 'Dec 23 · 17:00', desc: 'Post your rolls by 23 December and your scans are back before Christmas.', registered: 1840, capacity: 5000 } ],
     about: { founded: 'Brighton · 2014', story: 'A darkroom in a Brighton basement that started developing friends’ film. Now 60,000 rolls a year.', milestones: [['2014', 'The first roll'], ['2020', 'High-resolution scans'], ['2026', 'Brand Zone on CameraXX']], values: ['Developed by hand', 'Chemicals recycled', 'Free return postage'] } }),
 
   'strap-satchel': brand({ key: 'strap-satchel', name: 'Strap & Satchel', color: '#B45309', gradient: AMBER, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'bags', label: 'Bags', icon: '👜' }, { key: 'straps', label: 'Straps', icon: '🎗️' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'The <b>Walker Shoulder Bag</b>, out on the streets of Bangkok with a customer.', img: U('1493863641943-9b68992a8d07', 800, 440), eng: '♡ 3.6K · 💬 260', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a quarter off straps', when: 'Dec 4 · All day', desc: 'A quarter off every strap, for one day.', registered: 1460, capacity: 4000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a quarter off straps', when: 'Dec 26 · All day', desc: 'A quarter off every strap, for one day.', registered: 1460, capacity: 4000 } ],
     about: { founded: 'Walsall · 2015', story: 'A saddlery family in England’s leather town who started making camera straps for a photographer friend.', milestones: [['2015', 'The first strap'], ['2021', 'Waxed canvas bags'], ['2026', 'Brand Zone on CameraXX']], values: ['Made in Walsall', 'Repairs for life', 'Vegetable-tanned leather'] } }),
 
   'shutter-school': brand({ key: 'shutter-school', name: 'Shutter School', color: '#14B8A6', gradient: TEAL, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'courses', label: 'Courses', icon: '🎓' }, { key: 'gifts', label: 'Gifts', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Day 1 of <b>Off Auto in 30 Days</b>: hold the camera properly. You’d be surprised.', img: U('1556103255-4443dbae8e5a', 800, 440), eng: '♡ 2.6K · 💬 190', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Live photo critique', when: 'Dec 2 · 19:00', desc: 'Send a photo and our tutors critique it live.', registered: 2860, capacity: 6000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Live photo critique', when: 'Dec 23 · 19:00', desc: 'Send a photo and our tutors critique it live.', registered: 2860, capacity: 6000 } ],
     about: { founded: 'Bristol · 2017', story: 'Three photography teachers who wanted lessons short enough to fit into a lunch break.', milestones: [['2017', 'The first course'], ['2022', '100,000 students'], ['2026', 'Brand Zone on CameraXX']], values: ['Any camera', 'Plain English', 'Real feedback'] } }),
 
   'northlight-print': { key: 'northlight-print', kind: 'business', gw: 'camera', name: 'Northlight Print Studio', color: '#94A3B8', gradient: STEEL, img: U('1497316730643-415fac54a2af', 900, 500),
@@ -219,12 +219,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('camera', [
   { gw: 'camera', zone: 'halden-cameras', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Halden Live · Golden hour in the Lake District', desc: 'The winter sunset above Buttermere, shot live with settings on screen.' },
-  { gw: 'camera', type: 'Event', icon: '🌃', time: 'Dec 2', title: 'Night photowalk, Merchant City', desc: 'Glasgow Photowalks: city lights, tripods optional.' },
-  { gw: 'camera', zone: 'strap-satchel', type: 'Sale', icon: '🎗️', time: 'Dec 4', title: 'Strap & Satchel Christmas sale', desc: 'A quarter off every strap, for one day.' },
-  { gw: 'camera', type: 'Event', icon: '🌅', time: 'Nov 28', title: 'Golden hour challenge', desc: 'Golden Hour Club: one photo at golden hour, wherever you are.' },
-  { gw: 'camera', zone: 'shutter-school', type: 'Event', icon: '🎓', time: 'Dec 2', title: 'Live photo critique', desc: 'Shutter School tutors critique your photos live.' },
-  { gw: 'camera', type: 'Event', icon: '🎄', time: 'Dec 5', title: 'Christmas lights photowalk, Glasgow', desc: 'Glasgow Photowalks from George Square at dusk.' },
-  { gw: 'camera', zone: 'silverline-lab', type: 'Deadline', icon: '🎞️', time: 'Dec 9', title: 'Last day to send film for Christmas', desc: 'Silverline Film Lab: post your rolls by 5pm.' },
+  { gw: 'camera', type: 'Event', icon: '🌃', time: 'Dec 23', title: 'Night photowalk, Merchant City', desc: 'Glasgow Photowalks: city lights, tripods optional.' },
+  { gw: 'camera', zone: 'strap-satchel', type: 'Sale', icon: '🎗️', time: 'Dec 26', title: 'Strap & Satchel Boxing Day sale', desc: 'A quarter off every strap, for one day.' },
+  { gw: 'camera', type: 'Event', icon: '🌅', time: 'Dec 19', title: 'Golden hour challenge', desc: 'Golden Hour Club: one photo at golden hour, wherever you are.' },
+  { gw: 'camera', zone: 'shutter-school', type: 'Event', icon: '🎓', time: 'Dec 23', title: 'Live photo critique', desc: 'Shutter School tutors critique your photos live.' },
+  { gw: 'camera', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Christmas lights photowalk, Glasgow', desc: 'Glasgow Photowalks from George Square at dusk.' },
+  { gw: 'camera', zone: 'silverline-lab', type: 'Deadline', icon: '🎞️', time: 'Dec 23', title: 'Last day to send film for Christmas', desc: 'Silverline Film Lab: post your rolls by 5pm.' },
   { gw: 'camera', type: 'Event', icon: '☀️', time: 'Dec 21', title: 'Solstice sunrise shoot', desc: 'Golden Hour Club: the shortest day, the latest sunrise.' }
 ]);
 })();

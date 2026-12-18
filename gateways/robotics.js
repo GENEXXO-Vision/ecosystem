@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'motors', label: 'Motors', icon: '⚙️' }, { key: 'sensors', label: 'Sensors & tools', icon: '📡' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Steady hands, lead-free solder, glasses on. The <b>Soldering Starter Set</b>.', img: U('1581090465980-58ea88b43443', 800, 440), eng: '♡ 5.6K · 💬 380', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 25% off sensor packs', when: 'Dec 4 · All day', desc: 'A quarter off every sensor pack, today only.', registered: 1620, capacity: 4500 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 25% off sensor packs', when: 'Dec 26 · All day', desc: 'A quarter off every sensor pack, today only.', registered: 1620, capacity: 4500 } ],
     about: { founded: 'Sheffield · 2009', story: 'An electronics shop that grew up with the maker movement.', milestones: [['2009', 'The first shop'], ['2018', 'Smart servos'], ['2026', 'Brand Zone on RoboticsXX']], values: ['Next-day parts', 'Clear datasheets', 'Help from engineers'] } }),
 
   'cobotic': brand({ key: 'cobotic', name: 'Cobotic', color: '#94A3B8', gradient: STEELG, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'arms', label: 'Arms', icon: '🦾' }, { key: 'tools', label: 'Grippers & safety', icon: '✋' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'White room, quiet hum, careful moves. A <b>Cobotic Arm 5</b> on show in our test lab.', img: U('1655393001768-d946c97d6fd1', 800, 440), eng: '♡ 7.6K · 💬 540', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Open day: try a cobot', when: 'Dec 4 · 10:00', desc: 'Teach an arm a task by hand, at our Coventry lab.', registered: 640, capacity: 1600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Open day: try a cobot', when: 'Jan 8 · 10:00', desc: 'Teach an arm a task by hand, at our Coventry lab.', registered: 640, capacity: 1600 } ],
     about: { founded: 'Coventry · 2017', story: 'Automation engineers who wanted small factories to have robots too.', milestones: [['2017', 'The first arm'], ['2023', 'Soft grippers'], ['2026', 'Brand Zone on RoboticsXX']], values: ['Safety first', 'Easy to teach', 'Built to last'] } }),
 
   'printbay': brand({ key: 'printbay', name: 'Printbay', color: '#FB7185', gradient: CORAL, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'printers', label: 'Printers', icon: '🖨️' }, { key: 'materials', label: 'Filament & files', icon: '🧵' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'Late night in the workshop, wires everywhere, brackets fresh off the <b>Printbay Home</b>.', img: U('1777153184385-cff867582a1c', 800, 440), eng: '♡ 3.6K · 💬 240', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Print a robot hand, live', when: 'Dec 9 · 19:00', desc: 'Print and assemble a simple robot hand together.', registered: 820, capacity: 2400 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Print a robot hand, live', when: 'Dec 30 · 19:00', desc: 'Print and assemble a simple robot hand together.', registered: 820, capacity: 2400 } ],
     about: { founded: 'Bristol · 2015', story: 'Makers who wanted a 3D printer that just works.', milestones: [['2015', 'The first printer'], ['2022', 'Printbay Class'], ['2026', 'Brand Zone on RoboticsXX']], values: ['Reliable', 'Safe for classrooms', 'Repairable'] } }),
 
   'axis-automation': { key: 'axis-automation', kind: 'business', gw: 'robotics', name: 'Axis Automation', color: '#22D3EE', gradient: CYAN, img: U('1535378273068-9bb67d5beacd', 900, 500),
@@ -220,12 +220,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('robotics', [
   { gw: 'robotics', zone: 'tinkerbot', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Tinkerbot Live · a class builds its first robot', desc: 'A Year 7 class meets its robot and builds a line follower.' },
-  { gw: 'robotics', zone: 'servoline', type: 'Sale', icon: '📡', time: 'Dec 4', title: 'Servoline Christmas sale', desc: '25% off every sensor pack.' },
-  { gw: 'robotics', type: 'Event', icon: '🛤️', time: 'Dec 2', title: 'Build Night: line followers', desc: 'Robot Builders build together, online.' },
-  { gw: 'robotics', zone: 'cobotic', type: 'Event', icon: '🦾', time: 'Dec 4', title: 'Open day: try a cobot', desc: 'Teach an arm a task by hand in Coventry.' },
-  { gw: 'robotics', type: 'Event', icon: '⚽', time: 'Dec 6', title: 'Robot football night, Coventry', desc: 'Coventry Robot Club plays robot football.' },
-  { gw: 'robotics', zone: 'printbay', type: 'Event', icon: '✋', time: 'Dec 9', title: 'Print a robot hand, live', desc: 'Print and assemble a simple hand together.' },
-  { gw: 'robotics', type: 'Event', icon: '🎄', time: 'Dec 16', title: 'Show and tell: winter builds', desc: 'Robot Builders share their latest robots.' },
+  { gw: 'robotics', zone: 'servoline', type: 'Sale', icon: '📡', time: 'Dec 26', title: 'Servoline Boxing Day sale', desc: '25% off every sensor pack.' },
+  { gw: 'robotics', type: 'Event', icon: '🛤️', time: 'Dec 23', title: 'Build Night: line followers', desc: 'Robot Builders build together, online.' },
+  { gw: 'robotics', zone: 'cobotic', type: 'Event', icon: '🦾', time: 'Jan 8', title: 'Open day: try a cobot', desc: 'Teach an arm a task by hand in Coventry.' },
+  { gw: 'robotics', type: 'Event', icon: '⚽', time: 'Dec 27', title: 'Robot football night, Coventry', desc: 'Coventry Robot Club plays robot football.' },
+  { gw: 'robotics', zone: 'printbay', type: 'Event', icon: '✋', time: 'Dec 30', title: 'Print a robot hand, live', desc: 'Print and assemble a simple hand together.' },
+  { gw: 'robotics', type: 'Event', icon: '🎄', time: 'Jan 6', title: 'Show and tell: winter builds', desc: 'Robot Builders share their latest robots.' },
   { gw: 'robotics', type: 'Event', icon: '💡', time: 'Dec 20', title: 'Christmas build: light-up robots', desc: 'Coventry Robot Club, families welcome.' }
 ]);
 })();

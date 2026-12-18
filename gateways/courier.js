@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'bikes', label: 'Bikes', icon: '🚲' }, { key: 'lease', label: 'Lease', icon: '📝' }, { key: 'parts', label: 'Parts', icon: '🔋' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Loaded to the top and parked by the steps for the last drops. The <b>Hauler</b> carries more than you’d think.', img: U('1768385957618-fc3fa6c80768', 800, 440), eng: '♡ 7.4K · 💬 540', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Cargo bike test ride day', when: 'Dec 5 · 10:00', desc: 'Ride a loaded Hauler round a city course.', registered: 380, capacity: 800 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Cargo bike test ride day', when: 'Jan 2 · 10:00', desc: 'Ride a loaded Hauler round a city course.', registered: 380, capacity: 800 } ],
     about: { founded: 'Cambridge · 2016', story: 'A bike builder and a courier who were sure a bike could do a van’s job in town.', milestones: [['2016', 'The first Hauler'], ['2023', '5,000 on the road'], ['2026', 'Brand Zone on CourierXX']], values: ['Built to be repaired', 'Tested by couriers', 'Cleaner city air'] } }),
 
   'boxwell': brand({ key: 'boxwell', name: 'Boxwell Packaging', color: '#A16207', gradient: KRAFT, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'boxes', label: 'Boxes', icon: '📦' }, { key: 'mailers', label: 'Mailers', icon: '✉️' }, { key: 'tape', label: 'Tape', icon: '🧻' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Packed and ready to go out the door. <b>Paper mailers</b> and boxes for the Christmas rush.', img: U('1769355104335-acef3aa4c9b6', 800, 440), eng: '♡ 4.8K · 💬 290', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 30% off packaging', when: 'Dec 4 · All day', desc: 'Boxes, mailers and tape, a third off, one day only.', registered: 1840, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 30% off packaging', when: 'Dec 26 · All day', desc: 'Boxes, mailers and tape, a third off, one day only.', registered: 1840, capacity: 5000 } ],
     about: { founded: 'Kent · 2012', story: 'A family box-maker that switched to recycled board and never looked back.', milestones: [['2012', 'The first recycled box'], ['2020', 'Plastic-free across the range'], ['2026', 'Brand Zone on CourierXX']], values: ['Made from old boxes', 'Plastic-free', 'Small-shop prices'] } }),
 
   'tailwind-kit': brand({ key: 'tailwind-kit', name: 'Tailwind Courier Kit', color: '#475569', gradient: SLATE, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'bags', label: 'Bags', icon: '🎒' }, { key: 'clothing', label: 'Clothing', icon: '🧥' }, { key: 'lights', label: 'Lights', icon: '🔦' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Last drop of the night, box on the back, <b>Storm Jacket</b> keeping the rain out.', img: U('1617347454431-f49d7ff5c3b1', 800, 440), eng: '♡ 3.2K · 💬 180', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: 25% off winter kit', when: 'Dec 4 · All day', desc: 'A quarter off jackets, gloves and lights.', registered: 860, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: 25% off winter kit', when: 'Dec 26 · All day', desc: 'A quarter off jackets, gloves and lights.', registered: 860, capacity: 3000 } ],
     about: { founded: 'Glasgow · 2014', story: 'A courier who got tired of soggy bags and started sewing better ones.', milestones: [['2014', 'The first bag'], ['2021', 'The Storm Jacket'], ['2026', 'Brand Zone on CourierXX']], values: ['Tested in Glasgow rain', 'Repairs for life', 'Be seen'] } }),
 
   'sortline-automation': { key: 'sortline-automation', kind: 'business', gw: 'courier', name: 'Sortline Automation', color: '#15803D', gradient: ROUTE, img: U('1689942010216-dc412bb1e7a9', 900, 500),
@@ -219,13 +219,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('courier', [
   { gw: 'courier', zone: 'parcelwise', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Parcelwise Live · peak night in the hub', desc: 'A million parcels before breakfast: inside the sorting hub on the first night of peak.' },
-  { gw: 'courier', type: 'Event', icon: '🎙️', time: 'Dec 3', title: 'Peak season survival: live Q&A', desc: 'Couriers United: experienced drivers and riders answer questions.' },
-  { gw: 'courier', zone: 'boxwell', type: 'Sale', icon: '📦', time: 'Dec 4', title: 'Boxwell Christmas sale', desc: '30% off boxes, mailers and tape, one day only.' },
-  { gw: 'courier', zone: 'tailwind-kit', type: 'Sale', icon: '🧥', time: 'Dec 4', title: 'Tailwind Christmas sale', desc: '25% off winter jackets, gloves and lights.' },
-  { gw: 'courier', type: 'Event', icon: '🔧', time: 'Dec 1', title: 'Workshop night: winter brakes, Leeds', desc: 'Leeds Cargo Riders learn to check and swap brake pads.' },
-  { gw: 'courier', zone: 'pedalfreight', type: 'Event', icon: '🚲', time: 'Dec 5', title: 'Cargo bike test ride day', desc: 'Ride a loaded Pedalfreight Hauler round a city course.' },
-  { gw: 'courier', type: 'Event', icon: '🎄', time: 'Dec 12', title: 'Christmas lights ride, Leeds', desc: 'Leeds Cargo Riders ride the city’s lights together.' },
-  { gw: 'courier', type: 'Event', icon: '❓', time: 'Dec 16', title: 'Riders’ Christmas quiz', desc: 'Couriers United’s online quiz, after the last drop.' }
+  { gw: 'courier', type: 'Event', icon: '🎙️', time: 'Jan 7', title: 'Peak season survival: live Q&A', desc: 'Couriers United: experienced drivers and riders answer questions.' },
+  { gw: 'courier', zone: 'boxwell', type: 'Sale', icon: '📦', time: 'Dec 26', title: 'Boxwell Boxing Day sale', desc: '30% off boxes, mailers and tape, one day only.' },
+  { gw: 'courier', zone: 'tailwind-kit', type: 'Sale', icon: '🧥', time: 'Dec 26', title: 'Tailwind Boxing Day sale', desc: '25% off winter jackets, gloves and lights.' },
+  { gw: 'courier', type: 'Event', icon: '🔧', time: 'Dec 22', title: 'Workshop night: winter brakes, Leeds', desc: 'Leeds Cargo Riders learn to check and swap brake pads.' },
+  { gw: 'courier', zone: 'pedalfreight', type: 'Event', icon: '🚲', time: 'Jan 2', title: 'Cargo bike test ride day', desc: 'Ride a loaded Pedalfreight Hauler round a city course.' },
+  { gw: 'courier', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Christmas lights ride, Leeds', desc: 'Leeds Cargo Riders ride the city’s lights together.' },
+  { gw: 'courier', type: 'Event', icon: '❓', time: 'Dec 23', title: 'Riders’ Christmas quiz', desc: 'Couriers United’s online quiz, after the last drop.' }
 ]);
 })();
 /* ═════════ /COURIERXX ═════════ */

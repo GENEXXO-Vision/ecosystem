@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'stones', label: 'Loose stones', icon: '💎' }, { key: 'jewellery', label: 'Jewellery', icon: '✨' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Graded, inscribed and ready to set: this week’s <b>lab-grown rounds</b>.', img: U('1599707367072-cd6ada2bc375', 800, 440), eng: '♡ 6.8K · 💬 920', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Natural vs lab-grown: live Q&A', when: 'Dec 3 · 19:00', desc: 'Our gemmologist answers the big question honestly.', registered: 2140, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Natural vs lab-grown: live Q&A', when: 'Jan 7 · 19:00', desc: 'Our gemmologist answers the big question honestly.', registered: 2140, capacity: 5000 } ],
     about: { founded: 'London · 2019', story: 'We grow diamonds in partner labs powered by renewable energy, and grade every one independently.', milestones: [['2019', 'The first stones'], ['2024', '100% renewable power'], ['2026', 'Brand Zone on DiamondXX']], values: ['Graded independently', 'Renewable power', 'Clear about what they are'] } }),
 
   'facet-co': brand({ key: 'facet-co', name: 'Facet & Co.', color: '#D1D5DB', gradient: PLAT, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'rings', label: 'Rings', icon: '💍' }, { key: 'bands', label: 'Bands', icon: '⭕' }, { key: 'services', label: 'Try first', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'A <b>halo solitaire</b> on its way to a proposal in the Lake District.', img: U('1613945407943-59cd755fd69e', 800, 440), eng: '♡ 5.2K · 💬 410', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas proposals', when: 'Dec 1 · 23:59', desc: 'Design by 1 December and we’ll make it in time for Christmas.', registered: 1460, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'Last order for Christmas proposals', when: 'Dec 22 · 23:59', desc: 'Design by 22 December and we’ll make it in time for Christmas.', registered: 1460, capacity: 3000 } ],
     about: { founded: 'Birmingham · 2016', story: 'Jewellers in the Jewellery Quarter who wanted to let people design their own ring from the sofa.', milestones: [['2016', 'The online designer'], ['2023', 'Replica rings to try'], ['2026', 'Brand Zone on DiamondXX']], values: ['Made in the Jewellery Quarter', 'Try before we make', 'Recycled metals'] } }),
 
   'clarity-care': brand({ key: 'clarity-care', name: 'Clarity Care', color: '#E7C46A', gradient: GOLD, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'plans', label: 'Care plans', icon: '🛡️' }, { key: 'kits', label: 'Kits', icon: '🧼' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Hand cream and soap dull a diamond fast. A five-minute clean every month brings it back.', img: U('1762505464756-adda1bd2a343', 800, 440), eng: '♡ 2.4K · 💬 160', product: 1 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free ring checks, Hatton Garden', when: 'Dec 6 · 10:00', desc: 'Bring your ring for a free clean and claw check.', registered: 420, capacity: 600 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Free ring checks, Hatton Garden', when: 'Dec 27 · 10:00', desc: 'Bring your ring for a free clean and claw check.', registered: 420, capacity: 600 } ],
     about: { founded: 'Manchester · 2018', story: 'A jeweller and an insurer who kept seeing diamonds lost to worn claws. We make care easy.', milestones: [['2018', 'The first care plans'], ['2023', '200 partner jewellers'], ['2026', 'Brand Zone on DiamondXX']], values: ['Prevention first', 'Clear cover, no small print surprises', 'Partner jewellers everywhere'] } }),
 
   'schelde-cutting': { key: 'schelde-cutting', kind: 'business', gw: 'diamond', name: 'Schelde Cutting Works', color: '#A5D8FF', gradient: ICE, img: U('1780432036547-39f627240c13', 900, 500),
@@ -202,7 +202,7 @@ Object.assign(ZONES, {
     specs: { moq: 'One stone', lead: '2 to 6 weeks', regions: 'Europe & UK', certs: ['Kimberley Process compliant', 'Responsible jewellery standard', 'ISO 9001'] },
     supplies: [ { kind: 'brand', key: 'hatton-stone', what: 'Natural stones for the Hatton Pear' } ],
     cases: [ { title: 'A 1920s heirloom', text: 'Re-cut a chipped old-mine stone, losing only 6% of its weight.' } ],
-    feed: [ { sub: 'Workshop · 3d', text: 'A record month for pear cuts. Thank you, Hatton Garden.' }, { sub: 'News · 1w', text: 'Christmas: last stones accepted 5 December.' } ],
+    feed: [ { sub: 'Workshop · 3d', text: 'A record month for pear cuts. Thank you, Hatton Garden.' }, { sub: 'News · 1w', text: 'Christmas: last stones accepted 19 December.' } ],
     contact: { person: 'Pieter Janssens, Trade', response: 'Replies within 24 hours' } },
 
   'vault-valuations': { key: 'vault-valuations', kind: 'business', gw: 'diamond', name: 'Vault Valuations', color: '#E7C46A', gradient: GOLD, img: U('1721919850259-2a15f09caeb2', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('diamond', [
   { gw: 'diamond', zone: 'hatton-stone', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Hatton & Stone Live · Design a ring with us', desc: 'Designers sketch rings from viewers’ ideas, live from Hatton Garden.' },
-  { gw: 'diamond', type: 'Event', icon: '💎', time: 'Dec 2', title: 'Ask a gemmologist live', desc: 'Ring Talk with Margaret Hale: your diamond questions, answered independently.' },
-  { gw: 'diamond', zone: 'lumen-lab', type: 'Event', icon: '🧪', time: 'Dec 3', title: 'Natural vs lab-grown: live Q&A', desc: 'Lumen Lab’s gemmologist answers the big question honestly.' },
-  { gw: 'diamond', zone: 'facet-co', type: 'Deadline', icon: '💍', time: 'Dec 1', title: 'Last order for Christmas proposals', desc: 'Facet & Co.: design by midnight and it’s made in time.' },
-  { gw: 'diamond', zone: 'clarity-care', type: 'Event', icon: '🧼', time: 'Dec 6', title: 'Free ring checks, Hatton Garden', desc: 'Clarity Care: a free clean and claw check while you wait.' },
-  { gw: 'diamond', type: 'Event', icon: '🥂', time: 'Dec 3', title: 'Proposal stories night', desc: 'Ring Talk shares the best proposals of the year.' },
-  { gw: 'diamond', type: 'Event', icon: '🎄', time: 'Dec 5', title: 'Jewellery Quarter Christmas open studios', desc: 'Jewellery Quarter Makers open their workshops for a festive trail.' },
-  { gw: 'diamond', type: 'Event', icon: '🛠️', time: 'Dec 10', title: 'Ring care masterclass, Birmingham', desc: 'Ellie Hart on claws, cleaning and when to bring a ring in.' }
+  { gw: 'diamond', type: 'Event', icon: '💎', time: 'Dec 23', title: 'Ask a gemmologist live', desc: 'Ring Talk with Margaret Hale: your diamond questions, answered independently.' },
+  { gw: 'diamond', zone: 'lumen-lab', type: 'Event', icon: '🧪', time: 'Jan 7', title: 'Natural vs lab-grown: live Q&A', desc: 'Lumen Lab’s gemmologist answers the big question honestly.' },
+  { gw: 'diamond', zone: 'facet-co', type: 'Deadline', icon: '💍', time: 'Dec 22', title: 'Last order for Christmas proposals', desc: 'Facet & Co.: design by midnight and it’s made in time.' },
+  { gw: 'diamond', zone: 'clarity-care', type: 'Event', icon: '🧼', time: 'Dec 27', title: 'Free ring checks, Hatton Garden', desc: 'Clarity Care: a free clean and claw check while you wait.' },
+  { gw: 'diamond', type: 'Event', icon: '🥂', time: 'Jan 7', title: 'Proposal stories night', desc: 'Ring Talk shares the best proposals of the year.' },
+  { gw: 'diamond', type: 'Event', icon: '🎄', time: 'Dec 19', title: 'Jewellery Quarter Christmas open studios', desc: 'Jewellery Quarter Makers open their workshops for a festive trail.' },
+  { gw: 'diamond', type: 'Event', icon: '🛠️', time: 'Jan 7', title: 'Ring care masterclass, Birmingham', desc: 'Ellie Hart on claws, cleaning and when to bring a ring in.' }
 ]);
 })();
 /* ═════════ /DIAMONDXX ═════════ */

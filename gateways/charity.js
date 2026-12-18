@@ -163,7 +163,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'events', label: 'Events', icon: '🏃' }, { key: 'training', label: 'Training & kit', icon: '📋' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Down the tree-lined avenue, two kilometres to go. <b>Harbourside 5K</b> spring entries are open.', img: U('1761064039797-837fc97e5c86', 800, 440), eng: '♡ 5.6K · 💬 380', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas Fun Mile', when: 'Dec 13 · 10:00', desc: 'Festive jumpers, Bristol.', registered: 1360, capacity: 3000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'Christmas Fun Mile', when: 'Dec 20 · 10:00', desc: 'Festive jumpers, Bristol.', registered: 1360, capacity: 3000 } ],
     about: { founded: 'Bristol · 2011', story: 'A running club that started organising races so local causes could raise money.', milestones: [['2011', 'First 5K'], ['2019', 'Family Fun Mile'], ['2026', 'Brand Zone on CharityXX']], values: ['Everyone welcome', 'Local causes', 'Volunteers first'] } }),
 
   'second-chapter-shops': brand({ key: 'second-chapter-shops', name: 'Second Chapter Shops', color: '#0F766E', gradient: TEAL, tier: 'Brand Zone',
@@ -177,7 +177,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'clothes', label: 'Clothes', icon: '🧥' }, { key: 'home', label: 'Books & home', icon: '📚' } ],
     feed: [ { type: 'post', sub: 'Brand post · 3h', text: 'A chat over the counter at the Clifton shop. Our <b>Volunteer Shifts</b> are open for January.', img: U('1764173039296-d4eab4cdb4fa', 800, 440), eng: '♡ 3.8K · 💬 220', product: 3 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas Jumper Week', when: 'Dec 7 · All week', desc: 'Preloved festive jumpers in every shop.', registered: 860, capacity: 2400 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas Jumper Week', when: 'Dec 21 · All week', desc: 'Preloved festive jumpers in every shop.', registered: 860, capacity: 2400 } ],
     about: { founded: 'Bristol · 2008', story: 'A small chain of charity shops run almost entirely by volunteers, funding local projects.', milestones: [['2008', 'First shop'], ['2018', 'Six shops'], ['2026', 'Brand Zone on CharityXX']], values: ['Reuse first', 'Volunteers welcome', 'Local good'] } }),
 
   'kindkit': brand({ key: 'kindkit', name: 'Kindkit', color: '#1D4ED8', gradient: BLUE, tier: 'Brand Zone',
@@ -191,7 +191,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'kits', label: 'Kits', icon: '🧤' }, { key: 'events', label: 'Events', icon: '🧁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 5h', text: 'A heart made of tins at the school food drive. Run your own with the <b>Food Drive Kit</b>.', img: U('1782423996504-b7d58b8f2440', 800, 440), eng: '♡ 3.6K · 💬 200', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter kits: 15% off', when: 'Dec 3 · All week', desc: 'Food drive and litter pick kits.', registered: 420, capacity: 1200 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Winter kits: 15% off', when: 'Jan 7 · All week', desc: 'Food drive and litter pick kits.', registered: 420, capacity: 1200 } ],
     about: { founded: 'Nottingham · 2017', story: 'A community organiser who kept buying the same supplies and decided to make kits.', milestones: [['2017', 'First kit'], ['2022', 'Gazebos'], ['2026', 'Brand Zone on CharityXX']], values: ['Practical', 'Reusable', 'Community first'] } }),
 
   'clearbook-accounting': { key: 'clearbook-accounting', kind: 'business', gw: 'charity', name: 'Clearbook Accounting', color: '#0F766E', gradient: TEAL, img: U('1738618141234-1ee52c6475a7', 900, 500),
@@ -220,13 +220,13 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('charity', [
   { gw: 'charity', zone: 'handsup-volunteering', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Handsup Live · the Harbourside 5K start line', desc: 'Runners, walkers, wheelers and two hundred volunteers.' },
-  { gw: 'charity', type: 'Event', icon: '🙋', time: 'Dec 1', title: 'Live: find your volunteering role', desc: 'Volunteers Together, online.' },
-  { gw: 'charity', zone: 'kindkit', type: 'Sale', icon: '🧤', time: 'Dec 3', title: 'Winter kits: 15% off', desc: 'Food drive and litter pick kits.' },
-  { gw: 'charity', type: 'Event', icon: '🌊', time: 'Dec 5', title: 'Bristol Volunteers: river clean-up', desc: 'Gloves on, then a cuppa.' },
-  { gw: 'charity', zone: 'second-chapter-shops', type: 'Sale', icon: '🧶', time: 'Dec 7', title: 'Christmas Jumper Week', desc: 'Preloved festive jumpers in every shop.' },
-  { gw: 'charity', type: 'Event', icon: '💬', time: 'Dec 8', title: 'Say thank you well, with Ruth Mills', desc: 'Fundraising that leaves donors feeling good.' },
-  { gw: 'charity', type: 'Event', icon: '📊', time: 'Dec 10', title: 'New trustees: ask anything', desc: 'Ben Hart on the role and the accounts.' },
-  { gw: 'charity', zone: 'stride-for-good', type: 'Event', icon: '🏃', time: 'Dec 13', title: 'Christmas Fun Mile', desc: 'Festive jumpers, Bristol.' }
+  { gw: 'charity', type: 'Event', icon: '🙋', time: 'Dec 22', title: 'Live: find your volunteering role', desc: 'Volunteers Together, online.' },
+  { gw: 'charity', zone: 'kindkit', type: 'Sale', icon: '🧤', time: 'Jan 7', title: 'Winter kits: 15% off', desc: 'Food drive and litter pick kits.' },
+  { gw: 'charity', type: 'Event', icon: '🌊', time: 'Jan 2', title: 'Bristol Volunteers: river clean-up', desc: 'Gloves on, then a cuppa.' },
+  { gw: 'charity', zone: 'second-chapter-shops', type: 'Sale', icon: '🧶', time: 'Dec 21', title: 'Christmas Jumper Week', desc: 'Preloved festive jumpers in every shop.' },
+  { gw: 'charity', type: 'Event', icon: '💬', time: 'Dec 29', title: 'Say thank you well, with Ruth Mills', desc: 'Fundraising that leaves donors feeling good.' },
+  { gw: 'charity', type: 'Event', icon: '📊', time: 'Jan 7', title: 'New trustees: ask anything', desc: 'Ben Hart on the role and the accounts.' },
+  { gw: 'charity', zone: 'stride-for-good', type: 'Event', icon: '🏃', time: 'Dec 20', title: 'Christmas Fun Mile', desc: 'Festive jumpers, Bristol.' }
 ]);
 })();
 /* ═════════ /CHARITYXX ═════════ */

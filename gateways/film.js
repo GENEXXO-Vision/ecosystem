@@ -162,7 +162,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'membership', label: 'Membership', icon: '🎬' }, { key: 'rentals', label: 'Rentals', icon: '🍿' } ],
     feed: [ { type: 'post', sub: 'Brand post · 4h', text: 'Night one of the <b>December Collection</b>: a black-and-white comedy nobody has seen since 1954.', img: U('1766844649143-af98d71e346b', 800, 440), eng: '♡ 7.8K · 💬 640', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'EVENT', title: 'The December Collection begins', when: 'Dec 1 · 18:00', desc: 'A new film every night of December.', registered: 8460, capacity: 20000 } ],
+    events: [ { zoneEvent: true, tag: 'EVENT', title: 'The December Collection begins', when: 'Dec 22 · 18:00', desc: 'A new film every night of December.', registered: 8460, capacity: 20000 } ],
     about: { founded: 'London · 2016', story: 'Three programmers from independent cinemas who wanted the same care online.', milestones: [['2016', 'The first film'], ['2022', '1,000 films'], ['2026', 'Brand Zone on FilmXX']], values: ['Chosen by hand', 'Filmmakers paid fairly', 'No adverts'] } }),
 
   'clapper-kit': brand({ key: 'clapper-kit', name: 'Clapper Kit', color: '#F2C14E', gradient: GOLD, tier: 'Brand Zone',
@@ -176,7 +176,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'kits', label: 'Kits', icon: '🎬' }, { key: 'sound', label: 'Sound', icon: '🎙️' }, { key: 'light', label: 'Light', icon: '💡' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1h', text: 'Scene one, take one. The <b>First Film Kit</b>, out on a student shoot in Manchester.', img: U('1515634928627-2a4e0dae3ddf', 800, 440), eng: '♡ 6.4K · 💬 520', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'SALE', title: 'Christmas sale: a fifth off kits', when: 'Dec 4 · All day', desc: 'A fifth off every kit, for one day.', registered: 1640, capacity: 5000 } ],
+    events: [ { zoneEvent: true, tag: 'SALE', title: 'Boxing Day sale: a fifth off kits', when: 'Dec 26 · All day', desc: 'A fifth off every kit, for one day.', registered: 1640, capacity: 5000 } ],
     about: { founded: 'Manchester · 2018', story: 'Two film graduates who wished someone had sold them the right kit when they started.', milestones: [['2018', 'The first kit'], ['2023', 'Video lessons'], ['2026', 'Brand Zone on FilmXX']], values: ['Kit that lasts', 'Free lessons', 'Student discounts'] } }),
 
   'short-film-academy': brand({ key: 'short-film-academy', name: 'Short Film Academy', color: '#14B8A6', gradient: INK, tier: 'Brand Zone',
@@ -190,7 +190,7 @@ Object.assign(ZONES, {
     ],
     shopCats: [ { key: 'courses', label: 'Courses', icon: '🎓' }, { key: 'gifts', label: 'Gifts', icon: '🎁' } ],
     feed: [ { type: 'post', sub: 'Brand post · 1d', text: 'Students on set for week eight of <b>Make Your First Short</b>.', img: U('1612544409025-e1f6a56c1152', 800, 440), eng: '♡ 3.2K · 💬 240', product: 0 } ],
-    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'January course: last day to enrol', when: 'Dec 15 · 23:59', desc: 'Enrol by 15 December to start in January.', registered: 280, capacity: 400 } ],
+    events: [ { zoneEvent: true, tag: 'DEADLINE', title: 'January course: last day to enrol', when: 'Jan 5 · 23:59', desc: 'Enrol by 5 January to start in January.', registered: 280, capacity: 400 } ],
     about: { founded: 'Glasgow · 2019', story: 'A film school without the fees: online, with real mentors, and every student finishes a film.', milestones: [['2019', 'The first course'], ['2024', '500 films made'], ['2026', 'Brand Zone on FilmXX']], values: ['Everyone finishes a film', 'Bursaries every term', 'Real mentors'] } }),
 
   'bluebell-stages': { key: 'bluebell-stages', kind: 'business', gw: 'film', name: 'Bluebell Stages', color: '#14B8A6', gradient: INK, img: U('1471341971476-ae15ff5dd4ea', 900, 500),
@@ -219,12 +219,12 @@ Object.assign(ZONES, {
 /* events in the Events tab */
 gxEvents('film', [
   { gw: 'film', zone: 'lantern-cinemas', type: 'Live', icon: '🔴', live: true, time: 'Live Now', title: 'Lantern Live · Q&A with the director of The Quiet Harbour', desc: 'Straight after the screening, live to six cinemas and to you.' },
-  { gw: 'film', type: 'Event', icon: '🎞️', time: 'Nov 30', title: 'Monday screening, Cardiff', desc: 'Cardiff Film Society: a film, then a pub and a good argument.' },
-  { gw: 'film', type: 'Event', icon: '🍿', time: 'Dec 3', title: 'Watch party: film of the week', desc: 'The Film Club watches together online, spoilers tagged.' },
-  { gw: 'film', zone: 'clapper-kit', type: 'Sale', icon: '🎬', time: 'Dec 4', title: 'Clapper Kit Christmas sale', desc: 'A fifth off every filmmaking kit, for one day.' },
-  { gw: 'film', zone: 'reelhouse', type: 'Event', icon: '🎄', time: 'Dec 1', title: 'The December Collection begins', desc: 'Reelhouse: a new film every night of December.' },
-  { gw: 'film', type: 'Event', icon: '🎥', time: 'Dec 7', title: 'Members’ short-film night, Cardiff', desc: 'Cardiff Film Society members screen their own films.' },
-  { gw: 'film', zone: 'short-film-academy', type: 'Deadline', icon: '🎓', time: 'Dec 15', title: 'January course: last day to enrol', desc: 'Short Film Academy: enrol by midnight to start in January.' },
+  { gw: 'film', type: 'Event', icon: '🎞️', time: 'Dec 21', title: 'Monday screening, Cardiff', desc: 'Cardiff Film Society: a film, then a pub and a good argument.' },
+  { gw: 'film', type: 'Event', icon: '🍿', time: 'Jan 7', title: 'Watch party: film of the week', desc: 'The Film Club watches together online, spoilers tagged.' },
+  { gw: 'film', zone: 'clapper-kit', type: 'Sale', icon: '🎬', time: 'Dec 26', title: 'Clapper Kit Boxing Day sale', desc: 'A fifth off every filmmaking kit, for one day.' },
+  { gw: 'film', zone: 'reelhouse', type: 'Event', icon: '🎄', time: 'Dec 22', title: 'The December Collection begins', desc: 'Reelhouse: a new film every night of December.' },
+  { gw: 'film', type: 'Event', icon: '🎥', time: 'Dec 28', title: 'Members’ short-film night, Cardiff', desc: 'Cardiff Film Society members screen their own films.' },
+  { gw: 'film', zone: 'short-film-academy', type: 'Deadline', icon: '🎓', time: 'Jan 5', title: 'January course: last day to enrol', desc: 'Short Film Academy: enrol by midnight to start in January.' },
   { gw: 'film', type: 'Event', icon: '⭐', time: 'Dec 24', title: 'Christmas classics marathon', desc: 'The Film Club: festive films back to back, online, all afternoon.' }
 ]);
 })();
