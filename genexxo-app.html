@@ -1834,6 +1834,24 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true
   .fvstar:hover{transform:scale(1.18); text-shadow:0 0 12px rgba(245,184,0,.65)}
   .fvtab:not(.on):hover{background:rgba(255,255,255,.15)!important; color:#fff!important}
 }
+/* ── Hover colour, desktop with a mouse only (Sean, 19 Dec 2026, -110). --hov / --hov-fg come from hoverSync(). ── */
+@media (hover:hover) and (pointer:fine){
+  .topsearch, #gwStar, .top .favhit, #topBack, .gx-dot, .tab, .ntab.gwbar-arr, .gwp-info-btn, .gwp-chip[onclick], .gwp-more, .cvcap > div:not([title^="Close"]), #edge, #edgeR{
+    transition:background-color .15s ease, color .15s ease, opacity .15s ease, box-shadow .15s ease}
+  .topsearch:hover, #gwStar:hover, .top .favhit:hover, .gwp-info-btn:hover, .ntab.gwbar-arr:hover{
+    background:var(--hov)!important; color:var(--hov-fg)!important; opacity:1!important}
+  .gx-mark:hover .gx-dot{box-shadow:0 0 0 2px var(--hov)}
+  #topBack::before{content:''; position:absolute; left:-11px; right:-12px; top:calc(50% - 17px); height:34px; border-radius:99px; background:var(--hov); opacity:0; transition:opacity .15s ease; z-index:-1}
+  #topBack:hover{opacity:1; color:var(--hov-fg)!important}
+  #topBack:hover::before{opacity:1}
+  #tabbar .tab{border-radius:14px}
+  #tabbar .tab:not(.on):hover{background:var(--hov); color:var(--hov-fg)!important}
+  #tabbar .tab.on:hover{box-shadow:inset 0 -3px 0 var(--hov)}
+  .gwp-chip[onclick]:hover{background:var(--hov)!important; color:var(--hov-fg)!important; border-color:var(--hov)!important; opacity:1!important}
+  .gwp-more:hover{text-decoration:underline; text-underline-offset:3px}
+  .cvcap > div:not([title^="Close"]):hover{background:rgba(255,255,255,.22)}
+  #edge:hover, #edgeR:hover{background:var(--hov)!important; color:var(--hov-fg)!important}
+}
 </style>
 </head>
 <body>
@@ -2816,7 +2834,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-109';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-110';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
@@ -4771,6 +4789,25 @@ function syncUtilOverlay(){
   el.style.setProperty('--search-h', sea ? sea.getBoundingClientRect().height+'px' : '0px');
   lazyMedia();
 }
+/* Hover colour (Sean, 19 Dec 2026, build -110): on desktop, icons light up in the place's own colour when the mouse
+   is over them: a solid circle in the accent with the icon in white (or ink on a light accent), so it reads even where
+   the accent sits close to the bar (BaseballXX red on navy). Gateway → its accent; Brand Zone → the brand's colour;
+   sector → the sector's colour; everywhere else → GENEXXO gold. The CSS only applies to a mouse (hover:hover and
+   pointer:fine); phones are untouched. */
+function hoverSync(gw){
+  let c = '#F5B800';
+  try{
+    if (state.screen==='zone' && state.zone && ZONES[state.zone] && ZONES[state.zone].color) c = ZONES[state.zone].color;
+    else if (gw && gw.theme && gw.theme.accent) c = gw.theme.accent;
+    else if (state.screen==='sector' && state.sector){ const s = sectorOf(state.sector); if (s && s.g) c = washFor(s.g).accent || c; }
+  }catch(e){}
+  const h = String(c).replace('#',''), x = h.length===3 ? h.split('').map(v=>v+v).join('') : h.slice(0,6);
+  const lum = [0,2,4].map(i=>parseInt(x.substr(i,2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);
+  const L = .2126*lum[0]+.7152*lum[1]+.0722*lum[2];
+  const root = document.documentElement.style;
+  root.setProperty('--hov', c);
+  root.setProperty('--hov-fg', L > .45 ? '#111116' : '#fff');
+}
 function tabBar(){
   // The main ecosystem bar (Back·Discover·AI·Events·Profile) now continues UNCHANGED into the
   // brand zones — Feed & Shop moved up to the zone top bar. In a zone the bar re-skins to the
@@ -4782,6 +4819,8 @@ function tabBar(){
   const active = gw ? t.text : '#111116';
   const idle = gw ? `${t.text}5c` : 'rgba(17,17,22,.38)';   // muted, in the gateway's own text color
   const tb = $('tabbar');
+  hoverSync(gw);
+  tb.style.setProperty('--tab-on', active);
   tb.style.background = gw ? `${t.bg}f2` : '';
   tb.style.borderTopColor = gw ? t.cardBorder : '';
   const tabs = [['back','Back'],['discover','Discover'],['ai','AI'],['events','Events'],['profile','Profile']];
