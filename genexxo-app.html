@@ -1851,6 +1851,11 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true
   .gwp-more:hover{text-decoration:underline; text-underline-offset:3px}
   .cvcap > div:not([title^="Close"]):hover{background:rgba(255,255,255,.22)}
   #edge:hover, #edgeR:hover{background:var(--hov)!important; color:var(--hov-fg)!important}
+  /* Cards on Brands · Apps · Pros · Communities · Business (Sean, 19 Dec, -111): same reaction as the feed-page panel
+     cards — an outline in the place's colour — plus the small lift the side cards already had. */
+  .gcard[onclick]{transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease}
+  .gcard[onclick]:hover{border-color:var(--hov)!important; box-shadow:0 0 0 1px var(--hov), 0 12px 26px -16px rgba(0,0,0,.5); transform:translateY(-2px)}
+  .gwa:hover{border-color:var(--hov); box-shadow:0 0 0 2px var(--hov), 0 16px 38px rgba(0,0,0,.45)}
 }
 </style>
 </head>
@@ -2834,7 +2839,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-110';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-111';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
