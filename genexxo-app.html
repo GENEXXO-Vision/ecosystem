@@ -2891,7 +2891,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-113';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-114';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
@@ -4882,10 +4882,10 @@ const slPlural = (n, one, many) => `${n} ${n===1?one:many}`;
 const slText = sel => [...document.querySelectorAll(sel)].map(e=>e.textContent.trim()).filter(t=>t && t.length<34);
 const SL_BOXES = {
   discoverSearch: {
-    sugg: () => slShuffle([...Object.values(GATEWAYS).map(g=>slGwWord(g.name)), ...Object.values(ZONES).map(z=>z.name)]),
+    sugg: () => slShuffle([...Object.values(GATEWAYS).map(g=>slGwWord(g.name)), ...Object.values(ZONES).map(z=>z.name), ...SECTORS.map(s=>s.name)]),
     hl: '#discoverBody .nm, #discoverBody .dm', x: true,
     count: () => { const parts = [...document.querySelectorAll('#discoverBody .gwsec-wide')].map(h=>{ const m=h.textContent.match(/^(.*?) · (\d+)/); if(!m) return '';
-        const n=+m[2], l=m[1].toLowerCase(); return l==='brand zones'?slPlural(n,'brand','brands'):l==='businesses'?slPlural(n,'business','businesses'):slPlural(n,'gateway','gateways'); }).filter(Boolean);
+        const n=+m[2], l=m[1].toLowerCase(); return l==='sectors'?slPlural(n,'sector','sectors'):l==='brand zones'?slPlural(n,'brand','brands'):l==='businesses'?slPlural(n,'business','businesses'):slPlural(n,'gateway','gateways'); }).filter(Boolean);
       if(!parts.length) return 'No matches';
       const box=document.querySelector('#discoverSearch'); const tot=[...document.querySelectorAll('#discoverBody .gwsec-wide')].reduce((s,h)=>s+(+((h.textContent.match(/ · (\d+)/)||[0,0])[1])),0);
       return box && box.parentElement.clientWidth < 460 ? slPlural(tot,'result','results') : parts.join(' · '); } },
@@ -7562,7 +7562,17 @@ function renderDiscover(bodyOnly){
     const bz = brands.filter(b=>b.z.kind!=='business'), biz = brands.filter(b=>b.z.kind==='business');   // businesses get their own head
     const bRows = bz.map(({k,z})=>brandrow(k,z)).join(''), zRows = biz.map(({k,z})=>brandrow(k,z)).join('');
     const gRows = hits.map(h=>gwrow(h.n,h.sk)).join('');
-    inner = (bz.length ? head('Brand Zones', bz.length) + bRows : '')
+    /* Sectors (Sean, 19 Dec 2026, -114): the broadest answer, so they lead; ranked by name, then by their
+       descriptor ("surf" finds Adventure). A row opens the sector's drill-down, exactly as its tile does. */
+    const secs = SECTORS.map(s=>({s, r:brandRank({name:s.name, tagline:(typeof TILE_DESC!=='undefined'&&TILE_DESC[s.name])||''}, q)}))
+      .filter(x=>x.r>=0).sort((a,b)=> a.r-b.r || a.s.name.localeCompare(b.s.name));
+    const sRows = secs.map(({s})=>`<div class="gwrow" style="--c:${accentOf(s)}" onclick="state.discoverQ='';state.discoverSector='${s.key}';render();utilHost().scrollTo(0,0)">
+      <div class="em" style="background:${s.g}">${s.icon}</div>
+      <div style="flex:1;min-width:0"><div class="nm">${s.name}${sectorIsLive(s.key)?'<i class="seclivedot"></i>':''}</div><div class="dm" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${secLine(s)}</div></div>
+      <div class="badge" style="background:${accentOf(s)}1f;color:color-mix(in srgb, ${accentOf(s)} 62%, #111116)">SECTOR</div>
+    </div>`).join('');
+    inner = (secs.length ? head('Sectors', secs.length) + sRows : '')
+          + (bz.length ? head('Brand Zones', bz.length) + bRows : '')
           + (biz.length ? head('Businesses', biz.length) + zRows : '')
           + (hits.length   ? head('Gateways', hits.length) + gRows : '')
           || `<div class="empty">Nothing matches “${escHtml(state.discoverQ)}”</div>`;
