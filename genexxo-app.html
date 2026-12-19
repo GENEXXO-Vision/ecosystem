@@ -4874,6 +4874,7 @@ function hoverSync(gw){
       are highlighted, and a ✕ clears it.
    Nothing here re-renders anything: it decorates whatever the box's own oninput just painted, so
    the search logic itself is untouched. */
+/* (-113 deploy: first FTP sync timed out at the host 19:43 UTC; re-pushed with this comment.) */
 const SL_REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const slShuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
 const slGwWord = n => String(n).replace(/XX$/,'').replace(/([a-z])([A-Z])/g,'$1 $2').toLowerCase();
