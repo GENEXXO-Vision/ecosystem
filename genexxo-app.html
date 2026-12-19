@@ -1845,6 +1845,8 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true
 .gwsrch-in:focus-within svg{color:var(--hov); opacity:1!important}
 #cvQ{transition:border-color .18s ease, box-shadow .18s ease}
 #cvQ:focus{outline:none; border-color:var(--hov)!important; box-shadow:0 0 0 4px color-mix(in srgb, var(--hov) 24%, transparent)}
+.if-film{margin-top:12px;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 10px 28px -14px rgba(0,0,0,.6)}
+.if-film video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 .sl-meta{display:none; align-items:center; gap:8px; flex-shrink:0; white-space:nowrap}
 .searchbox input, .drawer-search input, .gwsrch-in input{min-width:0}
 .sl-meta.on{display:inline-flex}
@@ -2891,7 +2893,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-114';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-115';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
@@ -3570,6 +3572,9 @@ function ifSlide(s, i, total){
     s.steps   ? ifSteps(s.steps) : '',
     s.duo     ? ifDuo(s.duo) : '',
     s.video   ? mediaBlock({video:s.video}, s.grad||'#1a1a22', 190) : '',
+    /* s.film: a full film with sound (-115) — not the muted feed loop. Shown whole (16:9), plays only when
+       pressed (preload none, so nothing downloads until then), with the browser's own controls. */
+    s.film    ? `<div class="if-film"><video controls playsinline preload="none" poster="${mediaUrl(s.poster||'')}" src="${mediaUrl(s.film)}"></video></div>` : '',
     s.note    ? `<div class="snote">${s.note}</div>` : '',
   ].join('');
   return `<div class="scard${isG?' grad':''}"${isG?` style="background:${s.grad}"`:''}>
@@ -3594,6 +3599,9 @@ function ifDeck(deck){
 
 /* ─── DECK 1 · INTRO (slides.md) ─── */
 const IF_INTRO = [
+  { type:'grad', grad:'linear-gradient(145deg,#111116 0%,#2a2416 100%)', sub:'The Film', title:'A Natural Home',
+    lead:'GENEXXO in under two minutes.', film:'genexxo-videos/natural-home.mp4', poster:'genexxo-videos/natural-home.jpg',
+    note:'Press play · sound on.' },
   { type:'grad', grad:IF_GRADS[10], sub:'The Vision', title:'The GENEXXO Vision',
     lead:'The Organizing Layer for the Internet', note:'Where everything finds its natural home.' },
   { type:'white', grad:IF_GRADS[0], sub:'The Problem', title:'The Internet is Broken',
