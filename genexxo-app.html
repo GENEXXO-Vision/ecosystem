@@ -3572,7 +3572,7 @@ function ifSlide(s, i, total){
     s.steps   ? ifSteps(s.steps) : '',
     s.duo     ? ifDuo(s.duo) : '',
     s.video   ? mediaBlock({video:s.video}, s.grad||'#1a1a22', 190) : '',
-    /* s.film: a full film with sound (-115) — not the muted feed loop. Shown whole (16:9), plays only when
+    /* (-115 deploy: first FTP sync failed at the host 20:34 UTC; re-pushed with this note.) s.film: a full film with sound (-115) — not the muted feed loop. Shown whole (16:9), plays only when
        pressed (preload none, so nothing downloads until then), with the browser's own controls. */
     s.film    ? `<div class="if-film"><video controls playsinline preload="none" poster="${mediaUrl(s.poster||'')}" src="${mediaUrl(s.film)}"></video></div>` : '',
     s.note    ? `<div class="snote">${s.note}</div>` : '',
