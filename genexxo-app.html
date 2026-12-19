@@ -1834,6 +1834,28 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true
   .fvstar:hover{transform:scale(1.18); text-shadow:0 0 12px rgba(245,184,0,.65)}
   .fvtab:not(.on):hover{background:rgba(255,255,255,.15)!important; color:#fff!important}
 }
+/* ── Search that comes alive (-113): focus in the place's colour, live count, ✕, highlighted matches. Phone and desktop. ── */
+.searchbox svg, .drawer-search svg, .gwsrch-in svg{transition:stroke .18s ease, color .18s ease, opacity .18s ease}
+.searchbox:focus-within{border-color:var(--hov,#111116); box-shadow:0 0 0 4px color-mix(in srgb, var(--hov,#111116) 22%, transparent), 0 8px 22px -14px rgba(17,17,22,.45)}
+.searchbox:focus-within svg, .drawer-search:focus-within svg{stroke:var(--hov,#111116)}
+.drawer-search{transition:background .18s ease, box-shadow .18s ease}
+.drawer-search:focus-within{background:color-mix(in srgb, var(--hov,#111116) 8%, transparent); box-shadow:inset 0 -2px 0 var(--hov,#111116)}
+.gwsrch-in{transition:border-color .18s ease, box-shadow .18s ease}
+.gwsrch-in:focus-within{border-color:var(--hov)!important; box-shadow:0 0 0 4px color-mix(in srgb, var(--hov) 24%, transparent)}
+.gwsrch-in:focus-within svg{color:var(--hov); opacity:1!important}
+#cvQ{transition:border-color .18s ease, box-shadow .18s ease}
+#cvQ:focus{outline:none; border-color:var(--hov)!important; box-shadow:0 0 0 4px color-mix(in srgb, var(--hov) 24%, transparent)}
+.sl-meta{display:none; align-items:center; gap:8px; flex-shrink:0; white-space:nowrap}
+.searchbox input, .drawer-search input, .gwsrch-in input{min-width:0}
+.sl-meta.on{display:inline-flex}
+.sl-meta:has(~ .gwsrch-x) .sl-x{display:none}
+.sl-n{font-size:11px; font-weight:800; padding:3px 9px; border-radius:99px; background:color-mix(in srgb, var(--hov,#111116) 16%, transparent); color:inherit; opacity:.85}
+.sl-n.none{background:rgba(232,77,58,.14); color:#C2412D; opacity:1}
+.sl-n:empty{display:none}
+.sl-x{font-style:normal; font-size:12px; font-weight:800; width:22px; height:22px; border-radius:99px; display:flex; align-items:center; justify-content:center; cursor:pointer; opacity:.5; transition:background-color .15s ease, color .15s ease, opacity .15s ease}
+.sl-x:hover{opacity:1; background:var(--hov,#111116); color:var(--hov-fg,#fff)}
+#cvQ + .sl-meta{margin:6px 0 2px}
+mark.sl-hl{background:color-mix(in srgb, var(--hov,#F5B800) 30%, transparent); color:inherit; border-radius:3px; padding:0 1px; box-shadow:0 1px 0 var(--hov,#F5B800)}
 /* ── Hover colour, desktop with a mouse only (Sean, 19 Dec 2026, -110). --hov / --hov-fg come from hoverSync(). ── */
 @media (hover:hover) and (pointer:fine){
   .topsearch, #gwStar, .top .favhit, #topBack, .gx-dot, .tab, .ntab.gwbar-arr, .gwp-info-btn, .gwp-chip[onclick], .gwp-more, .cvcap > div:not([title^="Close"]), #edge, #edgeR{
@@ -2869,7 +2891,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-112';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-113';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
@@ -4843,6 +4865,86 @@ function hoverSync(gw){
   root.setProperty('--hov', c);
   root.setProperty('--hov-fg', L > .45 ? '#111116' : '#fff');
 }
+/* ═════════ SEARCH THAT COMES ALIVE (Sean, 19 Dec 2026, -113) ═════════
+   Every search box, phone and desktop alike:
+   1. Focus: the box lights in the place's own colour (--hov from hoverSync), CSS below.
+   2. Empty: the placeholder types out real suggestions drawn from the data on screen ("Try “padel”"),
+      then returns to its own wording. Off under prefers-reduced-motion.
+   3. Typing: a live count sits in the box ("4 brands · 12 gateways"), matching letters in the results
+      are highlighted, and a ✕ clears it.
+   Nothing here re-renders anything: it decorates whatever the box's own oninput just painted, so
+   the search logic itself is untouched. */
+const SL_REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slShuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const slGwWord = n => String(n).replace(/XX$/,'').replace(/([a-z])([A-Z])/g,'$1 $2').toLowerCase();
+const slPlural = (n, one, many) => `${n} ${n===1?one:many}`;
+const slText = sel => [...document.querySelectorAll(sel)].map(e=>e.textContent.trim()).filter(t=>t && t.length<34);
+const SL_BOXES = {
+  discoverSearch: {
+    sugg: () => slShuffle([...Object.values(GATEWAYS).map(g=>slGwWord(g.name)), ...Object.values(ZONES).map(z=>z.name)]),
+    hl: '#discoverBody .nm, #discoverBody .dm', x: true,
+    count: () => { const parts = [...document.querySelectorAll('#discoverBody .gwsec-wide')].map(h=>{ const m=h.textContent.match(/^(.*?) · (\d+)/); if(!m) return '';
+        const n=+m[2], l=m[1].toLowerCase(); return l==='brand zones'?slPlural(n,'brand','brands'):l==='businesses'?slPlural(n,'business','businesses'):slPlural(n,'gateway','gateways'); }).filter(Boolean);
+      if(!parts.length) return 'No matches';
+      const box=document.querySelector('#discoverSearch'); const tot=[...document.querySelectorAll('#discoverBody .gwsec-wide')].reduce((s,h)=>s+(+((h.textContent.match(/ · (\d+)/)||[0,0])[1])),0);
+      return box && box.parentElement.clientWidth < 460 ? slPlural(tot,'result','results') : parts.join(' · '); } },
+  secSearch: { sugg: () => slShuffle(SECTORS.map(s=>s.name)), hl: '#drawerList .drow', x: true,
+    count: () => { const n=document.querySelectorAll('#drawerList .drow').length; return n?slPlural(n,'sector','sectors'):'No matches'; } },
+  gwSearch: { sugg: () => slShuffle(Object.values(GATEWAYS).map(g=>slGwWord(g.name))), hl: '#drawerRList .drow', x: true,
+    count: () => { const n=document.querySelectorAll('#drawerRList .drow').length; return n?slPlural(n,'gateway','gateways'):'No matches'; } },
+  gwLayerQ: { sugg: () => slShuffle(slText('#screen .gcard .an')), hl: '#screen .gcard .an, #screen .gcard .tx', x: true,
+    count: () => { const n=document.querySelectorAll('#screen .gcard').length, L=(ZONE_LAYERS[state.gwZoneTab]||{label:'Results'}).label.toLowerCase();
+      return n ? `${n} ${n===1 ? L.replace(/ies$/,'y').replace(/s$/,'') : L}` : 'No matches'; } },
+  cvQ: { sugg: () => slShuffle(slText('#cvSheet .cvr b')), hl: '#cvSheet .cvr b', x: false,
+    count: () => { const n=document.querySelectorAll('#cvSheet .cvr').length; return n?slPlural(n,'result','results'):'No matches'; } },
+};
+function slHighlight(sel, q){
+  q = (q||'').trim(); if(q.length<2) return;
+  const lq = q.toLowerCase();
+  document.querySelectorAll(sel).forEach(root=>{
+    if(root.querySelector('mark.sl-hl')) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeValue.toLowerCase().includes(lq) && !n.parentElement.closest('svg,script,style,input,mark') ? 1 : 3 });
+    const nodes=[]; while(w.nextNode()) nodes.push(w.currentNode);
+    nodes.forEach(n=>{ const v=n.nodeValue, lv=v.toLowerCase(), f=document.createDocumentFragment(); let i=0, j;
+      while((j=lv.indexOf(lq,i))>=0){ if(j>i) f.appendChild(document.createTextNode(v.slice(i,j))); const m=document.createElement('mark'); m.className='sl-hl'; m.textContent=v.slice(j,j+q.length); f.appendChild(m); i=j+q.length; }
+      if(i<v.length) f.appendChild(document.createTextNode(v.slice(i))); n.parentNode.replaceChild(f,n); });
+  });
+}
+function slDecorate(el){
+  const cfg = SL_BOXES[el.id]; if(!cfg) return;
+  let meta = el.parentElement.querySelector(':scope > .sl-meta');
+  if(!meta){ meta=document.createElement('span'); meta.className='sl-meta';
+    meta.innerHTML = `<b class="sl-n"></b>${cfg.x?'<i class="sl-x" title="Clear search" role="button" aria-label="Clear search">✕</i>':''}`;
+    el.after(meta);
+    const x = meta.querySelector('.sl-x');
+    if(x) x.addEventListener('mousedown', e=>{ e.preventDefault(); el.value=''; el.dispatchEvent(new Event('input',{bubbles:true})); el.focus(); });
+  }
+  const q = el.value.trim();
+  meta.classList.toggle('on', !!q);
+  if(q){ let c=''; try{ c=cfg.count(); }catch(e){} const n=meta.querySelector('.sl-n'); n.textContent=c; n.classList.toggle('none', c==='No matches'); slHighlight(cfg.hl, q); }
+}
+document.addEventListener('input', e=>{ const el=e.target; if(el && SL_BOXES[el.id]){ slDecorate(el); requestAnimationFrame(()=>slDecorate(el)); } });
+document.addEventListener('focusin', e=>{ const el=e.target; if(el && SL_BOXES[el.id]) slDecorate(el); });
+/* The typing placeholder. One 60 ms tick drives every visible, empty box. Each box remembers its own
+   wording (data-ph) and walks: hold its wording → type a suggestion → hold → erase → next (3 per round). */
+const SL_ANIM = new WeakMap();
+function slTick(){
+  for(const id in SL_BOXES){
+    const el = document.getElementById(id); if(!el) continue;
+    if(!el.dataset.ph) el.dataset.ph = el.placeholder;
+    if(el.value){ if(el.placeholder!==el.dataset.ph) el.placeholder=el.dataset.ph; SL_ANIM.delete(el); if(!el.parentElement.querySelector(':scope > .sl-meta')) slDecorate(el); continue; }
+    if(SL_REDUCED || !el.offsetParent) continue;
+    let a = SL_ANIM.get(el);
+    if(!a){ a={phase:'base', t:Date.now()+2200+Math.random()*1200, list:[], i:0, s:'', done:0}; SL_ANIM.set(el,a); }
+    const now=Date.now(); if(now<a.t) continue;
+    if(a.phase==='base'){ if(!a.list.length){ try{ a.list=SL_BOXES[id].sugg().filter(Boolean).slice(0,24); }catch(e){ a.list=[]; } } if(!a.list.length){ a.t=now+5000; continue; }
+      a.s=`Try “${a.list[a.i++ % a.list.length]}”`; a.n=0; a.phase='type'; }
+    if(a.phase==='type'){ a.n++; el.placeholder=a.s.slice(0,a.n); if(a.n>=a.s.length){ a.phase='hold'; a.t=now+1500; } else a.t=now+55; continue; }
+    if(a.phase==='hold'){ a.phase='erase'; }
+    if(a.phase==='erase'){ a.n-=2; if(a.n<=0){ a.done++; if(a.done%3===0){ el.placeholder=el.dataset.ph; a.phase='base'; a.t=now+4200; } else { el.placeholder=''; a.phase='base'; a.t=now+250; } } else { el.placeholder=a.s.slice(0,a.n); a.t=now+25; } }
+  }
+}
+setInterval(slTick, 60);
 function tabBar(){
   // The main ecosystem bar (Back·Discover·AI·Events·Profile) now continues UNCHANGED into the
   // brand zones — Feed & Shop moved up to the zone top bar. In a zone the bar re-skins to the
