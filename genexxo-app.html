@@ -2893,7 +2893,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-116';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-117';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
@@ -4897,9 +4897,10 @@ const SL_BOXES = {
       if(!parts.length) return 'No matches';
       const box=document.querySelector('#discoverSearch'); const tot=[...document.querySelectorAll('#discoverBody .gwsec-wide')].reduce((s,h)=>s+(+((h.textContent.match(/ · (\d+)/)||[0,0])[1])),0);
       return box && box.parentElement.clientWidth < 460 ? slPlural(tot,'result','results') : parts.join(' · '); } },
-  secSearch: { sugg: () => slShuffle(SECTORS.map(s=>s.name)), hl: '#drawerList .drow', x: true,
+  /* The two side panels type generic guidance instead of examples (Sean, 21 Dec 2026, -117). */
+  secSearch: { phrases: ['Search sectors…', 'Tap a sector to open its gateways'], hl: '#drawerList .drow', x: true,
     count: () => { const n=document.querySelectorAll('#drawerList .drow').length; return n?slPlural(n,'sector','sectors'):'No matches'; } },
-  gwSearch: { sugg: () => slShuffle(Object.values(GATEWAYS).map(g=>slGwWord(g.name))), hl: '#drawerRList .drow', x: true,
+  gwSearch: { phrases: ['Search gateways…'], hl: '#drawerRList .drow', x: true,
     count: () => { const n=document.querySelectorAll('#drawerRList .drow').length; return n?slPlural(n,'gateway','gateways'):'No matches'; } },
   gwLayerQ: { sugg: () => slShuffle(slText('#screen .gcard .an')), hl: '#screen .gcard .an, #screen .gcard .tx', x: true,
     count: () => { const n=document.querySelectorAll('#screen .gcard').length, L=(ZONE_LAYERS[state.gwZoneTab]||{label:'Results'}).label.toLowerCase();
@@ -4946,8 +4947,9 @@ function slTick(){
     let a = SL_ANIM.get(el);
     if(!a){ a={phase:'base', t:Date.now()+2200+Math.random()*1200, list:[], i:0, s:'', done:0}; SL_ANIM.set(el,a); }
     const now=Date.now(); if(now<a.t) continue;
-    if(a.phase==='base'){ if(!a.list.length){ try{ a.list=SL_BOXES[id].sugg().filter(Boolean).slice(0,24); }catch(e){ a.list=[]; } } if(!a.list.length){ a.t=now+5000; continue; }
-      a.s=`Try “${a.list[a.i++ % a.list.length]}”`; a.n=0; a.phase='type'; }
+    const cfg = SL_BOXES[id];
+    if(a.phase==='base'){ if(!a.list.length){ try{ a.list = cfg.phrases ? cfg.phrases.slice() : cfg.sugg().filter(Boolean).slice(0,24); }catch(e){ a.list=[]; } } if(!a.list.length){ a.t=now+5000; continue; }
+      const w = a.list[a.i++ % a.list.length]; a.s = cfg.phrases ? w : `Try “${w}”`; a.n=0; a.phase='type'; }
     if(a.phase==='type'){ a.n++; el.placeholder=a.s.slice(0,a.n); if(a.n>=a.s.length){ a.phase='hold'; a.t=now+1500; } else a.t=now+55; continue; }
     if(a.phase==='hold'){ a.phase='erase'; }
     if(a.phase==='erase'){ a.n-=2; if(a.n<=0){ a.done++; if(a.done%3===0){ el.placeholder=el.dataset.ph; a.phase='base'; a.t=now+4200; } else { el.placeholder=''; a.phase='base'; a.t=now+250; } } else { el.placeholder=a.s.slice(0,a.n); a.t=now+25; } }
