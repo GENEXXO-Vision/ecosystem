@@ -2893,7 +2893,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-118';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-119';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
@@ -4923,10 +4923,13 @@ const slPlural = (n, one, many) => `${n} ${n===1?one:many}`;
 const slText = sel => [...document.querySelectorAll(sel)].map(e=>e.textContent.trim()).filter(t=>t && t.length<34);
 const SL_BOXES = {
   discoverSearch: {
-    sugg: () => slShuffle([...Object.values(GATEWAYS).map(g=>slGwWord(g.name)), ...Object.values(ZONES).map(z=>z.name), ...SECTORS.map(s=>s.name)]),
+    /* Sean, 21 Dec (-119): two messages on repeat. On a phone the second is split in two so it fits the box. */
+    phrases: () => { const b=document.getElementById('discoverSearch'); return b && b.parentElement.clientWidth < 460
+      ? ['Search the GENEXXO ecosystem', 'Gateways · Brands · Apps', 'Pros · Communities · Business']
+      : ['Search the GENEXXO ecosystem', 'Gateways · Brands · Apps · Pros · Communities · Business']; },
     hl: '#discoverBody .nm, #discoverBody .dm', x: true,
     count: () => { const parts = [...document.querySelectorAll('#discoverBody .gwsec-wide')].map(h=>{ const m=h.textContent.match(/^(.*?) · (\d+)/); if(!m) return '';
-        const n=+m[2], l=m[1].toLowerCase(); return l==='sectors'?slPlural(n,'sector','sectors'):l==='brand zones'?slPlural(n,'brand','brands'):l==='businesses'?slPlural(n,'business','businesses'):slPlural(n,'gateway','gateways'); }).filter(Boolean);
+        const n=+m[2], l=m[1].toLowerCase(); return l==='apps'?slPlural(n,'app','apps'):l==='pros'?slPlural(n,'pro','pros'):l==='communities'?slPlural(n,'community','communities'):l==='sectors'?slPlural(n,'sector','sectors'):l==='brand zones'?slPlural(n,'brand','brands'):l==='businesses'?slPlural(n,'business','businesses'):slPlural(n,'gateway','gateways'); }).filter(Boolean);
       if(!parts.length) return 'No matches';
       const box=document.querySelector('#discoverSearch'); const tot=[...document.querySelectorAll('#discoverBody .gwsec-wide')].reduce((s,h)=>s+(+((h.textContent.match(/ · (\d+)/)||[0,0])[1])),0);
       return box && box.parentElement.clientWidth < 460 ? slPlural(tot,'result','results') : parts.join(' · '); } },
@@ -4985,11 +4988,11 @@ function slTick(){
     if(!a){ a={phase:'base', t:Date.now()+2200+Math.random()*1200, list:[], i:0, s:'', done:0}; SL_ANIM.set(el,a); }
     const now=Date.now(); if(now<a.t) continue;
     const cfg = SL_BOXES[id];
-    if(a.phase==='base'){ if(!a.list.length){ try{ a.list = cfg.phrases ? cfg.phrases.slice() : cfg.sugg().filter(Boolean).slice(0,24); }catch(e){ a.list=[]; } } if(!a.list.length){ a.t=now+5000; continue; }
+    if(a.phase==='base'){ if(!a.list.length){ try{ const ph = typeof cfg.phrases==='function' ? cfg.phrases() : cfg.phrases; a.list = ph ? ph.slice() : cfg.sugg().filter(Boolean).slice(0,24); }catch(e){ a.list=[]; } } if(!a.list.length){ a.t=now+5000; continue; }
       const w = a.list[a.i++ % a.list.length]; a.s = cfg.phrases ? w : `Try “${w}”`; a.n=0; a.phase='type'; }
     if(a.phase==='type'){ a.n++; el.placeholder=a.s.slice(0,a.n); if(a.n>=a.s.length){ a.phase='hold'; a.t=now+1500; } else a.t=now+55; continue; }
     if(a.phase==='hold'){ a.phase='erase'; }
-    if(a.phase==='erase'){ a.n-=2; if(a.n<=0){ a.done++; if(a.done%3===0){ el.placeholder=el.dataset.ph; a.phase='base'; a.t=now+4200; } else { el.placeholder=''; a.phase='base'; a.t=now+250; } } else { el.placeholder=a.s.slice(0,a.n); a.t=now+25; } }
+    if(a.phase==='erase'){ a.n-=2; if(a.n<=0){ a.done++; if(a.done % (cfg.phrases ? Math.max(2, a.list.length) : 3)===0){ el.placeholder=el.dataset.ph; a.phase='base'; a.t=now+4200; } else { el.placeholder=''; a.phase='base'; a.t=now+250; } } else { el.placeholder=a.s.slice(0,a.n); a.t=now+25; } }
   }
 }
 setInterval(slTick, 60);
@@ -7618,9 +7621,30 @@ function renderDiscover(bodyOnly){
       <div style="flex:1;min-width:0"><div class="nm">${s.name}${sectorIsLive(s.key)?'<i class="seclivedot"></i>':''}</div><div class="dm" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${secLine(s)}</div></div>
       <div class="badge" style="background:${accentOf(s)}1f;color:color-mix(in srgb, ${accentOf(s)} 62%, #111116)">SECTOR</div>
     </div>`).join('');
+    /* Apps, pros and communities (Sean, 21 Dec 2026, -119): the search promises the whole ecosystem, so it finds
+       them too, by name (then by tagline / role from three letters, as brands are). Each opens its own page. */
+    const occ = [];
+    Object.keys(GATEWAYS).forEach(gk=>{ const g=GATEWAYS[gk];
+      (g.apps||[]).forEach(a=>occ.push({t:'app', k:a.key||a.name, n:a.name, c:a.color, sub:a.tagline||a.desc||'', g}));
+      (g.pros||[]).forEach(x=>occ.push({t:'pro', k:x.key, n:x.name, c:x.color, sub:x.role||x.tag||'', g}));
+      (g.communities||[]).forEach(x=>occ.push({t:'comm', k:x.key, n:x.name, c:x.color, sub:x.tagline||x.where||'', g}));
+    });
+    const occHits = t => occ.filter(o=>o.t===t).map(o=>({o, r:brandRank({name:o.n, tagline:o.sub}, q)})).filter(x=>x.r>=0)
+      .sort((a,b)=> a.r-b.r || a.o.n.localeCompare(b.o.n)).map(x=>x.o);
+    const OCC = { app:{label:'APP', open:'openApp'}, pro:{label:'PRO', open:'openPro'}, comm:{label:'COMMUNITY', open:'openComm'} };
+    const occRow = o => { const ini=o.n.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase(), c=o.c||'#111116';
+      return `<div class="gwrow" style="--c:${c}" onclick="${OCC[o.t].open}('${esc(o.k)}')">
+        <div class="em" style="background:${c};color:#fff;font-size:13px;font-weight:800">${ini}</div>
+        <div style="flex:1;min-width:0"><div class="nm">${escHtml(o.n)}</div><div class="dm" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${o.g.name} · ${escHtml(o.sub)}</div></div>
+        <div class="badge" style="background:${c}1f;color:color-mix(in srgb, ${c} 70%, #111116)">${OCC[o.t].label}</div>
+      </div>`; };
+    const apps = occHits('app'), pros = occHits('pro'), comms = occHits('comm');
     inner = (secs.length ? head('Sectors', secs.length) + sRows : '')
           + (bz.length ? head('Brand Zones', bz.length) + bRows : '')
           + (biz.length ? head('Businesses', biz.length) + zRows : '')
+          + (apps.length ? head('Apps', apps.length) + apps.map(occRow).join('') : '')
+          + (pros.length ? head('Pros', pros.length) + pros.map(occRow).join('') : '')
+          + (comms.length ? head('Communities', comms.length) + comms.map(occRow).join('') : '')
           + (hits.length   ? head('Gateways', hits.length) + gRows : '')
           || `<div class="empty">Nothing matches “${escHtml(state.discoverQ)}”</div>`;
   } else if(state.discoverSector){
@@ -7688,7 +7712,7 @@ function renderDiscover(bodyOnly){
     <div class="searchstick" style="display:flex;align-items:center;gap:8px">
       <div class="searchbox" style="flex:1;min-width:0">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(17,17,22,.4)" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="discoverSearch" type="search" enterkeyhint="search" placeholder="Search gateways, brands, anything…" value="${esc(state.discoverQ)}"
+        <input id="discoverSearch" type="search" enterkeyhint="search" placeholder="Search the GENEXXO ecosystem…" value="${esc(state.discoverQ)}"
                autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false"
                oninput="onDiscoverSearch(this.value)">
       </div>${utilX()}
