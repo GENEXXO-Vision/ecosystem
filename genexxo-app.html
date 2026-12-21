@@ -2893,7 +2893,7 @@ const LIVE_DOT = '<span title="Built out · live" style="width:8px;height:8px;bo
 /* Build stamp — bump on every deploy. Shown in the Profile footer so any device can be
    glanced at to confirm which build it's running (kills the "did my push land?" guesswork
    when iOS caches a stale start page). Format: YYYY.MM.DD-n. */
-const BUILD = '2026.08.26-117';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
+const BUILD = '2026.08.26-118';  // Back climbs altitude instead of popping history; Discover remembers a glimpse like Events; search accepts plantxx / plantxx.com; Live tab in the star panel; info/apply/star icons on every root-level screen. Taxonomy: 13 outstanding guest placements applied (467 shelves, 6,754 placements).
 
 /* Chrome bar (2026-07-21): full-width second deck of the top chrome, sticky under
    the top bar. Title on the left names the altitude (Network / sector), view
@@ -4667,7 +4667,9 @@ function buildDrawerRLive(){
     const g = gwMetaFromKey(k); if(!g) return false;
     if(!q) return true;
     const s = sectorOf(g.sector);
-    return gwLabel(g.name).toLowerCase().includes(q) || (s && s.name.toLowerCase().includes(q));
+    /* -118: the same strict match as the network list below (name, name-prefix, tag-prefix), plus the sector's
+       own name ("sports" still lists the demo sports gateways) — "a" no longer returns all 86. */
+    return gwRank(g.name, q) >= 0 || (s && s.name.toLowerCase().startsWith(q));
   });
   const row = k => {
     const g = gwMetaFromKey(k); if(!g) return '';
@@ -4689,7 +4691,37 @@ function buildDrawerRLive(){
      selection. The green stays on the tile and the live dots, where it means "built out". */
   /* -61 (Sean): on the network home both panel headers take the network bar's dark, as a sector's take its colour */
   setDrawerRHead(
-    `Demo Gateways · ${Object.keys(GATEWAYS).length}`, '#26262b', '#fff');   // "Demo", not "Live" (Sean, -61)
+    q ? 'Searching all gateways' : `Demo Gateways · ${Object.keys(GATEWAYS).length}`, '#26262b', '#fff');   // "Demo", not "Live" (Sean, -61)
+  /* Searching from the home screen reaches EVERY gateway (Sean, 21 Dec 2026, -118), not only the demo list:
+     the demo matches stay on top as before, then "All gateways" — the whole network, ranked exactly as the
+     main search ranks it (gwRank: name, name-prefix, tag-prefix), each under its home sector. Capped so a
+     one-letter query can't draw thousands of rows; the rest are a tap away in the main search. */
+  if(q){
+    const seenK = new Set(keys), hits = [];
+    Object.keys(SECTOR_GATEWAYS).forEach(sk=>{
+      if(!sectorOf(sk)) return;
+      (SECTOR_GATEWAYS[sk]||[]).forEach(n=>{
+        if(isGwHeader(n)) return;
+        const k=gwKeyFromName(n); if(seenK.has(k) || GATEWAYS[k]) return;
+        const home=(typeof GW_HOME!=='undefined')&&GW_HOME[k]; if(home && home!==sk && (SECTOR_GATEWAYS[home]||[]).includes(n)) return;
+        const r=gwRank(n,q); if(r<0) return;
+        seenK.add(k); hits.push({n,sk,r});
+      });
+    });
+    hits.sort((a,b)=> a.r-b.r || a.n.localeCompare(b.n));
+    const CAP = 120, shown = hits.slice(0,CAP);
+    const netRow = ({n,sk}) => { const s=sectorOf(sk);
+      return `<div class="drow" onclick="pickGateway('${n}','${sk}')">
+        <div class="dic" style="background:${s.g}">${gwIcon(n,s)}</div>
+        <div style="flex:1;min-width:0"><div class="dnm">${gwLabel(n)}</div><div class="dct">${s.icon} ${s.name}</div></div>
+      </div>`; };
+    const demoPart = keys.length ? `<div class="gwsec">Demo gateways · ${keys.length}</div>` + pinned.map(row).join('') + rest.map(row).join('') : '';
+    const netPart = hits.length ? `<div class="gwsec">All gateways · ${hits.length.toLocaleString('en-GB')}</div>` + shown.map(netRow).join('')
+      + (hits.length > CAP ? `<div class="gwsec" style="cursor:pointer;text-transform:none;letter-spacing:0" onclick="state.discoverQ=state.gwQuery;setTab('search')">+ ${(hits.length-CAP).toLocaleString('en-GB')} more · see them all in Search ›</div>` : '') : '';
+    $('drawerRList').innerHTML = (demoPart + netPart) || `<div class="empty">No gateways match “${escHtml(state.gwQuery)}”.</div>`;
+    updateGwJump(null, q);
+    return;
+  }
   $('drawerRList').innerHTML = keys.length
     /* -68 (Sean): the pinned five wear the same green pill as a sector's live list, with the pin after it */
     ? (pinned.length ? `<div class="gwsec gwsec-live"><span class="livepill"><i class="livedot"></i>Live Demo Gateways<span class="livepin">📌</span></span><span class="livect">${pinned.length}</span></div>` + pinned.map(row).join('') : '')
@@ -4901,7 +4933,11 @@ const SL_BOXES = {
   secSearch: { phrases: ['Search sectors…', 'Tap a sector to open its gateways'], hl: '#drawerList .drow', x: true,
     count: () => { const n=document.querySelectorAll('#drawerList .drow').length; return n?slPlural(n,'sector','sectors'):'No matches'; } },
   gwSearch: { phrases: ['Search gateways…'], hl: '#drawerRList .drow', x: true,
-    count: () => { const n=document.querySelectorAll('#drawerRList .drow').length; return n?slPlural(n,'gateway','gateways'):'No matches'; } },
+    count: () => { const heads=[...document.querySelectorAll('#drawerRList .gwsec')].map(h=>h.textContent);
+      const n = heads.some(h=>/^All gateways/.test(h))
+        ? heads.filter(h=>/^(Demo|All) gateways · /.test(h)).reduce((s,h)=>s+(+h.replace(/^.* · /,'').replace(/,/g,'')||0),0)
+        : document.querySelectorAll('#drawerRList .drow').length;
+      return n?`${n.toLocaleString('en-GB')} ${n===1?'gateway':'gateways'}`:'No matches'; } },
   gwLayerQ: { sugg: () => slShuffle(slText('#screen .gcard .an')), hl: '#screen .gcard .an, #screen .gcard .tx', x: true,
     count: () => { const n=document.querySelectorAll('#screen .gcard').length, L=(ZONE_LAYERS[state.gwZoneTab]||{label:'Results'}).label.toLowerCase();
       return n ? `${n} ${n===1 ? L.replace(/ies$/,'y').replace(/s$/,'') : L}` : 'No matches'; } },
